@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El escudo fiscal y el costo de capital · Perú</title>
+<meta name="description" content="Artículo de aplicación de Finanzas I (UNCP): el escudo fiscal redujo en 0,49 puntos porcentuales el WACC mediano de 20 emisoras no financieras de la BVL entre 2013 y 2025.">
+<meta name="author" content="Noemi Julia Rodrigo Quinto">
+<meta name="theme-color" content="#131F24">
+<meta property="og:type" content="website">
+<meta property="og:title" content="El escudo fiscal y su efecto sobre el costo de capital de las empresas peruanas">
+<meta property="og:description" content="WACC mediano de 6,91 % con escudo y 7,55 % sin escudo: 20 emisoras de la BVL, 2013-2025.">
+<meta property="og:image" content="https://noemirodrigo.github.io/escudo-fiscal-peru/assets/img/compartir.jpg">
+<meta property="og:url" content="https://noemirodrigo.github.io/escudo-fiscal-peru/">
+<link rel="icon" href="assets/img/icono.svg" type="image/svg+xml">
+<script>
+  (function () {
+    try { var t = localStorage.getItem("tema"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js-anim");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/estilos.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script defer src="assets/js/comun.js"></script>
+<script defer src="assets/js/graficos.js"></script>
+</head>
+<body data-pagina="inicio">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div id="cabecera" class="cabecera-reserva"></div>
+
+<main id="contenido" tabindex="-1">
+
+  <!-- ===================================================== HÉROE -->
+  <section class="heroe" aria-labelledby="titulo-principal">
+    <div class="heroe-fondo" aria-hidden="true"></div>
+    <div class="contenedor">
+      <div class="grid items-center gap-12 lg:grid-cols-[1.6fr_1fr]">
+        <div>
+          <p class="antetitulo" data-revelar="heroe">Finanzas I · Unidad II · UNCP</p>
+          <h1 id="titulo-principal" class="mt-4" data-revelar="heroe">El escudo fiscal y su efecto sobre el <span class="acento">costo de capital</span> de las empresas peruanas</h1>
+          <p class="subtitulo" data-revelar="heroe">Cuánto rebaja el ahorro tributario de la deuda el WACC de 20 emisoras no financieras de la Bolsa de Valores de Lima, 2013–2025.</p>
+          <div class="mt-8 flex flex-wrap gap-3" data-revelar="heroe">
+            <a class="btn btn-primario" href="https://noemirodrigo.github.io/dashboard-escudo-fiscal/" target="_blank" rel="noopener"><span data-icono="panel"></span>Ver dashboard interactivo</a>
+            <a class="btn btn-secundario" href="entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/01_Articulo/Articulo_RODRIGO_QUINTO_NOEMI.pdf" target="_blank" rel="noopener"><span data-icono="documento"></span>Leer el artículo</a>
+            <a class="btn btn-enlace" href="https://github.com/NoemiRodrigo/Finanzas1-u2-escudo-fiscal" target="_blank" rel="noopener"><span data-icono="codigo"></span>Repositorio de datos y código</a>
+          </div>
+        </div>
+        <div class="hidden lg:block" data-revelar="heroe">
+          <svg class="ilustracion-heroe" viewBox="0 0 460 400" role="img" aria-labelledby="ilus-titulo">
+            <title id="ilus-titulo">Ilustración: un escudo delante de un gráfico de barras y de monedas apiladas</title>
+            <rect x="40" y="40" width="380" height="270" rx="26" fill="var(--surface)" stroke="var(--border)" stroke-width="3"/>
+            <rect x="40" y="304" width="380" height="10" rx="5" fill="var(--border)"/>
+            <g stroke="var(--grid)" stroke-width="2"><line x1="78" y1="110" x2="390" y2="110"/><line x1="78" y1="170" x2="390" y2="170"/><line x1="78" y1="230" x2="390" y2="230"/></g>
+            <rect x="92" y="196" width="34" height="76" rx="8" fill="var(--serie-sin)" opacity=".85"/>
+            <rect x="144" y="166" width="34" height="106" rx="8" fill="var(--serie-sin)" opacity=".85"/>
+            <rect x="196" y="182" width="34" height="90" rx="8" fill="var(--serie-sin)" opacity=".85"/>
+            <rect x="248" y="140" width="34" height="132" rx="8" fill="var(--serie-sin)" opacity=".85"/>
+            <polyline points="96,150 156,128 214,140 268,100 330,86 382,70" fill="none" stroke="var(--green)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="382" cy="70" r="9" fill="var(--green)"/>
+            <g transform="translate(286 150)">
+              <path d="M62 0l62 22v46c0 38-26 70-62 80C26 138 0 106 0 68V22z" fill="var(--green)" stroke="var(--green-shadow)" stroke-width="6" stroke-linejoin="round"/>
+              <path d="M62 16l46 16v36c0 29-19 53-46 62z" fill="#FFFFFF" opacity=".22"/>
+              <text x="62" y="92" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="40" fill="var(--on-green)">%</text>
+            </g>
+            <g transform="translate(36 300)">
+              <ellipse cx="44" cy="70" rx="44" ry="14" fill="#E5A400"/><rect x="0" y="56" width="88" height="14" fill="#E5A400"/>
+              <ellipse cx="44" cy="56" rx="44" ry="14" fill="#FFC800"/>
+              <ellipse cx="44" cy="44" rx="44" ry="14" fill="#E5A400"/><rect x="0" y="30" width="88" height="14" fill="#E5A400"/>
+              <ellipse cx="44" cy="30" rx="44" ry="14" fill="#FFC800"/>
+              <ellipse cx="44" cy="18" rx="44" ry="14" fill="#E5A400"/><rect x="0" y="4" width="88" height="14" fill="#E5A400"/>
+              <ellipse cx="44" cy="4" rx="44" ry="14" fill="#FFD84D"/>
+              <text x="44" y="10" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="900" font-size="15" fill="#9A6A00">S/</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cifras" role="list" aria-label="Cifras clave del artículo">
+        <div class="tarjeta cifra cifra-destacada" role="listitem" data-contar="6.91" data-decimales="2">
+          <div class="cifra-valor"><span class="valor">6,91</span><span class="unidad">%</span></div>
+          <p class="cifra-etiqueta">WACC mediano con escudo fiscal</p>
+        </div>
+        <div class="tarjeta cifra" role="listitem" data-contar="7.55" data-decimales="2">
+          <div class="cifra-valor"><span class="valor">7,55</span><span class="unidad">%</span></div>
+          <p class="cifra-etiqueta">WACC mediano sin escudo fiscal</p>
+        </div>
+        <div class="tarjeta cifra" role="listitem" data-contar="0.49" data-decimales="2">
+          <div class="cifra-valor"><span class="valor">0,49</span><span class="unidad">p. p.</span></div>
+          <p class="cifra-etiqueta">Reducción mediana del WACC por el escudo</p>
+        </div>
+        <div class="tarjeta cifra" role="listitem" data-contar="1039" data-decimales="0">
+          <div class="cifra-valor"><span class="valor">1 039</span></div>
+          <p class="cifra-etiqueta">Observaciones: 20 emisoras × 52 trimestres</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== TRES PARTES -->
+  <section class="seccion seccion-alt" aria-labelledby="titulo-partes">
+    <div class="contenedor">
+      <p class="antetitulo">La entrega</p>
+      <h2 id="titulo-partes" class="titulo-seccion">Tres carpetas, un mismo trabajo</h2>
+      <p class="entradilla">Los productos que se leen, las plantillas LaTeX con las que se hicieron y la base de datos con el código que la construye y la analiza.</p>
+
+      <div class="mt-12 grid gap-6 lg:grid-cols-3" data-escalonar>
+        <article class="tarjeta division">
+          <div class="division-media">
+            <img src="assets/img/portadas/articulo.webp" width="900" height="1272" alt="Portada del artículo El escudo fiscal y su efecto sobre el costo de capital de las empresas peruanas" loading="lazy" decoding="async">
+          </div>
+          <div class="division-cuerpo">
+            <p class="division-num">01 · Productos</p>
+            <h3>Artículo, Beamer y pósteres</h3>
+            <p class="texto-sec">El artículo de aplicación, la presentación Beamer, el póster del artículo y los 20 pósteres en español de la revisión de literatura.</p>
+            <a class="btn btn-primario" href="productos.html">Ver productos<span data-icono="flecha"></span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta division">
+          <div class="division-media" aria-hidden="true">
+<pre class="codigo-muestra"><span class="token keyword">\documentclass</span>[11pt,a4paper]{article}
+<span class="token keyword">\usepackage</span>[english,spanish]{babel}
+<span class="token keyword">\definecolor</span>{verdeuncp}{HTML}{1F5C2E}
+<span class="token comment">% ---------- Comandos propios ----------</span>
+<span class="token keyword">\newcommand</span>{<span class="token function">\repo</span>}{https://github.com/...}
+<span class="token keyword">\newcommand</span>{<span class="token function">\pp</span>}{p.\,p.}
+
+<span class="token keyword">\begin</span>{document}
+<span class="token keyword">\input</span>{secciones/00_portada}
+<span class="token keyword">\input</span>{secciones/01_titulo_resumen}
+<span class="token keyword">\input</span>{secciones/02_introduccion}</pre>
+          </div>
+          <div class="division-cuerpo">
+            <p class="division-num">02 · Desarrollo</p>
+            <h3>Plantillas LaTeX</h3>
+            <p class="texto-sec">El código fuente del artículo, del Beamer, del póster y de los 20 pósteres, con sus figuras y logos, listo para compilar.</p>
+            <a class="btn btn-primario" href="desarrollo.html">Ver plantillas<span data-icono="flecha"></span></a>
+          </div>
+        </article>
+
+        <article class="tarjeta division">
+          <div class="division-media" aria-hidden="true">
+<pre class="codigo-muestra"><span class="token keyword">def</span> <span class="token function">mco_cluster</span>(y, X, grupos):
+    <span class="token comment"># MCO con errores estándar agrupados por empresa</span>
+    n, k = X.shape
+    b = np.linalg.lstsq(X, y, rcond=<span class="token boolean">None</span>)[<span class="token number">0</span>]
+    e = y - X @ b
+    xtx_inv = np.linalg.pinv(X.T @ X)
+    ids = np.unique(grupos)
+    carne = np.zeros((k, k))
+    <span class="token keyword">for</span> g <span class="token keyword">in</span> ids:
+        s = X[grupos == g].T @ e[grupos == g]
+        carne += np.outer(s, s)</pre>
+          </div>
+          <div class="division-cuerpo">
+            <p class="division-num">03 · Base de datos y código</p>
+            <h3>Datos, scripts y salidas</h3>
+            <p class="texto-sec">Cinco scripts de Python, los datos crudos y procesados con sus hashes SHA-256, las seis tablas y las cuatro figuras del artículo.</p>
+            <a class="btn btn-primario" href="codigo.html">Ver datos y código<span data-icono="flecha"></span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== HALLAZGOS -->
+  <section class="seccion" aria-labelledby="titulo-hallazgos" id="hallazgos">
+    <div class="contenedor">
+      <p class="antetitulo">Hallazgos</p>
+      <h2 id="titulo-hallazgos" class="titulo-seccion">Lo que muestran los datos</h2>
+      <p class="entradilla">Cuatro resultados del artículo. Los gráficos se dibujan con la base procesada y los mismos criterios de <code>04_analisis.py</code>; pasa el cursor o toca para ver cada valor.</p>
+
+      <!-- Hallazgo 1 -->
+      <div class="hallazgo mt-16">
+        <div class="hallazgo-figura" data-parallax="0.04">
+          <figure class="tarjeta grafico" style="margin:0">
+            <div class="grafico-cabeza">
+              <figcaption class="grafico-titulo">WACC con y sin escudo fiscal</figcaption>
+              <span class="grafico-sub">Mediana trimestral de las 20 emisoras, 2013-T1 a 2025-T4</span>
+            </div>
+            <div class="leyenda" aria-hidden="true">
+              <span style="color:var(--serie-con)"><i></i><b style="color:var(--muted)">Con escudo</b></span>
+              <span style="color:var(--serie-sin)"><i class="discontinua"></i><b style="color:var(--muted)">Sin escudo</b></span>
+              <span><i class="caja" style="background:var(--banda)"></i>Ahorro del escudo</span>
+            </div>
+            <div class="grafico-lienzo" id="g-wacc"></div>
+            <p class="grafico-nota">El área sombreada es la reducción del WACC atribuible al escudo fiscal. Las líneas punteadas verticales marcan los cambios de la tasa legal (2015 y 2017).</p>
+            <details class="datos-tabla"><summary>Ver los datos del gráfico</summary><div id="t-wacc"></div></details>
+          </figure>
+        </div>
+        <div data-revelar="derecha">
+          <span class="hallazgo-num">1</span>
+          <h3>El escudo rebaja el WACC en 0,49 puntos porcentuales</h3>
+          <p class="lead">El escudo fiscal reduce el WACC de la emisora mediana en 0,49 puntos porcentuales, de 7,55 % a 6,91 %.</p>
+          <p class="lectura-titulo">Lectura del gráfico</p>
+          <ul class="lectura">
+            <li>Las dos series suben y bajan juntas: sus movimientos responden sobre todo al costo del patrimonio, que a su vez depende de la tasa libre de riesgo internacional y del riesgo país.</li>
+            <li>El WACC mediano se movió entre 5,60 % (2021) y 8,08 % (2024).</li>
+            <li>La reducción atribuible al escudo, en cambio, fue estable: entre 0,36 y 0,56 puntos porcentuales en todos los años.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Hallazgo 2 -->
+      <div class="hallazgo invertido">
+        <div class="hallazgo-figura" data-parallax="0.04">
+          <figure class="tarjeta grafico" style="margin:0">
+            <div class="grafico-cabeza">
+              <figcaption class="grafico-titulo">Reducción mediana del WACC por emisora</figcaption>
+              <span class="grafico-sub">2013–2025, en puntos porcentuales</span>
+            </div>
+            <div class="grafico-lienzo" id="g-ranking"></div>
+            <p class="grafico-nota">Reducción = WACC sin escudo − WACC con escudo. En verde, las tres emisoras con mayor reducción.</p>
+            <details class="datos-tabla"><summary>Ver los datos del gráfico</summary><div id="t-ranking"></div></details>
+          </figure>
+        </div>
+        <div data-revelar="izquierda">
+          <span class="hallazgo-num">2</span>
+          <h3>El beneficio es muy desigual entre empresas</h3>
+          <p class="lead">Va de alrededor de un punto porcentual en las emisoras que financian la mitad de su capital con deuda a cero en las que casi no se endeudan.</p>
+          <p class="lectura-titulo">Lectura del gráfico</p>
+          <ul class="lectura">
+            <li>Tres emisoras concentran los mayores beneficios: Pesquera Exalmar (1,08 p. p.), Alicorp (1,03) y Cementos Pacasmayo (0,96).</li>
+            <li>Cerro Verde, Andino Investment Holding, Atacocha y Backus no obtienen ninguna: su deuda financiera fue inferior al 5 % del activo en la mayoría de trimestres.</li>
+            <li>Que una empresa no aproveche el escudo no implica una mala decisión; puede reflejar una alta generación de caja propia.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Hallazgo 3 -->
+      <div class="hallazgo">
+        <div class="hallazgo-figura" data-parallax="0.04">
+          <figure class="tarjeta grafico" style="margin:0">
+            <div class="grafico-cabeza">
+              <figcaption class="grafico-titulo">Tasa efectiva mediana frente a tasa legal</figcaption>
+              <span class="grafico-sub">Impuesto a la renta, por año, 2013–2025</span>
+            </div>
+            <div class="leyenda" aria-hidden="true">
+              <span style="color:var(--serie-con)"><i></i><b style="color:var(--muted)">Tasa efectiva mediana</b></span>
+              <span style="color:var(--serie-sin)"><i class="discontinua"></i><b style="color:var(--muted)">Tasa legal</b></span>
+            </div>
+            <div class="grafico-lienzo" id="g-tasas"></div>
+            <p class="grafico-nota">Tasa legal: 30 % (2013-2014), 28 % (2015-2016, Ley N.º 30296) y 29,5 % (desde 2017, D. Leg. N.º 1261). Tasa efectiva sin observaciones atípicas.</p>
+            <details class="datos-tabla"><summary>Ver los datos del gráfico</summary><div id="t-tasas"></div></details>
+          </figure>
+        </div>
+        <div data-revelar="derecha">
+          <span class="hallazgo-num">3</span>
+          <h3>La tasa efectiva coincide prácticamente con la legal</h3>
+          <p class="lead">La tasa efectiva mediana, de 29,25 %, coincide prácticamente con la legal, por lo que usar la tasa de la ley para valorar el escudo es una aproximación razonable para la empresa típica, aunque no para cada trimestre.</p>
+          <p class="lectura-titulo">Lectura del gráfico</p>
+          <ul class="lectura">
+            <li>La tasa efectiva mediana siguió de cerca los cambios de la tasa legal: estuvo por encima de 30 % en 2013 y 2014 y bajó a 28,06 % en 2015, cuando la tasa legal pasó a 28 %.</li>
+            <li>En 2017, 2023 y 2025 la tasa efectiva mediana quedó más de dos puntos por debajo de la legal.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Hallazgo 4 -->
+      <div class="hallazgo invertido">
+        <div class="hallazgo-figura" data-parallax="0.04">
+          <figure class="tarjeta grafico" style="margin:0">
+            <div class="grafico-cabeza">
+              <figcaption class="grafico-titulo">Escudo fiscal sobre activos y peso de la deuda</figcaption>
+              <span class="grafico-sub">1 015 emisora-trimestres, 2013–2025</span>
+            </div>
+            <div class="leyenda" aria-hidden="true">
+              <span><i class="caja" style="background:var(--serie-sin);border-radius:50%;width:10px;height:10px"></i>Emisora-trimestre</span>
+              <span style="color:var(--serie-con)"><i></i><b style="color:var(--muted)">Recta de MCO</b></span>
+            </div>
+            <div class="grafico-lienzo" id="g-dispersion"></div>
+            <p class="grafico-nota">El escudo fiscal sobre activos se recorta en el percentil 99 solo para la visualización. La recta corresponde a mínimos cuadrados ordinarios.</p>
+          </figure>
+        </div>
+        <div data-revelar="izquierda">
+          <span class="hallazgo-num">4</span>
+          <h3>Más escudo se asocia con más deuda</h3>
+          <p class="lead">El escudo fiscal sobre activos se asocia de forma positiva y significativa con el peso de la deuda, incluso al comparar a cada empresa consigo misma. Debe leerse como una asociación, no como un efecto causal.</p>
+          <p class="lectura-titulo">Lectura del gráfico</p>
+          <ul class="lectura">
+            <li>Según el modelo con efectos fijos de empresa, un aumento de 0,1 puntos en el escudo sobre activos se asocia con un peso de la deuda 4,8 puntos porcentuales mayor en la misma empresa.</li>
+            <li>La nube de puntos tiene una pendiente positiva clara, pero hay un grupo numeroso de observaciones con escudo y deuda cercanos a cero: las emisoras que casi no se endeudan.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== PANEL DE RESULTADOS -->
+  <section class="seccion seccion-alt" aria-labelledby="titulo-panel" id="panel">
+    <div class="contenedor">
+      <p class="antetitulo">Panel de resultados</p>
+      <h2 id="titulo-panel" class="titulo-seccion">Emisora por emisora, y la solidez del modelo</h2>
+
+      <!-- c) Múltiplos -->
+      <div class="mt-12">
+        <div class="grid gap-6 lg:grid-cols-[1fr_1.1fr] lg:items-end">
+          <div data-revelar="izquierda">
+            <h3 class="text-2xl">WACC con y sin escudo de cada emisora</h3>
+            <ul class="lectura">
+              <li>El promedio esconde diferencias grandes entre empresas.</li>
+              <li>El costo del patrimonio pesa más en el WACC que el propio escudo fiscal: Atacocha tiene el WACC más alto de la muestra (10,41 %) y Engie uno de los más bajos (5,03 %).</li>
+              <li>La brecha entre ambos es varias veces mayor que cualquier reducción atribuible a los impuestos.</li>
+            </ul>
+          </div>
+          <div class="leyenda lg:justify-end" aria-hidden="true">
+            <span style="color:var(--serie-con)"><i></i><b style="color:var(--muted)">WACC con escudo (%)</b></span>
+            <span style="color:var(--serie-sin)"><i class="discontinua"></i><b style="color:var(--muted)">WACC sin escudo (%)</b></span>
+            <span>Cifra verde de cada panel: reducción mediana del WACC</span>
+          </div>
+        </div>
+        <div class="multiples mt-6" id="g-multiples" aria-label="20 gráficos pequeños, uno por emisora, ordenados de mayor a menor reducción del WACC"></div>
+        <p class="grafico-nota">Cada panel tiene su propia escala vertical. Los trimestres sin dato de WACC quedan en blanco.</p>
+      </div>
+
+      <!-- f) Coeficientes -->
+      <div class="mt-20 grid gap-8 lg:grid-cols-[1.25fr_1fr] lg:items-center">
+        <figure class="tarjeta grafico" style="margin:0">
+          <div class="grafico-cabeza">
+            <figcaption class="grafico-titulo">Coeficiente del escudo fiscal con intervalos al 95 %</figcaption>
+            <span class="grafico-sub">Modelo con efectos fijos de empresa · D/V (%)</span>
+          </div>
+          <div class="grafico-lienzo" id="g-coef"></div>
+          <p class="grafico-nota">Intervalos = coeficiente ± <span id="coef-tcrit">2,093</span> × error estándar agrupado por empresa (distribución t con 19 grados de libertad, el mismo criterio de los valores p del artículo).</p>
+          <details class="datos-tabla"><summary>Ver los datos del gráfico</summary><div id="t-coef"></div></details>
+        </figure>
+        <div data-revelar="derecha">
+          <h3 class="text-2xl">La asociación resiste al rezagar el escudo</h3>
+          <ul class="lectura">
+            <li>La asociación se mantiene con el escudo de uno y de cuatro trimestres antes: el coeficiente baja de 47,944 a 35,576 y a 23,675, pero sigue siendo positivo y significativo al 1 %.</li>
+            <li>Que una parte se pierda al rezagar el escudo es coherente con el componente mecánico; que el resto se mantenga indica que las emisoras con mayor escudo en el pasado sostienen también más deuda en el presente.</li>
+            <li>Por ello el resultado se interpreta como una asociación robusta y no como un efecto causal.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- e) Residuos -->
+      <div class="mt-20">
+        <div class="grid gap-6 lg:grid-cols-[1fr_1fr] lg:items-start">
+          <div data-revelar="izquierda">
+            <h3 class="text-2xl">Diagnóstico de residuos del modelo con efectos fijos de empresa</h3>
+            <p class="texto-sec mt-3">Modelo (2) de la Tabla 4: 1 015 observaciones de 20 emisoras.</p>
+          </div>
+          <ul class="lectura" data-revelar="derecha">
+            <li>No hay multicolinealidad: el VIF más alto es 1,27, muy por debajo de 5.</li>
+            <li>Sí hay heterocedasticidad entre emisoras (χ²(20) = 3 411,7; p &lt; 0,001) y autocorrelación de primer orden (F(1, 19) = 21,8; p &lt; 0,001); ambas quedan cubiertas por los errores agrupados por empresa.</li>
+            <li>La prueba de Pesaran no detecta dependencia entre emisoras (CD = −0,08; p = 0,933).</li>
+          </ul>
+        </div>
+        <div class="paneles-4 mt-8">
+          <figure class="tarjeta grafico" style="margin:0"><figcaption class="grafico-titulo">Histograma de residuos</figcaption><div class="grafico-lienzo" id="g-res-hist"></div></figure>
+          <figure class="tarjeta grafico" style="margin:0"><figcaption class="grafico-titulo">Gráfico Q-Q normal</figcaption><div class="grafico-lienzo" id="g-res-qq"></div></figure>
+          <figure class="tarjeta grafico" style="margin:0"><figcaption class="grafico-titulo">Residuos frente a valores ajustados</figcaption><div class="grafico-lienzo" id="g-res-ajust"></div></figure>
+          <figure class="tarjeta grafico" style="margin:0"><figcaption class="grafico-titulo">Residuo frente a su rezago (trimestre anterior)</figcaption><div class="grafico-lienzo" id="g-res-rezago"></div></figure>
+        </div>
+        <p class="grafico-nota">Residuos del modelo (2): D/V (%) sobre escudo fiscal / activos, ROA recortado en los percentiles 1 y 99, riesgo país, tasa legal y efectos fijos de empresa. El panel del rezago usa solo pares de trimestres consecutivos de la misma emisora.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== FIGURAS DEL ARTÍCULO -->
+  <section class="seccion" aria-labelledby="titulo-figuras" id="figuras">
+    <div class="contenedor">
+      <p class="antetitulo">Figuras del artículo</p>
+      <h2 id="titulo-figuras" class="titulo-seccion">Las cuatro figuras originales</h2>
+      <p class="entradilla">Tal como las genera <code>04_analisis.py</code> en la carpeta <code>salidas/</code>. Toca una figura para ampliarla.</p>
+      <div class="galeria mt-10" data-escalonar>
+        <button type="button" class="tarjeta tarjeta-clic figura-tarjeta" data-ampliar="assets/img/figuras/figura1_wacc_con_sin_escudo.webp" data-original="entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura1_wacc_con_sin_escudo.png" data-titulo="Figura 1. WACC con y sin escudo fiscal, mediana trimestral de las 20 emisoras, 2013–2025" data-alt="Figura 1 del artículo: WACC con y sin escudo fiscal">
+          <div class="marco"><img src="assets/img/figuras/figura1_wacc_con_sin_escudo.webp" width="1600" height="848" style="--ar:1600/848" alt="Figura 1 del artículo: WACC con y sin escudo fiscal, mediana trimestral" loading="lazy" decoding="async"></div>
+          <div class="pie"><strong>Figura 1</strong><span>WACC con y sin escudo fiscal, mediana trimestral de las 20 emisoras, 2013–2025</span></div>
+        </button>
+        <button type="button" class="tarjeta tarjeta-clic figura-tarjeta" data-ampliar="assets/img/figuras/figura2_reduccion_por_empresa.webp" data-original="entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura2_reduccion_por_empresa.png" data-titulo="Figura 2. Reducción mediana del WACC atribuible al escudo fiscal, por emisora, 2013–2025" data-alt="Figura 2 del artículo: reducción del WACC por emisora">
+          <div class="marco"><img src="assets/img/figuras/figura2_reduccion_por_empresa.webp" width="1600" height="1080" style="--ar:1600/1080" alt="Figura 2 del artículo: reducción mediana del WACC por emisora" loading="lazy" decoding="async"></div>
+          <div class="pie"><strong>Figura 2</strong><span>Reducción mediana del WACC atribuible al escudo fiscal, por emisora, 2013–2025</span></div>
+        </button>
+        <button type="button" class="tarjeta tarjeta-clic figura-tarjeta" data-ampliar="assets/img/figuras/figura3_riesgo_pais_ke.webp" data-original="entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura3_riesgo_pais_ke.png" data-titulo="Figura 3. Riesgo país (EMBIG Perú) y mediana del costo del patrimonio, 2013–2025" data-alt="Figura 3 del artículo: riesgo país y costo del patrimonio">
+          <div class="marco"><img src="assets/img/figuras/figura3_riesgo_pais_ke.webp" width="1600" height="860" style="--ar:1600/860" alt="Figura 3 del artículo: riesgo país y mediana del costo del patrimonio" loading="lazy" decoding="async"></div>
+          <div class="pie"><strong>Figura 3</strong><span>Riesgo país (EMBIG Perú) y mediana del costo del patrimonio, 2013–2025</span></div>
+        </button>
+        <button type="button" class="tarjeta tarjeta-clic figura-tarjeta" data-ampliar="assets/img/figuras/figura4_escudo_vs_deuda.webp" data-original="entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura4_escudo_vs_deuda.png" data-titulo="Figura 4. Escudo fiscal sobre activos y peso de la deuda, 2013–2025" data-alt="Figura 4 del artículo: escudo fiscal sobre activos y peso de la deuda">
+          <div class="marco"><img src="assets/img/figuras/figura4_escudo_vs_deuda.webp" width="1600" height="995" style="--ar:1600/995" alt="Figura 4 del artículo: escudo fiscal sobre activos frente al peso de la deuda" loading="lazy" decoding="async"></div>
+          <div class="pie"><strong>Figura 4</strong><span>Escudo fiscal sobre activos y peso de la deuda, 2013–2025</span></div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== MÉTODO -->
+  <section class="seccion seccion-alt" aria-labelledby="titulo-metodo" id="metodo">
+    <div class="contenedor">
+      <p class="antetitulo">Método</p>
+      <h2 id="titulo-metodo" class="titulo-seccion">De las fuentes públicas a los resultados</h2>
+      <p class="entradilla">La base se construyó por dos vías programáticas, sin descargas manuales ni datos transcritos. Cada script registra en <code>log_ejecucion.txt</code> la fecha, los endpoints, los códigos HTTP, las filas y el hash SHA-256 de cada archivo.</p>
+
+      <ol class="pasos mt-12" data-escalonar style="list-style:none;padding:0">
+        <li class="tarjeta paso paso-cero">
+          <span class="paso-num">0</span>
+          <h3>Diagnóstico de fuentes</h3>
+          <p>Prueba qué fuentes responden y qué permite su <code>robots.txt</code>. La API de la SMV dio tiempos de espera agotados; por eso se usó el portal de la BVL, que publica los mismos estados.</p>
+          <p><code>00_diagnostico_fuentes.py</code></p>
+        </li>
+        <li class="tarjeta paso">
+          <span class="paso-num">1</span>
+          <h3>API: BCRPData y Yahoo Finance</h3>
+          <p>EMBIG Perú e Índice General BVL desde la API pública del BCRP; precios mensuales de 20 acciones y bono del Tesoro a 10 años con <code>yfinance</code>.</p>
+          <p><code>01_extraccion_api.py</code></p>
+        </li>
+        <li class="tarjeta paso">
+          <span class="paso-num">2</span>
+          <h3>Raspado web de la BVL</h3>
+          <p>Reproduce las solicitudes internas del portal: código de cada emisor y estados financieros trimestrales individuales, con pausa de 1,5 s y User-Agent académico.</p>
+          <p><code>02_scraping_web.py</code></p>
+        </li>
+        <li class="tarjeta paso">
+          <span class="paso-num">3</span>
+          <h3>Limpieza</h3>
+          <p>Verifica hashes y dos identidades contables, lleva las series a frecuencia trimestral y marca los atípicos sin borrarlos: 1 039 × 29.</p>
+          <p><code>03_limpieza_datos.py</code></p>
+        </li>
+        <li class="tarjeta paso">
+          <span class="paso-num">4</span>
+          <h3>Análisis</h3>
+          <p>WACC con y sin escudo, panel con efectos fijos, Hausman y diagnóstico; genera las 6 tablas, las 4 figuras y el resumen.</p>
+          <p><code>04_analisis.py</code></p>
+        </li>
+      </ol>
+
+      <figure class="mt-12" style="margin-left:0;margin-right:0" data-revelar="arriba">
+        <button type="button" class="lienzo-figura" data-ampliar="assets/img/figuras/flujo_datos.svg" data-original="entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/figuras/flujo_datos.pdf" data-titulo="Flujo de extracción, limpieza y análisis de los datos" data-alt="Diagrama de flujo de los datos" aria-label="Ampliar el diagrama de flujo">
+          <img src="assets/img/figuras/flujo_datos.svg" width="1600" height="612" alt="Diagrama de flujo: BCRPData y Yahoo Finance alimentan 01_extraccion_api; el portal de la BVL alimenta 02_scraping_web; ambos guardan datos crudos con hash SHA-256; 03_limpieza_datos produce los datos procesados de 1 039 por 29; 04_analisis genera 6 tablas, 4 figuras y el resumen." loading="lazy" decoding="async">
+        </button>
+        <figcaption class="grafico-nota">Flujo de extracción, limpieza y análisis de los datos (figura del artículo). Los cuatro scripts de la cadena se ejecutan en orden. Toca el diagrama para ampliarlo.</figcaption>
+      </figure>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn btn-secundario" href="codigo.html#scripts"><span data-icono="codigo"></span>Ver los cinco scripts</a>
+        <a class="btn btn-enlace" href="https://github.com/NoemiRodrigo/Finanzas1-u2-escudo-fiscal" target="_blank" rel="noopener"><span data-icono="externo"></span>Repositorio de datos y código</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="pie"></div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+% =============================================================================
+% Antecedentes: marco teórico y estado del arte
+% =============================================================================
+\section{Antecedentes}
+
+\subsection{Marco teórico}
+
+\subsubsection{El escudo fiscal de la deuda}
+
+La legislación tributaria trata de manera distinta las dos formas de financiar una empresa. Los intereses de la deuda son un gasto deducible, mientras que los dividendos que reciben los accionistas se pagan con la utilidad que ya tributó. Esta asimetría crea un ahorro que depende de dos elementos: el gasto financiero del periodo y la tasa del impuesto. En su forma más simple,
+\begin{equation}
+  \text{Escudo fiscal}_{it} = \tau_t \times \text{Gasto financiero}_{it},
+  \label{eq:escudo}
+\end{equation}
+donde $\tau_t$ es la tasa del impuesto a la renta aplicable en el periodo $t$ y el gasto financiero corresponde a la empresa $i$. Si la deuda se mantiene de forma permanente, el valor presente de ese ahorro es igual a $\tau \times D$, y por eso los libros de texto afirman que el valor de una empresa endeudada supera al de una empresa idéntica sin deuda. \textcite{danielson2023} recuerda que esta fórmula supone flujos perpetuos; cuando un proyecto tiene vida útil finita, el valor del escudo depende del plazo, del calendario de amortización de la deuda y de la tasa marginal, y el WACC calculado con la fórmula perpetua puede quedar por encima o por debajo del adecuado.
+
+La ecuación (\ref{eq:escudo}) también deja ver las condiciones para que el escudo exista en la práctica. La empresa necesita una utilidad imponible contra la cual deducir los intereses; si registra pérdidas, el ahorro se posterga o se pierde. Por otro lado, la tasa relevante no siempre coincide con la legal, porque las empresas reducen su carga tributaria mediante otras deducciones, como la depreciación, o con estrategias de planificación. A estas deducciones distintas de los intereses la literatura las llama escudos fiscales no provenientes de la deuda, y compiten con el escudo de la deuda: una empresa que ya deduce mucha depreciación gana menos con cada sol adicional de intereses \parencite{ali2022,sakir2026}.
+
+\subsubsection{Escudo fiscal y costo promedio ponderado de capital}
+
+El WACC combina el costo de las dos fuentes de financiamiento según su peso en el valor de la empresa:
+\begin{equation}
+  \text{WACC} = \frac{E}{V}\,k_e + \frac{D}{V}\,k_d\,(1-\tau),
+  \label{eq:wacc}
+\end{equation}
+donde $E$ es el patrimonio, $D$ la deuda financiera, $V=D+E$, $k_e$ el costo del patrimonio y $k_d$ el costo de la deuda antes de impuestos. El factor $(1-\tau)$ es la forma en que el escudo fiscal entra en el costo de capital: abarata la deuda en la proporción de la tasa del impuesto. Si se elimina ese factor se obtiene un WACC hipotético sin escudo, y la diferencia entre ambos,
+\begin{equation}
+  \Delta\text{WACC} = \text{WACC}_{\text{sin escudo}} - \text{WACC} = \frac{D}{V}\,k_d\,\tau,
+  \label{eq:reduccion}
+\end{equation}
+mide en puntos porcentuales cuánto rebaja el beneficio tributario el costo de capital. La ecuación (\ref{eq:reduccion}) muestra que la reducción depende del peso de la deuda, de su costo y de la tasa; basta que uno de los tres sea pequeño para que el efecto sea pequeño.
+
+El costo del patrimonio no se observa y se estima con un modelo de valoración de activos. El más usado es el modelo de valoración de activos de capital (CAPM), que suma a la tasa libre de riesgo una prima proporcional a la beta de la acción. En mercados emergentes es habitual añadir el riesgo país, aunque la forma de hacerlo importa: \textcite{aguilar2024} muestran, para el sector energético ecuatoriano, que aplicar sin ajustes la tasa y la prima de Estados Unidos junto con el riesgo país castiga dos veces el mismo riesgo y sobreestima el WACC, cuyas estimaciones van de 12,63\,\% a 29,70\,\% según el método. Por su parte, \textcite{rojo2024} proponen un CAPM condicionado a la tasa efectiva de impuestos y encuentran, con datos españoles, que los cambios en la tributación corporativa explican los rendimientos esperados de las acciones; es decir, el impuesto no solo afecta al término de la deuda, sino también al costo del patrimonio.
+
+\subsubsection{Teorías de la estructura de capital}
+
+Dos teorías organizan la discusión sobre cuánto debe endeudarse una empresa. La teoría del trade-off sostiene que existe un nivel de deuda que equilibra el beneficio marginal del escudo fiscal con el costo marginal de las dificultades financieras; por debajo de ese nivel, más deuda crea valor, y por encima lo destruye. La teoría del orden jerárquico (pecking order), en cambio, parte de la información asimétrica entre directivos e inversionistas y predice que las empresas prefieren financiarse primero con utilidades retenidas, luego con deuda y, solo al final, con nuevas acciones; en ella el escudo fiscal ocupa un lugar secundario y las empresas más rentables se endeudan menos porque generan sus propios fondos \parencite{oliveira2026,pacheco2026}.
+
+Las dos teorías ofrecen predicciones contrastables. Si domina el trade-off, el endeudamiento debería crecer con el beneficio tributario y la rentabilidad debería asociarse positivamente con la deuda, porque las empresas rentables tienen más utilidad que proteger. Si domina el orden jerárquico, la rentabilidad debería asociarse negativamente con el endeudamiento. Ninguna de las dos se cumple de manera pura en los datos: la evidencia reciente sugiere que las empresas combinan ambos comportamientos según su tamaño, su edad y el ciclo económico \parencite{choi2024,oliveira2026}.
+
+\subsection{Estado del arte}
+
+\subsubsection{Escudo fiscal y endeudamiento}
+
+El antecedente más próximo a este estudio es el de \textcite{pinillos2026}, que analiza 61 empresas no financieras listadas en Chile, Colombia, México y Perú entre 2013 y 2023, con un panel balanceado de 671 observaciones anuales de Bloomberg. Miden el escudo fiscal como el gasto por intereses multiplicado por la tasa efectiva y dividido entre los activos totales, prácticamente la misma variable que se usa en este artículo. Encuentran que el escudo contemporáneo se asocia positivamente con el apalancamiento, pero la significancia desaparece cuando el escudo se rezaga un periodo y la descomposición de Mundlak muestra que la relación proviene sobre todo de diferencias persistentes entre empresas y no de cambios dentro de cada empresa. Por eso concluyen que debe interpretarse como asociación y no como efecto causal. Cuando reconstruyen el escudo con la tasa legal en lugar de la efectiva, la relación sigue siendo positiva y significativa.
+
+En Indonesia, \textcite{sakir2026} estudian 136 empresas manufactureras entre 2010 y 2024 (2\,040 observaciones) y encuentran que los escudos fiscales de la deuda, junto con la tangibilidad de los activos, la rentabilidad y el riesgo, se asocian positivamente con el apalancamiento, y que este a su vez se asocia con un mayor valor de la empresa. Su análisis de mediación indica que la estructura de capital transmite solo parte de los atributos de la empresa al valor de mercado. En multinacionales energéticas del Reino Unido y Estados Unidos, \textcite{ali2022} hallan, por el contrario, que la tasa efectiva de impuestos tiene una relación negativa y no significativa con el endeudamiento, mientras que los escudos no provenientes de la deuda se asocian positivamente con la deuda de largo plazo, lo que interpretan como apoyo mixto a las teorías.
+
+Los estudios sobre ajuste dinámico matizan la idea de un nivel óptimo fijo. \textcite{choi2024}, con 271 empresas coreanas entre 1995 y 2021 y estimaciones por el método generalizado de momentos (GMM), muestran que en periodos de estabilidad la estructura de capital responde sobre todo a factores internos como la rentabilidad, mientras que en las crisis pesan más las condiciones macroeconómicas, y que el ajuste hacia el endeudamiento objetivo es más lento en las recesiones. En pequeñas y medianas empresas portuguesas, \textcite{pacheco2026} encuentran un ajuste parcial hacia un nivel objetivo, pero con una rentabilidad que se comporta como predice el orden jerárquico y con determinantes del trade-off que pierden poder explicativo. \textcite{oliveira2026}, con 6\,469 empresas textiles portuguesas entre 2010 y 2022, confirman que la rentabilidad, la liquidez y el riesgo reducen el endeudamiento y que la tasa efectiva de impuestos tiene un efecto negativo sobre la deuda, resultado que asocian más al orden jerárquico que al trade-off.
+
+\subsubsection{Endeudamiento, desempeño y valor de la empresa}
+
+Una segunda línea de trabajos pregunta si endeudarse mejora o empeora los resultados de la empresa. \textcite{karaca2025} estiman una regresión cuantílica por el método de momentos para empresas manufactureras de Borsa Istanbul entre 2005 y 2023 y encuentran una relación en forma de U invertida: la deuda aumenta el valor de la empresa en los cuantiles bajos, pero más allá de un umbral lo reduce, lo que coincide con la lógica del trade-off. \textcite{arhinful2025} analizan 750 empresas no financieras de la Bolsa de Nueva York entre 2003 y 2020 y concluyen que proporciones de deuda de 50\,\%, 61,8\,\% y 70\,\% se asocian con mejoras del rendimiento sobre activos y sobre patrimonio. En el extremo opuesto, \textcite{tesema2024} encuentra, para 85 manufactureras etíopes entre 2017 y 2021, que el endeudamiento total y el de largo plazo reducen la rentabilidad operativa y financiera, en línea con el orden jerárquico.
+
+El tipo de deuda también importa. \textcite{bilgin2023} muestran que, en empresas de Borsa Istanbul, el crédito bancario de largo plazo y los créditos no monetarios, como las cartas de crédito y de garantía, mejoran la rentabilidad, mientras que el crédito de corto plazo no tiene efecto significativo; parte de la explicación es que las empresas prefieren el crédito bancario a la emisión de acciones por el escudo fiscal de los intereses. Para el caso peruano, \textcite{huaman2025} estudian cuatro empresas industriales de la BVL y encuentran que la rentabilidad sobre el patrimonio explica el valor económico agregado mejor que el WACC, que muestra una relación débil con las demás variables.
+
+\subsubsection{Impuestos, costo de la deuda y costo del patrimonio}
+
+El efecto del escudo fiscal sobre el costo de capital no se agota en el factor $(1-\tau)$. \textcite{fischer2024} desarrollan un modelo de equilibrio general en el que el escudo fiscal hace óptimo un mayor apalancamiento, aumenta la oferta de deuda corporativa y vuelve más atractivas las acciones para los hogares. El resultado es una tasa de interés antes de impuestos más alta, que compensa parcialmente, aunque no del todo, la reducción del costo de la deuda después de impuestos. Si esto ocurre, el $k_d$ observado ya incorpora parte del efecto del escudo, y la diferencia calculada con la ecuación (\ref{eq:reduccion}) sería una cota superior del beneficio neto.
+
+Otros trabajos examinan cómo la conducta tributaria de la empresa afecta lo que le cobran los acreedores. \textcite{nguyen2022}, con 207 empresas de la Bolsa de Ciudad Ho Chi Minh entre 2008 y 2016, no encuentran una relación concluyente entre la elusión tributaria, la propiedad institucional y el costo de la deuda, y lo atribuyen a que los bancos vietnamitas prestan mirando sobre todo los resultados del negocio. En Irak, \textcite{alrefiay2025} hallan que la elusión tributaria eleva el costo de la deuda, aunque una mayor divulgación del riesgo tributario modera ese efecto. Ambos estudios sugieren que el ahorro fiscal no es gratuito cuando se obtiene mediante prácticas que los acreedores perciben como riesgosas.
+
+\subsubsection{Tasa efectiva y planificación tributaria}
+
+La tasa que entra en la ecuación (\ref{eq:wacc}) suele ser la legal, pero la que soporta la empresa es la efectiva, y ambas pueden diferir de forma sistemática. \textcite{thayyib2025} muestra que las multinacionales estadounidenses grandes y rentables reducen su tasa efectiva mediante el traslado de utilidades a territorios de baja tributación, y que las empresas más endeudadas amplían la brecha entre la utilidad contable y la tributaria aprovechando la subcapitalización, con efectos sobre la base imponible de los países emergentes. \textcite{sastrodiharjo2024}, con 90 empresas de la Bolsa de Indonesia entre 2017 y 2020, encuentran que la estructura de propiedad y la gestión de utilidades influyen en la elusión tributaria: la propiedad institucional y la de grandes accionistas la favorecen, mientras que la propiedad de los directivos la reduce. Para este artículo, la consecuencia es práctica: comparar la tasa efectiva con la legal permite saber si el escudo calculado con la tasa legal es una aproximación razonable.
+
+\subsubsection{Costo de capital en mercados emergentes}
+
+El cálculo del WACC en economías emergentes enfrenta mercados de acciones poco líquidos, betas inestables y la necesidad de incorporar el riesgo país. Además de la propuesta de \textcite{aguilar2024}, \textcite{meneses2026} estudian 86 empresas brasileñas entre 2010 y 2021 y muestran que las prácticas ambientales, sociales y de gobierno corporativo pueden elevar temporalmente el WACC por sus costos de implementación, pero lo reducen en el largo plazo al disminuir el riesgo financiero. Su trabajo confirma que el costo de capital de las empresas emergentes responde a factores que van más allá de la estructura de financiamiento.
+
+\subsubsection{El marco tributario peruano}
+
+En el Perú, las rentas empresariales se gravan como rentas de tercera categoría. La tasa fue de 30\,\% hasta 2014. La Ley N.º 30296 estableció una reducción escalonada: 28\,\% para 2015 y 2016, 27\,\% para 2017 y 2018, y 26\,\% desde 2019 \parencite{ley30296}. Antes de que se aplicara el segundo tramo, el Decreto Legislativo N.º 1261 fijó la tasa en 29,5\,\% a partir de 2017 \parencite{dleg1261}. Estos cambios son exógenos a las decisiones de financiamiento de cada empresa y ofrecen una variación de la tasa legal que se aprovecha en el análisis de este artículo.
+
+\subsubsection{Síntesis y vacío de investigación}
+
+La Tabla~\ref{tab:literatura} resume los 20 estudios revisados. La literatura coincide en que el escudo fiscal se asocia con más endeudamiento, pero discrepa sobre su intensidad y sobre la importancia relativa de los impuestos frente a la rentabilidad y a las condiciones macroeconómicas. La mayoría de trabajos mide el escudo con datos anuales de bases comerciales y se concentra en el endeudamiento o en el valor de la empresa, no en el costo de capital. Para el Perú solo se encontró un estudio que incluye empresas locales dentro de una muestra regional \parencite{pinillos2026} y otro que analiza el WACC de cuatro empresas \parencite{huaman2025}. Queda por medir, con datos trimestrales y construidos a partir de las fuentes públicas peruanas, cuánto reduce el escudo fiscal el WACC de cada emisora y si esa reducción se relaciona con el endeudamiento.
+
+% ---------- Tabla resumen de la literatura ----------
+{\footnotesize
+\setstretch{1.0}
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{6.0cm}}
+\caption{Síntesis de los estudios revisados (2022--2026)}\label{tab:literatura}\\
+\toprule
+Estudio & Contexto y muestra & Método & Hallazgo principal \\
+\midrule
+\endfirsthead
+\multicolumn{4}{l}{\textit{Tabla \ref{tab:literatura} (continuación)}}\\
+\toprule
+Estudio & Contexto y muestra & Método & Hallazgo principal \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\textcite{pinillos2026} & Chile, Colombia, México y Perú; 61 empresas, 2013--2023 & Panel EF/EA, Mundlak & Escudo de la deuda asociado positivamente con el apalancamiento; relación no causal y dominada por diferencias entre empresas. \\
+\textcite{huaman2025} & Perú; 4 industriales de la BVL & Regresión lineal & La rentabilidad explica el EVA mejor que el WACC. \\
+\textcite{danielson2023} & Ejemplos numéricos & Modelo teórico & Con vida útil finita, el WACC de fórmula perpetua puede sesgar la tasa de descuento. \\
+\textcite{sakir2026} & Indonesia; 136 manufactureras, 2010--2024 & Panel en dos etapas, mediación & Escudos de la deuda asociados con más apalancamiento; la deuda media parte del efecto sobre el valor. \\
+\textcite{karaca2025} & Turquía; manufactureras, 2005--2023 & MMQR, jackknife, LA-VAR & Relación en U invertida entre deuda y valor de la empresa. \\
+\textcite{ali2022} & Reino Unido y EE.\,UU.; multinacionales energéticas, 2011--2019 & MCO, EF y EA & Tasa efectiva no significativa; escudos no provenientes de la deuda elevan la deuda de largo plazo. \\
+\textcite{aguilar2024} & Ecuador; sector energético & Cuatro métodos de WACC & Sumar riesgo país y prima de EE.\,UU. sin ajuste sobreestima el WACC. \\
+\textcite{rojo2024} & España; datos macro y de mercado & CAPM condicional & Cambios en la tasa efectiva explican el costo del patrimonio. \\
+\textcite{fischer2024} & Economía estilizada & Equilibrio general & El escudo eleva la tasa de interés antes de impuestos y compensa en parte su beneficio. \\
+\textcite{bilgin2023} & Turquía; empresas de Borsa Istanbul & Panel & El crédito de largo plazo y el no monetario mejoran la rentabilidad. \\
+\textcite{nguyen2022} & Vietnam; 207 empresas, 2008--2016 & MCGF & Sin relación concluyente entre elusión tributaria y costo de la deuda. \\
+\textcite{alrefiay2025} & Irak; 33 empresas, 2016--2021 & Regresión, MCG & La elusión tributaria eleva el costo de la deuda; la divulgación del riesgo lo modera. \\
+\textcite{meneses2026} & Brasil; 86 empresas, 2010--2021 & MCO, VAR, FMOLS & Prácticas ESG elevan el WACC en el corto plazo y lo reducen en el largo. \\
+\textcite{pacheco2026} & Portugal; pymes, 2015--2024 & GMM dinámico & Ajuste parcial al objetivo; la rentabilidad sigue el orden jerárquico. \\
+\textcite{oliveira2026} & Portugal; 6\,469 empresas, 2010--2022 & Panel condicional & Tasa efectiva y rentabilidad reducen la deuda; predomina el orden jerárquico. \\
+\textcite{arhinful2025} & EE.\,UU.; 750 empresas de la NYSE, 2003--2020 & EF, EA y GMM & Niveles de deuda de 50\,\% a 70\,\% mejoran ROA y ROE. \\
+\textcite{tesema2024} & Etiopía; 85 manufactureras, 2017--2021 & EA y GMM en dos etapas & La deuda reduce la rentabilidad, en línea con el orden jerárquico. \\
+\textcite{thayyib2025} & EE.\,UU.; multinacionales & EF con errores Driscoll-Kraay & Las empresas grandes y rentables reducen su tasa efectiva; las endeudadas amplían la brecha entre utilidad contable y tributaria. \\
+\textcite{choi2024} & Corea del Sur; 271 empresas, 1995--2021 & GMM dinámico & En crisis pesan los factores macroeconómicos; el ajuste es más lento. \\
+\textcite{sastrodiharjo2024} & Indonesia; 90 empresas, 2017--2020 & Regresión múltiple & La estructura de propiedad influye en la elusión tributaria. \\
+\end{longtable}
+\vspace{-8pt}
+\noindent\textit{Nota.} EF = efectos fijos; EA = efectos aleatorios; MCO = mínimos cuadrados ordinarios; MCG(F) = mínimos cuadrados generalizados (factibles); GMM = método generalizado de momentos; MMQR = regresión cuantílica por el método de momentos; FMOLS = MCO completamente modificados. Elaboración propia a partir de los estudios citados.\par
+}

@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 01 de 20 — pinillos2026
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{01}
+\renewcommand{\TituloES}{Escudos fiscales de la deuda y estructura de capital: evidencia de panel de empresas no financieras cotizadas en Chile, Colombia, México y Perú, 2013--2023}
+\renewcommand{\TituloEN}{Debt tax shields and capital structure: Panel evidence from non-financial listed firms in Chile, Colombia, Mexico, and Peru, 2013--2023}
+\renewcommand{\Autores}{J. A. Pinillos-Villamizar, H. Macías, L. Castrillon, R. Eslava y J. Ortega}
+\renewcommand{\Revista}{\textit{Journal of Risk and Financial Management} · 2026}
+\renewcommand{\Muestra}{61 empresas no financieras del MILA (671 obs.)}
+\renewcommand{\Periodo}{2013--2023, anual}
+\renewcommand{\FuenteDatos}{Bloomberg}
+\renewcommand{\Metodo}{Efectos fijos y aleatorios; especificación de Mundlak}
+
+\renewcommand{\Contexto}{En América Latina las empresas cotizadas se financian en mercados de capitales poco profundos, muy dependientes del banco y con sistemas tributarios distintos. Según el \textit{trade-off}, deducir los intereses incentiva el endeudamiento, pero la evidencia para la región es escasa.}
+
+\renewcommand{\Problema}{No se sabe si el escudo fiscal de la deuda se asocia de forma robusta con el apalancamiento en la región, ni si esa asociación refleja diferencias permanentes entre empresas o cambios dentro de cada una.}
+
+\renewcommand{\Objetivo}{Examinar la asociación entre el escudo fiscal de la deuda (EFD) y el apalancamiento de 61 empresas no financieras cotizadas de Chile, Colombia, México y Perú.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Panel perfectamente balanceado: 61 empresas \texttimes{} 11 años = 671 observaciones.
+  \item EFD = gasto por intereses \texttimes{} tasa efectiva del impuesto a la renta, dividido entre el activo total.
+  \item Efectos fijos y aleatorios, efectos aleatorios correlacionados (Mundlak) y un modelo ampliado con liquidez.
+  \item Robustez: EFD rezagado, winsorización, tasa legal y control del escudo no relacionado con la deuda.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item El EFD contemporáneo se asocia positivamente con el apalancamiento, aunque su magnitud y significancia cambian según el modelo.
+  \item Rezagado deja de ser significativo; con winsorización crece mucho; con la tasa legal sigue positivo y significativo.
+  \item Mundlak: la relación viene sobre todo de diferencias persistentes entre empresas.
+  \item La rentabilidad (ROA) no es significativa: no hay respaldo robusto a la jerarquía financiera.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{671}
+\renewcommand{\CifraTexto}{observaciones empresa-año de cuatro países del MILA, entre ellos el Perú}
+
+\renewcommand{\Conclusiones}{La relación entre escudo fiscal y deuda es coherente con el \textit{trade-off}, pero debe leerse como una asociación contemporánea y no como un efecto causal del escudo sobre el financiamiento. Para interpretar la evidencia de la región es clave separar la heterogeneidad entre empresas de la dinámica dentro de cada empresa.}
+
+\renewcommand{\ReferenciaAPA}{Pinillos-Villamizar, J. A., Macías, H., Castrillon, L., Eslava, R. y Ortega, J. (2026). Debt tax shields and capital structure: Panel evidence from non-financial listed firms in Chile, Colombia, Mexico, and Peru, 2013--2023. \textit{Journal of Risk and Financial Management, 19}(10), Artículo 743. \url{https://doi.org/10.3390/jrfm19100743}}
+\renewcommand{\DOI}{10.3390/jrfm19100743}
+
+\begin{document}
+\HacerPoster
+\end{document}

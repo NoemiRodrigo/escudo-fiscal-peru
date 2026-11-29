@@ -1,0 +1,41 @@
+\documentclass[border=2pt]{standalone}
+% Fuente del diagrama de flujo (Figura 1). Se compila aparte y se inserta como PDF.
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled=0.90]{helvet}
+\usepackage{xcolor}
+\definecolor{verdeuncp}{HTML}{1F5C2E}
+\definecolor{doradouncp}{HTML}{D4A017}
+\definecolor{grisclaro}{HTML}{F3F5F1}
+\definecolor{grisoscuro}{HTML}{4A4A48}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\footnotesize,
+  fuente/.style={draw=verdeuncp,fill=grisclaro,rounded corners=2pt,minimum width=2.9cm,minimum height=0.9cm,align=center,line width=0.6pt},
+  script/.style={draw=verdeuncp,fill=verdeuncp,text=white,rounded corners=2pt,minimum width=3.0cm,minimum height=0.9cm,align=center,font=\sffamily\footnotesize\bfseries},
+  datos/.style={draw=doradouncp,fill=doradouncp!15,cylinder,shape border rotate=90,aspect=0.18,minimum width=2.7cm,minimum height=1.1cm,align=center,line width=0.6pt},
+  flecha/.style={-{Stealth[length=5pt]},line width=0.7pt,color=grisoscuro},
+  node distance=0.55cm and 0.8cm]
+  \node[fuente] (bcrp) {BCRPData\\(API)};
+  \node[fuente,below=of bcrp] (yahoo) {Yahoo Finance\\(API, \texttt{yfinance})};
+  \node[fuente,below=of yahoo] (bvl) {Portal BVL\\(raspado web)};
+  \node[script,right=of yahoo,yshift=0.75cm] (s1) {01\_extraccion\_api};
+  \node[script,right=of bvl] (s2) {02\_scraping\_web};
+  \node[datos,right=of s1,yshift=-0.75cm] (crudos) {datos\_crudos\\[-1pt]\scriptsize(hash SHA-256)};
+  \node[script,right=of crudos] (s3) {03\_limpieza\_datos};
+  \node[datos,below=1.6cm of s3] (proc) {datos\_procesados\\[-1pt]\scriptsize 1\,039 $\times$ 29};
+  \node[script,left=of proc] (s4) {04\_analisis};
+  \node[fuente,left=of s4,minimum width=3.4cm] (sal) {salidas: 6 tablas,\\4 figuras y resumen};
+  \draw[flecha] (bcrp.east) -- (s1.west);
+  \draw[flecha] (yahoo.east) -- (s1.west);
+  \draw[flecha] (bvl.east) -- (s2.west);
+  \draw[flecha] (s1.east) -- (crudos.west);
+  \draw[flecha] (s2.east) -- (crudos.west);
+  \draw[flecha] (crudos.east) -- (s3.west);
+  \draw[flecha] (s3.south) -- (proc.north);
+  \draw[flecha] (proc.west) -- (s4.east);
+  \draw[flecha] (s4.west) -- (sal.east);
+\end{tikzpicture}
+\end{document}

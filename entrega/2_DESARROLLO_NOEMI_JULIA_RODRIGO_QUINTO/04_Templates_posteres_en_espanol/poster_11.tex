@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 11 de 20 — nguyen2022
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{11}
+\renewcommand{\TituloES}{Relación de la elusión tributaria y la propiedad institucional con el costo de la deuda empresarial}
+\renewcommand{\TituloEN}{Relationship between tax avoidance and institutional ownership over business cost of debt}
+\renewcommand{\Autores}{M. H. Nguyen, T. T. P. Tran y M. V. Pham}
+\renewcommand{\Revista}{\textit{Cogent Economics \& Finance} · 2022}
+\renewcommand{\Muestra}{207 empresas de la HOSE, Vietnam (1863 obs.)}
+\renewcommand{\Periodo}{2008--2016, anual}
+\renewcommand{\FuenteDatos}{Estados financieros publicados en vietstock.com}
+\renewcommand{\Metodo}{Efectos aleatorios con MCGF (modelo de Lim, 2009)}
+
+\renewcommand{\Contexto}{Las empresas aprovechan el régimen tributario para reducir su base imponible y pagar menos impuestos. La literatura internacional encuentra que la elusión tributaria y la propiedad institucional reducen el costo de la deuda, porque el ahorro de impuestos y una mejor supervisión bajan el riesgo para el acreedor.}
+
+\renewcommand{\Problema}{El efecto de la elusión tributaria y de la propiedad institucional sobre la política de deuda de las empresas de Vietnam está poco investigado.}
+
+\renewcommand{\Objetivo}{Identificar el efecto de la elusión tributaria y de la propiedad institucional sobre el costo de la deuda de las empresas cotizadas en Vietnam.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item 207 empresas de la Bolsa de Ho Chi Minh (HOSE), sin bancos, financieras, aseguradoras ni inmobiliarias: 1863 observaciones.
+  \item Costo de la deuda = gasto por intereses / deuda total; elusión medida con diferencias entre utilidad contable y tributaria.
+  \item Modelo de Lim (2009) con efectos aleatorios y mínimos cuadrados generalizados factibles (MCGF).
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item La elusión tributaria no tiene efecto estadísticamente significativo sobre el costo de la deuda.
+  \item La propiedad institucional tampoco lo tiene.
+  \item El resultado contrasta con los estudios previos de otros países.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{Sin efecto}
+\renewcommand{\CifraTexto}{significativo de la elusión ni de la propiedad institucional sobre el costo de la deuda}
+
+\renewcommand{\Conclusiones}{Los bancos vietnamitas no consideran la elusión tributaria ni la estructura de propiedad como señales de solvencia: prestan según los resultados y la eficiencia de la gestión, y esa práctica no muestra señales de cambiar. Los autores sugieren incluir factores externos, como las tasas de interés y la inflación, en estudios futuros.}
+
+\renewcommand{\ReferenciaAPA}{Nguyen, M. H., Tran, T. T. P. y Pham, M. V. (2022). Relationship between tax avoidance and institutional ownership over business cost of debt. \textit{Cogent Economics \& Finance, 10}(1), Artículo 2026005. \url{https://doi.org/10.1080/23322039.2022.2026005}}
+\renewcommand{\DOI}{10.1080/23322039.2022.2026005}
+\renewcommand{\TamCuerpo}{13.4}
+\renewcommand{\InterCuerpo}{17.6}
+
+\begin{document}
+\HacerPoster
+\end{document}

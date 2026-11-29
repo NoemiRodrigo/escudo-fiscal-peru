@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos y código · Escudo fiscal · Perú</title>
+<meta name="description" content="Scripts de Python, tablas de salidas, figuras, hashes SHA-256, datos crudos y procesados y README del trabajo sobre el escudo fiscal y el costo de capital (Finanzas I, UNCP).">
+<meta name="author" content="Noemi Julia Rodrigo Quinto">
+<meta name="theme-color" content="#131F24">
+<link rel="icon" href="assets/img/icono.svg" type="image/svg+xml">
+<script>
+  (function () {
+    try { var t = localStorage.getItem("tema"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js-anim");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/estilos.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.js"></script>
+<script>window.Prism = window.Prism || {}; window.Prism.manual = true;</script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-core.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-markup.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-markdown.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-latex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-python.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-json.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-csv.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="assets/js/comun.js"></script>
+<script defer src="assets/js/explorador.js"></script>
+<script defer src="assets/js/codigo.js"></script>
+</head>
+<body data-pagina="codigo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div id="cabecera" class="cabecera-reserva"></div>
+
+<main id="contenido" tabindex="-1">
+  <section class="cabeza-pagina" aria-labelledby="titulo-pagina">
+    <div class="heroe-fondo" aria-hidden="true"></div>
+    <div class="contenedor" style="position:relative">
+      <p class="miga"><a href="index.html">Inicio</a> / Datos y código</p>
+      <h1 id="titulo-pagina" data-revelar="heroe">Base de datos y <span class="acento">código</span></h1>
+      <p class="entradilla" data-revelar="heroe">La base se construyó íntegramente con código reproducible. Aquí están los scripts, las tablas y figuras que generan, los hashes para verificar los datos y los archivos para descargar.</p>
+      <nav class="mt-8 flex flex-wrap gap-2" aria-label="Secciones de esta página" data-revelar="heroe">
+        <a class="chip" href="#scripts">Scripts</a><a class="chip" href="#tablas">Tablas</a><a class="chip" href="#figuras">Figuras</a>
+        <a class="chip" href="#hashes">Hashes SHA-256</a><a class="chip" href="#descargas">Descargas</a><a class="chip" href="#readme">README</a><a class="chip" href="#explorador-seccion">Explorador</a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Scripts -->
+  <section class="seccion" style="padding-top:40px" aria-labelledby="titulo-scripts" id="scripts">
+    <div class="contenedor">
+      <p class="antetitulo">Scripts de Python</p>
+      <h2 id="titulo-scripts" class="titulo-seccion">Del diagnóstico al análisis</h2>
+      <p class="entradilla">Un script de diagnóstico y cuatro scripts que se ejecutan en orden. Cada uno registra su ejecución en <code>log_ejecucion.txt</code>.</p>
+      <div class="pestanas mt-8" role="tablist" aria-label="Scripts" id="pestanas-scripts"></div>
+      <div class="mt-6" id="panel-script" role="tabpanel"></div>
+    </div>
+  </section>
+
+  <!-- Tablas -->
+  <section class="seccion seccion-alt" aria-labelledby="titulo-tablas" id="tablas">
+    <div class="contenedor">
+      <p class="antetitulo">Salidas</p>
+      <h2 id="titulo-tablas" class="titulo-seccion">Las seis tablas del artículo</h2>
+      <p class="entradilla">Leídas de los archivos <code>.csv</code> que genera <code>04_analisis.py</code> en <code>salidas/</code>, con el título y la nota de su versión <code>.tex</code>.</p>
+      <div class="mt-10 grid grid-cols-1 gap-8" id="lista-tablas"></div>
+    </div>
+  </section>
+
+  <!-- Figuras -->
+  <section class="seccion" aria-labelledby="titulo-figuras" id="figuras">
+    <div class="contenedor">
+      <p class="antetitulo">Salidas</p>
+      <h2 id="titulo-figuras" class="titulo-seccion">Las cuatro figuras</h2>
+      <p class="entradilla">Generadas por <code>04_analisis.py</code>. Toca una figura para ampliarla; desde el visor se abre el PNG original. Las versiones animadas están en la <a href="index.html#hallazgos">página de inicio</a>.</p>
+      <div class="galeria mt-10" data-escalonar>
+        <button type="button" class="tarjeta tarjeta-clic figura-tarjeta" data-ampliar="assets/img/figuras/figura1_wacc_con_sin_escudo.webp" data-original="entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura1_wacc_con_sin_escudo.png" data-titulo="Figura 1. WACC con y sin escudo fiscal, mediana trimestral de las 20 emisoras, 2013–2025" data-alt="Figura 1 del artículo: WACC con y sin escudo fiscal">
+          <div class="marco"><img src="assets/img/figuras/figura1_wacc_con_sin_escudo.webp" width="1600" height="848" style="--ar:1600/848" alt="Figura 1: WACC con y sin escudo fiscal, mediana trimestral" loading="lazy" decoding="async"></div>
+          <div class="pie"><strong>figura1_wacc_con_sin_escudo.png</strong><span>WACC con y sin escudo fiscal, mediana trimestral de las 20 emisoras, 2013–2025</span></div>
+        </button>
+        <button type="button" class="tarjeta tarjeta-clic figura-tarjeta" data-ampliar="assets/img/figuras/figura2_reduccion_por_empresa.webp" data-original="entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura2_reduccion_por_empresa.png" data-titulo="Figura 2. Reducción mediana del WACC atribuible al escudo fiscal, por emisora, 2013–2025" data-alt="Figura 2 del artículo: reducción del WACC por emisora">
+          <div class="marco"><img src="assets/img/figuras/figura2_reduccion_por_empresa.webp" width="1600" height="1080" style="--ar:1600/1080" alt="Figura 2: reducción mediana del WACC por emisora" loading="lazy" decoding="async"></div>
+          <div class="pie"><strong>figura2_reduccion_por_empresa.png</strong><span>Reducción mediana del WACC atribuible al escudo fiscal, por emisora, 2013–2025</span></div>
+        </button>
+        <button type="button" class="tarjeta tarjeta-clic figura-tarjeta" data-ampliar="assets/img/figuras/figura3_riesgo_pais_ke.webp" data-original="entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura3_riesgo_pais_ke.png" data-titulo="Figura 3. Riesgo país (EMBIG Perú) y mediana del costo del patrimonio, 2013–2025" data-alt="Figura 3 del artículo: riesgo país y costo del patrimonio">
+          <div class="marco"><img src="assets/img/figuras/figura3_riesgo_pais_ke.webp" width="1600" height="860" style="--ar:1600/860" alt="Figura 3: riesgo país y mediana del costo del patrimonio" loading="lazy" decoding="async"></div>
+          <div class="pie"><strong>figura3_riesgo_pais_ke.png</strong><span>Riesgo país (EMBIG Perú) y mediana del costo del patrimonio, 2013–2025</span></div>
+        </button>
+        <button type="button" class="tarjeta tarjeta-clic figura-tarjeta" data-ampliar="assets/img/figuras/figura4_escudo_vs_deuda.webp" data-original="entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura4_escudo_vs_deuda.png" data-titulo="Figura 4. Escudo fiscal sobre activos y peso de la deuda, 2013–2025" data-alt="Figura 4 del artículo: escudo fiscal sobre activos y peso de la deuda">
+          <div class="marco"><img src="assets/img/figuras/figura4_escudo_vs_deuda.webp" width="1600" height="995" style="--ar:1600/995" alt="Figura 4: escudo fiscal sobre activos frente al peso de la deuda" loading="lazy" decoding="async"></div>
+          <div class="pie"><strong>figura4_escudo_vs_deuda.png</strong><span>Escudo fiscal sobre activos y peso de la deuda, 2013–2025</span></div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hashes -->
+  <section class="seccion seccion-alt" aria-labelledby="titulo-hashes" id="hashes">
+    <div class="contenedor">
+      <p class="antetitulo">Integridad</p>
+      <h2 id="titulo-hashes" class="titulo-seccion">Hashes SHA-256</h2>
+      <p class="entradilla">El hash de cada archivo permite comprobar que se trabaja con la misma información. Los de las respuestas originales de la BVL (<code>datos_crudos/bvl_json/*.json.gz</code>) figuran en <code>log_ejecucion.txt</code>.</p>
+      <div class="mt-8" id="tabla-hashes"></div>
+      <div class="mt-6 tarjeta" style="padding:18px 20px">
+        <p class="font-extrabold">Para comprobarlos en Windows (PowerShell, desde la carpeta del proyecto):</p>
+        <div class="bloque-codigo-envoltura mt-3"><pre class="bloque-codigo" style="white-space:pre-wrap;overflow-wrap:anywhere">Get-FileHash datos_crudos\*.csv, datos_crudos\*.json, datos_procesados\*.csv -Algorithm SHA256 | Format-Table Hash, Path -AutoSize</pre></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Descargas -->
+  <section class="seccion" aria-labelledby="titulo-descargas" id="descargas">
+    <div class="contenedor">
+      <p class="antetitulo">Descargas</p>
+      <h2 id="titulo-descargas" class="titulo-seccion">Datos crudos y procesados</h2>
+      <p class="entradilla">El archivo oficial de la base procesada es el CSV; la copia en Excel es solo para revisarla cómodamente.</p>
+      <div class="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2 lg:items-start" id="lista-descargas"></div>
+    </div>
+  </section>
+
+  <!-- README -->
+  <section class="seccion seccion-alt" aria-labelledby="titulo-readme" id="readme">
+    <div class="contenedor">
+      <p class="antetitulo">Documentación</p>
+      <h2 id="titulo-readme" class="titulo-seccion">README.md</h2>
+      <div class="tarjeta mt-8" style="padding:clamp(20px,4vw,40px)">
+        <div class="markdown" id="contenido-readme" style="max-width:90ch"><p class="texto-sec">Cargando…</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explorador -->
+  <section class="seccion" aria-labelledby="titulo-explorador" id="explorador-seccion">
+    <div class="contenedor">
+      <p class="antetitulo">Explorador</p>
+      <h2 id="titulo-explorador" class="titulo-seccion">3_BASE_DATOS_CODIGO</h2>
+      <p class="entradilla">Toda la carpeta, tal como está en la entrega. Navega con la ruta de arriba y abre cualquier archivo.</p>
+      <div class="mt-8" id="explorador"></div>
+    </div>
+  </section>
+</main>
+
+<div id="pie"></div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 15 de 20 — oliveira2026
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{15}
+\renewcommand{\TituloES}{Estructura de capital en pequeñas empresas: un enfoque condicional basado en variables contables}
+\renewcommand{\TituloEN}{Capital structure in small firms: A conditional approach based on accounting variables}
+\renewcommand{\Autores}{I. Oliveira, A. Silva, J. Figueiredo, A. Cardoso y M. S. Pereira}
+\renewcommand{\Revista}{\textit{Journal of Risk and Financial Management} · 2026}
+\renewcommand{\Muestra}{6469 empresas textiles, de confección y cuero}
+\renewcommand{\Periodo}{2010--2022, anual}
+\renewcommand{\FuenteDatos}{Base de datos SABI}
+\renewcommand{\Metodo}{Panel con efectos fijos y aleatorios, condicionado por tamaño y edad}
+
+\renewcommand{\Contexto}{La elección entre deuda y patrimonio influye en el valor, el costo de capital y la competitividad de la empresa. En Portugal, los sectores textil, de confección y de cuero están formados sobre todo por pymes que dependen del crédito bancario.}
+
+\renewcommand{\Problema}{Persisten vacíos sobre los determinantes de la estructura de capital de las pymes en sectores industriales específicos y sobre cómo el tamaño y la edad cambian esos determinantes.}
+
+\renewcommand{\Objetivo}{Examinar los determinantes contables de la estructura de capital de empresas portuguesas de los sectores textil, de confección y de cuero, y si su efecto depende del tamaño y la edad.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item 6469 empresas activas (códigos NACE C13 a C15), con 13 años de datos contables.
+  \item Variables: rentabilidad (ROA), liquidez, estructura de activos, tasa efectiva de impuesto, crecimiento y riesgo.
+  \item Regresiones de panel con interacciones por tamaño y edad; tratamiento de atípicos y pruebas de Breusch-Pagan, White y VIF.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item La rentabilidad, la liquidez y el riesgo reducen el endeudamiento; la estructura de activos y el crecimiento lo aumentan.
+  \item La tasa efectiva de impuesto tiene efecto negativo y significativo en todos los modelos, al contrario de lo que predice el \textit{trade-off}.
+  \item El tamaño y la edad condicionan la relación entre las variables contables y la deuda.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{6469}
+\renewcommand{\CifraTexto}{empresas textiles, de confección y de cuero de Portugal}
+
+\renewcommand{\Conclusiones}{Los resultados respaldan sobre todo la teoría de la jerarquía financiera y, en menor medida, el \textit{trade-off}. En pymes muy dependientes del banco, el acceso al crédito depende más de la solvencia y las garantías que del beneficio tributario de la deuda; por eso las políticas de financiamiento deben considerar las diferencias entre empresas.}
+
+\renewcommand{\ReferenciaAPA}{Oliveira, I., Silva, A., Figueiredo, J., Cardoso, A. y Pereira, M. S. (2026). Capital structure in small firms: A conditional approach based on accounting variables. \textit{Journal of Risk and Financial Management, 19}(4), Artículo 296. \url{https://doi.org/10.3390/jrfm19040296}}
+\renewcommand{\DOI}{10.3390/jrfm19040296}
+\renewcommand{\TamCuerpo}{13.4}
+\renewcommand{\InterCuerpo}{17.6}
+
+\begin{document}
+\HacerPoster
+\end{document}

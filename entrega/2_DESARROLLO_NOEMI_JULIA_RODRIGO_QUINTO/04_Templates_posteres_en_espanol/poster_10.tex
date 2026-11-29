@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 10 de 20 — bilgin2023
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{10}
+\renewcommand{\TituloES}{Cómo elevar la rentabilidad en Borsa Istanbul: impacto del crédito no monetario y de los plazos del crédito monetario en el desempeño corporativo}
+\renewcommand{\TituloEN}{Unlocking profitability in Borsa Istanbul: The impact of noncash credit and maturity breakdown of cash credit on corporate performance}
+\renewcommand{\Autores}{R. Bilgin, Y. Dinç, R. Nagayev y A. F. Aysan}
+\renewcommand{\Revista}{\textit{Borsa Istanbul Review} · 2023}
+\renewcommand{\Muestra}{174 empresas de Borsa Istanbul}
+\renewcommand{\Periodo}{2012--2017, anual}
+\renewcommand{\FuenteDatos}{KAP, Compustat Global / Capital IQ y Banco Central de Turquía}
+\renewcommand{\Metodo}{GMM de sistema en dos etapas}
+
+\renewcommand{\Contexto}{En mercados dominados por bancos, como Turquía, el crédito en efectivo es la principal fuente de fondos de las empresas. Los bancos también dan crédito no monetario (cartas de crédito y de garantía) a cambio de comisiones, que queda fuera del balance. Las empresas prefieren la deuda bancaria por el escudo fiscal de los intereses y su menor costo.}
+
+\renewcommand{\Problema}{La literatura sobre estructura de capital casi no ha considerado el crédito no monetario ni el efecto de los plazos del crédito en efectivo sobre la rentabilidad.}
+
+\renewcommand{\Objetivo}{Analizar el efecto del crédito no monetario y de la composición por plazos del crédito monetario sobre la rentabilidad de las empresas de Borsa Istanbul.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Datos anuales de 174 empresas entre 2012 y 2017, años de relativa estabilidad en Turquía.
+  \item Crédito monetario separado en corto, mediano y largo plazo; crédito no monetario: cartas de crédito y de garantía.
+  \item Controles: riesgo financiero, ratio de caja, tamaño e inflación.
+  \item Estimador GMM de sistema en dos etapas y efectos marginales.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item El crédito no monetario y el crédito monetario de largo plazo aumentan significativamente la rentabilidad.
+  \item El crédito monetario de corto plazo no contribuye de forma significativa.
+  \item El efecto del crédito no monetario es positivo pero decreciente.
+  \item El riesgo financiero, el ratio de caja, el tamaño y la inflación son determinantes fuertes del desempeño.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{Largo plazo}
+\renewcommand{\CifraTexto}{solo el crédito de largo plazo y el no monetario elevan la rentabilidad}
+
+\renewcommand{\Conclusiones}{El crédito en efectivo y el no monetario contribuyen a las utilidades, pero el plazo importa: el financiamiento de corto plazo no mejora la rentabilidad. Los hallazgos sirven a empresas, bancos y reguladores para diseñar la combinación de financiamiento.}
+
+\renewcommand{\ReferenciaAPA}{Bilgin, R., Dinç, Y., Nagayev, R. y Aysan, A. F. (2023). Unlocking profitability in Borsa Istanbul: The impact of noncash credit and maturity breakdown of cash credit on corporate performance. \textit{Borsa Istanbul Review, 23}(Supl. 2), S19--S28. \url{https://doi.org/10.1016/j.bir.2023.12.008}}
+\renewcommand{\DOI}{10.1016/j.bir.2023.12.008}
+
+\begin{document}
+\HacerPoster
+\end{document}

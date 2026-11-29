@@ -1,0 +1,54 @@
+% =============================================================================
+% Póster 07 de 20 — aguilar2024
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{07}
+\renewcommand{\TituloES}{Costo de capital en el sector energético de los mercados emergentes: el caso de una economía dolarizada}
+\renewcommand{\TituloEN}{Cost of capital in the energy sector, in emerging markets, the case of a dollarized economy}
+\renewcommand{\Autores}{V. Aguilar, F. Naula y F. Cabrera}
+\renewcommand{\Revista}{\textit{Energies} · 2024}
+\renewcommand{\Muestra}{Empresas de referencia de la región y empresas ecuatorianas}
+\renewcommand{\Periodo}{2018--2022}
+\renewcommand{\FuenteDatos}{Tasas de EE.\,UU., CDS de Ecuador y estados financieros}
+\renewcommand{\Metodo}{Cuatro métodos de cálculo del WACC}
+
+\renewcommand{\Contexto}{El sector energético es estratégico para Ecuador, un país dolarizado, con un mercado bursátil poco líquido y con cortes de energía recientes. Sin precios de acciones locales confiables, calcular la tasa de descuento de una inversión energética obliga a usar datos de otros mercados.}
+
+\renewcommand{\Problema}{Aplicar la fórmula tradicional del WACC con tasas y primas de riesgo de Estados Unidos más el riesgo país castiga dos veces el riesgo y sobrestima el costo de capital.}
+
+\renewcommand{\Objetivo}{Estimar el WACC del sector energético ecuatoriano y comparar cómo cambia según la metodología de cálculo.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Empresas de referencia de la región combinadas con características de las empresas nacionales; cálculos en Python.
+  \item Método 1: WACC tradicional con tasas y primas de EE.\,UU. más el riesgo país.
+  \item Método 2: solo la prima de riesgo propia de Ecuador. Método 3: prima de riesgo país con el \textit{credit default swap} (CDS).
+  \item Método 4: tasa de EE.\,UU. combinada directamente con el CDS; variable dicotómica para la pandemia.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item El método tradicional da un WACC de 31,77\,\%, porque penaliza dos veces el riesgo de Ecuador.
+  \item El método 4 es el más adecuado: WACC de 12,63\,\% en términos reales y 14,43\,\% en términos nominales.
+  \item La segmentación financiera identifica tres perfiles distintos de empresas dentro del sector.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{12,63\,\%}
+\renewcommand{\CifraTexto}{WACC real del sector energético con el método 4, frente a 31,77\,\% con el tradicional}
+
+\renewcommand{\Conclusiones}{Las metodologías tradicionales sobrestiman el costo de capital en economías emergentes y dolarizadas. Adaptar el cálculo a las condiciones locales, en especial usando el CDS para medir el riesgo de impago del país, da tasas de descuento más realistas para decidir inversiones en el sector energético.}
+
+\renewcommand{\ReferenciaAPA}{Aguilar, V., Naula, F. y Cabrera, F. (2024). Cost of capital in the energy sector, in emerging markets, the case of a dollarized economy. \textit{Energies, 17}(19), Artículo 4782. \url{https://doi.org/10.3390/en17194782}}
+\renewcommand{\DOI}{10.3390/en17194782}
+\renewcommand{\TamCuerpo}{13.0}
+\renewcommand{\InterCuerpo}{16.8}
+
+\begin{document}
+\HacerPoster
+\end{document}

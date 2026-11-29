@@ -1,0 +1,57 @@
+% =============================================================================
+% Póster 02 de 20 — huaman2025
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{02}
+\renewcommand{\TituloES}{Impacto del costo promedio ponderado de capital y de la rentabilidad en el valor económico agregado de empresas del sector industrial}
+\renewcommand{\TituloEN}{Impact of weighted average cost of capital and profitability on economic value added of firms in the industrial sector}
+\renewcommand{\Autores}{A. J. Huaman-Roque, P. Cuyate-Reque, J. Cueva-Ruesta y F. Cordova-Buiza}
+\renewcommand{\Revista}{\textit{Journal of Risk and Financial Management} · 2025}
+\renewcommand{\Muestra}{4 empresas de alimentos y bebidas de la BVL}
+\renewcommand{\Periodo}{2013--2022, trimestral}
+\renewcommand{\FuenteDatos}{Estados financieros auditados presentados a la SMV}
+\renewcommand{\Metodo}{Regresión lineal; efectos fijos (prueba de Hausman)}
+
+\renewcommand{\Contexto}{El valor económico agregado (EVA) indica si una empresa gana más de lo que le cuesta su capital, por eso se usa para evaluar la gestión financiera. En el Perú, el sector industrial de alimentos y bebidas reúne empresas que cotizan en la Bolsa de Valores de Lima y que financian su crecimiento con deuda y con patrimonio.}
+
+\renewcommand{\Problema}{No está claro qué pesa más en la creación de valor de estas empresas: el costo de su financiamiento, medido con el WACC, o la rentabilidad que obtienen sobre el patrimonio.}
+
+\renewcommand{\Objetivo}{Determinar el impacto del WACC y de la rentabilidad sobre el EVA de empresas del sector industrial peruano.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Diseño cuantitativo, correlacional-causal y longitudinal. Muestra intencional: Agroindustrias AIB, Laive, Leche Gloria y Backus; 40 estados financieros trimestrales por empresa.
+  \item Revisión documental y regresión lineal; la prueba de Hausman favoreció los efectos fijos.
+  \item Para evitar redundancia entre EVA y WACC se usó también el diferencial de valor (ROIC \textminus{} WACC).
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item El ROE es un predictor significativo del EVA en todas las empresas, con relación directa.
+  \item El WACC tiene una relación débil con las demás variables.
+  \item WACC trimestral promedio: Backus 3,57\,\%, Laive 3,06\,\%, Gloria 2,79\,\% y AIB 0,27\,\%.
+  \item AIB, Gloria y Backus crean valor (ROIC mayor que WACC); Laive destruye valor.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{3,57\,\%}
+\renewcommand{\CifraTexto}{WACC trimestral promedio de Backus, el más alto de las cuatro empresas}
+
+\renewcommand{\Conclusiones}{La rentabilidad influye más en el EVA que el WACC, pero la relación entre ambas variables cambia de una empresa a otra, y el modelo explica solo una parte moderada del EVA. Los autores recomiendan gestionar juntos el costo de capital y la rentabilidad, y usar el diferencial ROIC \textminus{} WACC como indicador principal de creación de valor.}
+
+\renewcommand{\ReferenciaAPA}{Huaman-Roque, A. J., Cuyate-Reque, P., Cueva-Ruesta, J. y Cordova-Buiza, F. (2025). Impact of weighted average cost of capital and profitability on economic value added of firms in the industrial sector. \textit{Journal of Risk and Financial Management, 18}(11), Artículo 650. \url{https://doi.org/10.3390/jrfm18110650}}
+\renewcommand{\DOI}{10.3390/jrfm18110650}
+
+\renewcommand{\FiguraArchivo}{figura_articulo_02.png}
+\renewcommand{\FiguraAncho}{0.50}
+\renewcommand{\FiguraTexto}{WACC trimestral promedio de las cuatro empresas industriales peruanas de la muestra.}
+\renewcommand{\FiguraFuente}{Huaman-Roque et al. (2025, Figura 1).}
+
+\begin{document}
+\HacerPoster
+\end{document}

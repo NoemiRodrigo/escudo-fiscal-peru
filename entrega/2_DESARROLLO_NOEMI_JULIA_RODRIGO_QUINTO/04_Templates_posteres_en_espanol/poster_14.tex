@@ -1,0 +1,55 @@
+% =============================================================================
+% Póster 14 de 20 — pacheco2026
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{14}
+\renewcommand{\TituloES}{Ajuste de la estructura de capital en las pymes: límites del modelo de \textit{trade-off} dinámico}
+\renewcommand{\TituloEN}{Capital structure adjustment in SMEs: Limits of the dynamic trade-off model}
+\renewcommand{\Autores}{L. Pacheco y A. Carvalho}
+\renewcommand{\Revista}{\textit{Journal of Risk and Financial Management} · 2026}
+\renewcommand{\Muestra}{Pymes portuguesas de varios sectores}
+\renewcommand{\Periodo}{2015--2024, anual}
+\renewcommand{\FuenteDatos}{Base de datos SABI}
+\renewcommand{\Metodo}{Panel dinámico por GMM; dos especificaciones comparadas}
+
+\renewcommand{\Contexto}{Seis décadas después de Modigliani y Miller, ninguna teoría explica por completo cómo se financian las empresas. El \textit{trade-off} dinámico supone que las empresas se ajustan poco a poco hacia un nivel objetivo de deuda, pero las pymes enfrentan restricciones que pueden alejarlas de ese comportamiento.}
+
+\renewcommand{\Problema}{No se sabe hasta qué punto el modelo de \textit{trade-off} dinámico explica las decisiones reales de financiamiento de las pymes portuguesas.}
+
+\renewcommand{\Objetivo}{Evaluar críticamente los límites del modelo de \textit{trade-off} dinámico para explicar la estructura de capital de las pymes portuguesas entre 2015 y 2024.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Datos contables de SABI, preparados con Power Query y Python y estimados en STATA.
+  \item Etapa 1: variables configuradas para cumplir los supuestos del modelo, como referencia teórica.
+  \item Etapa 2: las mismas variables con sus valores observados, sin ajustes.
+  \item Paneles dinámicos por GMM y un indicador propio de divergencia entre teoría y práctica.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item Las pymes se ajustan parcialmente hacia una deuda objetivo, y el escudo fiscal es positivo y significativo en ambas etapas.
+  \item Con datos observados, la rentabilidad se vuelve negativa y muy significativa, como predice la jerarquía financiera.
+  \item El costo de la deuda y la tangibilidad pasan a ser negativos y no significativos; los escudos no relacionados con deuda pierden significancia.
+  \item El tamaño es positivo y significativo en ambas; la tasa efectiva es negativa pero no significativa con datos observados.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{Ajuste parcial}
+\renewcommand{\CifraTexto}{hacia la deuda objetivo, aunque varios determinantes del modelo pierden fuerza}
+
+\renewcommand{\Conclusiones}{El \textit{trade-off} dinámico capta el ajuste gradual hacia una deuda objetivo, pero su aplicabilidad empírica es limitada: las decisiones de las pymes responden también a restricciones institucionales, a la preferencia por fondos propios y al contexto. Los autores proponen un enfoque más plural, que combine varias lógicas de financiamiento.}
+
+\renewcommand{\ReferenciaAPA}{Pacheco, L. y Carvalho, A. (2026). Capital structure adjustment in SMEs: Limits of the dynamic trade-off model. \textit{Journal of Risk and Financial Management, 19}(6), Artículo 414. \url{https://doi.org/10.3390/jrfm19060414}}
+\renewcommand{\DOI}{10.3390/jrfm19060414}
+\renewcommand{\TamCuerpo}{13.2}
+\renewcommand{\InterCuerpo}{17.2}
+
+\begin{document}
+\HacerPoster
+\end{document}

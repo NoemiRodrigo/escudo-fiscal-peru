@@ -1,0 +1,157 @@
+% =============================================================================
+% Materiales y métodos
+% =============================================================================
+\section{Materiales y métodos}
+
+\subsection{Diseño, población y muestra}
+
+El estudio es cuantitativo, no experimental y longitudinal. La unidad de observación es la emisora-trimestre y el periodo de análisis va del primer trimestre de 2013 al cuarto de 2025, es decir, 52 trimestres. La población está formada por las empresas no financieras con acciones listadas en la BVL. Se excluyeron bancos, aseguradoras y administradoras de fondos, porque en ellas la deuda es materia prima del negocio y no una decisión de financiamiento comparable.
+
+La muestra se seleccionó con dos criterios: que la emisora publicara estados financieros trimestrales en el portal de la BVL durante todo el periodo y que su acción tuviera historial de precios mensuales en Yahoo Finance, necesario para estimar la beta. Se probaron 34 emisoras no financieras en dos ejecuciones del script y 14 se descartaron porque Yahoo Finance no tiene su historial de precios, aunque sí publican estados financieros en la BVL. Por esa razón la muestra tiene 20 emisoras, y no las 25 que sugiere la especificación del tema. Las 20 emisoras, que se listan en la Tabla~\ref{tab:emisoras}, cubren minería, cemento y construcción, consumo, energía, pesca, industria y comercio. La base final tiene 1\,039 observaciones: 20 emisoras por 52 trimestres, menos un trimestre de Compañía Minera Atacocha (2023-T1) que no figura publicado en la BVL. Supera el mínimo de 1\,000 observaciones exigido para este trabajo.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Emisoras incluidas en la muestra}
+\label{tab:emisoras}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llll}
+\toprule
+Nemónico & Empresa & Nemónico & Empresa \\
+\midrule
+AIHC1    & Andino Investment Holding      & FERREYC1 & Ferreycorp \\
+ALICORC1 & Alicorp                        & GLORIAI1 & Leche Gloria \\
+ATACOBC1 & Compañía Minera Atacocha       & INRETC1  & InRetail Perú \\
+AUSTRAC1 & Austral Group                  & LUSURC1  & Luz del Sur \\
+BACKUSI1 & Unión de Cervecerías Backus y Johnston & MINSURI1 & Minsur \\
+BVN      & Compañía de Minas Buenaventura & NEXAPEC1 & Nexa Resources Perú \\
+CORAREI1 & Corporación Aceros Arequipa    & SIDERC1  & Siderperú \\
+CPACASC1 & Cementos Pacasmayo             & UNACEMC1 & UNACEM \\
+CVERDEC1 & Sociedad Minera Cerro Verde    & VOLCABC1 & Volcan Compañía Minera \\
+ENGIEC1  & Engie Energía Perú             & EXALMC1  & Pesquera Exalmar \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\footnotesize\raggedright\textit{Nota.} Para Buenaventura se usa el ticker BVN.LM en Yahoo Finance y el nemónico BUENAVC1 en el portal de la BVL. Elaboración propia con datos de la \textcite{bvl2026}.
+\end{table}
+
+\subsection{Fuentes de datos y procedimiento de extracción}
+
+La consigna del curso exige que la base se construya por dos vías programáticas, sin descargas manuales ni datos transcritos. La Tabla~\ref{tab:fuentes} resume las fuentes, la vía usada para cada una y las variables que aportan. Cada fuente participa en al menos un resultado del artículo: la BVL en el escudo fiscal y el costo de la deuda, Yahoo Finance en la beta y la tasa libre de riesgo, y el BCRP en el riesgo país y en el índice de mercado con el que se calcula la beta.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Fuentes de datos, vías de extracción y variables aportadas}
+\label{tab:fuentes}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.6cm}}
+\toprule
+Vía & Fuente & Procedimiento & Variables \\
+\midrule
+API & BCRPData \parencite{bcrp2026} & Solicitud GET a la API pública, sin clave, de las series PN01129XM y PN01142MM, en formato JSON, de 2010-01 a 2025-12. & Riesgo país (EMBIG Perú); Índice General BVL. \\
+\addlinespace
+API & Yahoo Finance \parencite{yahoo2026} & Librería \texttt{yfinance}: historial mensual de 20 acciones (nemónico + \texttt{.LM}) y del rendimiento del bono del Tesoro a 10 años (\texttt{\textasciicircum TNX}). & Precios para la beta; tasa libre de riesgo. \\
+\addlinespace
+Raspado web & Portal de la BVL \parencite{bvl2026} & Reproducción de las solicitudes POST internas del portal: búsqueda del código de cada emisor y descarga paginada de sus estados financieros trimestrales individuales. & Gasto financiero, utilidad antes de impuestos, impuesto a la renta, deuda, patrimonio y activo total. \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}\footnotesize\raggedright\textit{Nota.} Los endpoints completos, la fecha de corte y los hashes de verificación se detallan en el Anexo A. Elaboración propia.
+\end{table}
+
+\subsubsection{Vía 1: API del BCRP y de Yahoo Finance}
+
+El script \texttt{01\_extraccion\_api.py} consulta la API de BCRPData con una sola solicitud que pide las dos series mensuales. Cada serie se identifica por su nombre oficial dentro de la respuesta y no por el orden en que llega, para evitar que dos columnas se intercambien sin que se note. El EMBIG Perú mide, en puntos básicos, el diferencial entre el rendimiento de los bonos soberanos peruanos en dólares y el de los bonos del Tesoro de Estados Unidos; es la medida estándar del riesgo país. El Índice General de la BVL sirve como cartera de mercado para la beta.
+
+El mismo script descarga de Yahoo Finance, mediante la librería \texttt{yfinance}, los precios mensuales de las 20 acciones y el rendimiento del bono del Tesoro estadounidense a 10 años. Las fechas de inicio y de corte están fijadas como constantes al inicio del script (enero de 2010 y diciembre de 2025), de modo que una nueva ejecución pide exactamente el mismo rango. Los meses de 2010 a 2012 se usan solo para estimar la beta de los primeros trimestres del análisis.
+
+\subsubsection{Vía 2: raspado del portal de la BVL}
+
+Los estados financieros provienen del portal de la BVL, que publica, para cada emisor, la información que las empresas presentan a la Superintendencia del Mercado de Valores (SMV) con el plan de cuentas estandarizado. Durante la fase de diseño se intentó extraer esta información directamente del portal de la SMV, pero su sistema respondió con errores de acceso y tiempos de espera agotados, por lo que se optó por la BVL, que publica los mismos estados.
+
+El portal de la BVL carga sus tablas con solicitudes internas a un servicio de datos. El script \texttt{02\_scraping\_web.py} reproduce esas solicitudes en dos pasos. Primero envía una consulta al buscador de emisores para obtener el código interno de cada empresa. Luego, para cada emisora y cada año entre 2013 y 2025, solicita los estados financieros trimestrales individuales y recorre todas las páginas de resultados hasta la última. Los estados se clasifican por su título (situación financiera o resultados) y de cada uno se conservan las cuentas con su código estándar. La ejecución tomó 46,7 minutos, encontró el código de las 20 emisoras y descargó 119\,664 filas de cuentas.
+
+El raspado se hizo con criterios éticos. Antes de la primera solicitud el script consulta el archivo \texttt{robots.txt} de cada dominio; ninguno de los dos publica reglas de rastreo. Entre solicitudes se respeta una pausa de 1,5 segundos, mayor al mínimo de un segundo exigido, y el script se identifica con un User-Agent académico en lugar de simular un navegador. Solo se descargó información financiera pública de personas jurídicas, sin datos personales. Las respuestas originales del portal se guardan comprimidas, sin modificar, como evidencia primaria.
+
+La Figura~\ref{fig:flujo} resume la cadena completa. Cada script registra en un archivo de log la fecha, la hora, los endpoints consultados, los códigos de respuesta HTTP, el número de filas y el hash SHA-256 de cada archivo que guarda.
+
+\begin{figure}[htbp]
+\centering
+\caption{Flujo de extracción, limpieza y análisis de los datos}
+\label{fig:flujo}
+\includegraphics[width=0.92\textwidth]{figuras/flujo_datos.pdf}
+\notafigura{Los cuatro scripts se ejecutan en orden y cada uno registra su ejecución en \texttt{log\_ejecucion.txt}. Elaboración propia.}
+\end{figure}
+
+\subsection{Limpieza y construcción de la base}
+
+El script \texttt{03\_limpieza\_datos.py} lee los datos crudos como texto, verifica su hash y los convierte a números comprobando que ninguna conversión falle. De los estados financieros se toma la columna del trimestre específico, no la acumulada del año, para que cada observación refleje solo los tres meses correspondientes. Cuando una empresa volvió a presentar un estado ya publicado, se conserva el envío más reciente. Los gastos aparecen con signo negativo en la fuente y se pasan a valores positivos para facilitar la lectura. Las cuentas usadas, según el plan de cuentas estandarizado de la SMV, son: gastos financieros (2D0402), ganancia antes de impuestos (2D04ST), gasto por impuesto a las ganancias (2D0502), otros pasivos financieros corrientes y no corrientes (1D0309 y 1D0401), total patrimonio (1D07ST) y total de activos (1D020T).
+
+Antes de calcular cualquier variable se comprobaron dos identidades contables en cada observación: que el activo total sea igual al pasivo más el patrimonio, y que la utilidad antes de impuestos menos el impuesto sea igual a la utilidad de las operaciones continuas. Ambas se cumplieron en los 1\,039 trimestres. Las series de mercado, que son mensuales, se llevaron a frecuencia trimestral con el promedio de los tres meses y se unieron a los estados financieros por la llave emisora-trimestre. Los valores extremos no se eliminaron; se marcaron con una variable indicadora y se excluyen solo de las tablas y de la regresión, de modo que cualquier lector pueda revisarlos en la base. Los montos se mantienen en la moneda de presentación de cada empresa (soles o dólares), lo que no afecta al análisis porque todas las variables de interés son cocientes o tasas.
+
+\subsection{Variables}
+
+La Tabla~\ref{tab:variables} presenta las variables del estudio y su forma de cálculo. Las seis variables centrales del tema (gasto financiero, utilidad antes de impuestos, impuesto a la renta, tasa efectiva, deuda y WACC) se complementan con las que hacen falta para estimar el costo del patrimonio y para el análisis de regresión.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Definición y cálculo de las variables}
+\label{tab:variables}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.3cm}}
+\toprule
+Variable & Cálculo & Fuente \\
+\midrule
+Gasto financiero & Gastos financieros del trimestre (valor absoluto) & BVL \\
+Utilidad antes de impuestos & Ganancia (pérdida) antes de impuestos del trimestre & BVL \\
+Impuesto a la renta & Gasto por impuesto del trimestre & BVL \\
+Deuda financiera ($D$) & Otros pasivos financieros corrientes + no corrientes & BVL \\
+Tasa legal ($\tau$) & 30\,\% (2013--2014), 28\,\% (2015--2016), 29,5\,\% (desde 2017) & Normas legales \\
+Tasa efectiva & Impuesto a la renta $\div$ utilidad antes de impuestos $\times$ 100, solo si la utilidad es positiva & BVL \\
+Escudo fiscal & $\tau \times$ gasto financiero & Calculada \\
+Escudo fiscal / activos & Escudo fiscal $\div$ activo total $\times$ 100 & Calculada \\
+Costo de la deuda ($k_d$) & Gasto financiero $\times$ 4 $\div$ deuda $\times$ 100, solo si la deuda es al menos el 5\,\% del activo & BVL \\
+Peso de la deuda ($D/V$) & Deuda $\div$ (deuda + patrimonio), con valores contables & BVL \\
+Tasa libre de riesgo ($r_f$) & Promedio trimestral del rendimiento del bono del Tesoro a 10 años & Yahoo Finance \\
+Riesgo país ($RP$) & Promedio trimestral del EMBIG Perú en puntos básicos $\div$ 100 & BCRP \\
+Beta ($\beta$) & Covarianza entre los rendimientos de la acción y del Índice General BVL $\div$ varianza del índice, 36 meses previos; ajuste de Blume: $0{,}67\beta + 0{,}33$ & Yahoo Finance y BCRP \\
+Costo del patrimonio ($k_e$) & $r_f + \beta \times 4{,}33 + RP$ & Calculada \\
+WACC & Ecuación (\ref{eq:wacc}) con $\tau$ legal & Calculada \\
+WACC sin escudo & Ecuación (\ref{eq:wacc}) sin el factor $(1-\tau)$ & Calculada \\
+Reducción del WACC & WACC sin escudo $-$ WACC, en puntos porcentuales & Calculada \\
+ROA & Utilidad antes de impuestos $\times$ 4 $\div$ activo total $\times$ 100 & BVL \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}\footnotesize\raggedright\textit{Nota.} La prima de riesgo de mercado de 4,33\,\% corresponde a la estimada por \textcite{damodaran2025} para enero de 2025. El diccionario completo de las 29 columnas de la base está en el repositorio. Elaboración propia.
+\end{table}
+
+\subsubsection{Decisiones de medición}
+
+Varias decisiones merecen explicación, porque condicionan los resultados. La primera es usar la tasa legal y no la efectiva para calcular el escudo y el WACC. La tasa efectiva trimestral es muy volátil, no se puede calcular cuando hay pérdidas y refleja partidas que no tienen relación con la deuda, como diferencias temporales o créditos tributarios. La tasa legal representa el ahorro marginal de deducir un sol adicional de intereses, que es lo que interesa medir. La tasa efectiva se reporta igualmente para verificar que la aproximación es razonable.
+
+La segunda decisión es calcular los pesos del WACC con valores contables. Lo ideal sería usar el valor de mercado del patrimonio, pero no se dispone de un historial confiable de acciones en circulación para todas las emisoras y periodos; los valores contables son la alternativa habitual cuando el mercado de acciones es poco profundo. El costo es que el peso de la deuda puede diferir del que resultaría con precios de mercado, sobre todo en las empresas cuyo valor bursátil se aleja mucho de su valor en libros.
+
+La tercera decisión es el umbral de deuda material. Cuando una empresa casi no tiene deuda financiera, el cociente entre su gasto financiero y su deuda deja de medir el costo de la deuda, porque el gasto puede incluir comisiones, intereses de arrendamientos u otros cargos. Por eso $k_d$ solo se calcula si la deuda financiera es al menos el 5\,\% del activo; por debajo de ese umbral la empresa se trata como no endeudada en el WACC. Además, los $k_d$ mayores a 40\,\% anual se marcan como atípicos.
+
+La cuarta es el ajuste de Blume de la beta. Varias acciones de la muestra se negocian pocos días al mes, lo que sesga la beta estimada hacia cero. El ajuste, que pondera la beta estimada en dos tercios y la beta del mercado en un tercio, es una corrección estándar para este problema. El costo del patrimonio suma el riesgo país a la tasa libre de riesgo estadounidense y a la prima de mercado, que es la práctica más extendida para empresas de países emergentes, aunque \textcite{aguilar2024} advierten que puede sobreestimar el costo cuando el mercado local ya incorpora parte de ese riesgo.
+
+\subsection{Estrategia de análisis}
+
+El análisis tiene tres partes, que corresponden a los objetivos específicos. La primera describe las variables con estadísticos de posición y dispersión. Se privilegia la mediana porque varias distribuciones son asimétricas y unas pocas observaciones extremas desplazarían la media. La segunda calcula, para cada emisora-trimestre, el WACC con y sin escudo y la diferencia entre ambos según la ecuación (\ref{eq:reduccion}), y resume esa diferencia por año y por emisora.
+
+La tercera parte estima un modelo de datos de panel para el peso de la deuda:
+\begin{equation}
+  \left(\frac{D}{V}\right)_{it} = \alpha_i + \lambda_t + \beta_1\,\frac{\text{EF}}{A}_{it} + \beta_2\,\text{ROA}_{it} + \beta_3\,RP_t + \beta_4\,\tau_t + \varepsilon_{it},
+  \label{eq:panel}
+\end{equation}
+donde $\text{EF}/A$ es el escudo fiscal sobre activos, $\alpha_i$ son efectos fijos de empresa y $\lambda_t$ efectos fijos de año. Se estiman tres versiones: (1) mínimos cuadrados ordinarios agrupados, sin efectos fijos; (2) con efectos fijos de empresa, que comparan a cada emisora consigo misma a lo largo del tiempo; y (3) con efectos fijos de empresa y de año, que además eliminan los choques comunes a todas las empresas en un mismo año. En la versión (3) el riesgo país y la tasa legal se omiten, porque varían casi solo en el tiempo y quedan absorbidos por los efectos de año. La rentabilidad sobre activos se recorta en los percentiles 1 y 99 para limitar el peso de trimestres extraordinarios.
+
+Los errores estándar se agrupan por empresa, porque las observaciones de una misma emisora no son independientes entre trimestres. Con solo 20 grupos, los valores $p$ se calculan con una distribución $t$ de $G-1=19$ grados de libertad, una corrección conservadora para pocos grupos. El coeficiente $\beta_1$ debe leerse como una asociación y no como un efecto causal: el escudo fiscal se calcula a partir de los intereses, que a su vez dependen de la deuda, de modo que parte de la relación es mecánica. Aun así, la comparación entre los modelos con y sin efectos fijos permite saber si la relación proviene de diferencias permanentes entre empresas o también de cambios dentro de cada una, que es precisamente la distinción que \textcite{pinillos2026} señalan como clave.
+
+La elección entre efectos fijos y efectos aleatorios se contrasta con la prueba de Hausman. Los efectos aleatorios suponen que las características permanentes de cada empresa no están correlacionadas con los regresores; si el supuesto se cumple, son más eficientes, y si no, solo los efectos fijos son consistentes. La prueba compara los coeficientes de ambos modelos: una diferencia grande rechaza los efectos aleatorios. Los efectos aleatorios se estiman por mínimos cuadrados generalizados factibles con el método de Swamy-Arora, adaptado a un panel no balanceado. Como la prueba clásica supone errores homocedásticos y sin correlación serial, se complementa con su versión robusta de Mundlak, que añade a la regresión agrupada las medias de cada empresa del escudo y del ROA y contrasta su significancia conjunta con errores agrupados por empresa.
+
+Antes de interpretar los coeficientes se revisan los supuestos del modelo con efectos fijos de empresa: multicolinealidad, con el factor de inflación de la varianza (VIF), alto por encima de 5; heterocedasticidad entre emisoras, con la prueba de Wald modificada \citep{baum2001}; autocorrelación de primer orden, con la prueba de \textcite{wooldridge2010} \citep{drukker2003}, y dependencia entre emisoras, con el estadístico CD de \textcite{pesaran2021}. La heterocedasticidad y la autocorrelación no sesgan los coeficientes, pero invalidan los errores estándar convencionales; los errores agrupados por empresa siguen siendo válidos ante ambas, siempre que las emisoras no estén correlacionadas entre sí. La endogeneidad del escudo se evalúa con una prueba de función de control \citep{wooldridge2010}, que usa como instrumento el escudo de cuatro trimestres antes. Como ese instrumento no es plenamente válido si el error es persistente, la prueba sirve para diagnosticar el problema y no para corregirlo; por eso la ecuación se estima también con el escudo de uno y de cuatro trimestres antes, que ya estaba determinado antes del endeudamiento que se explica.
+
+\subsection{Reproducibilidad}
+
+Todos los parámetros que podrían cambiar los resultados (fechas de inicio y corte, ventana de la beta, prima de mercado, umbrales) están declarados como constantes al inicio de los scripts, y las rutas son relativas a la carpeta del proyecto. Los datos crudos no se editan; cada archivo se identifica con su hash SHA-256, y el de la base procesada permite a cualquier lector comprobar que trabaja con la misma información. Las tablas y figuras de la sección de resultados se insertan en este documento directamente desde los archivos que genera \texttt{04\_analisis.py}, sin transcripción manual. El repositorio, los endpoints y los hashes se documentan en el Anexo A.

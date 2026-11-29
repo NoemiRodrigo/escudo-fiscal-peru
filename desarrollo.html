@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plantillas LaTeX · Escudo fiscal · Perú</title>
+<meta name="description" content="Plantillas LaTeX del artículo, la presentación Beamer, el póster y los 20 pósteres en español del trabajo sobre el escudo fiscal y el costo de capital (Finanzas I, UNCP).">
+<meta name="author" content="Noemi Julia Rodrigo Quinto">
+<meta name="theme-color" content="#131F24">
+<link rel="icon" href="assets/img/icono.svg" type="image/svg+xml">
+<script>
+  (function () {
+    try { var t = localStorage.getItem("tema"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js-anim");
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/estilos.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.js"></script>
+<script>window.Prism = window.Prism || {}; window.Prism.manual = true;</script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-core.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-markup.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-markdown.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-latex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-python.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-json.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-csv.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="assets/js/comun.js"></script>
+<script defer src="assets/js/explorador.js"></script>
+<script defer src="assets/js/desarrollo.js"></script>
+</head>
+<body data-pagina="desarrollo">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div id="cabecera" class="cabecera-reserva"></div>
+
+<main id="contenido" tabindex="-1">
+  <section class="cabeza-pagina" aria-labelledby="titulo-pagina">
+    <div class="heroe-fondo" aria-hidden="true"></div>
+    <div class="contenedor" style="position:relative">
+      <p class="miga"><a href="index.html">Inicio</a> / Desarrollo</p>
+      <h1 id="titulo-pagina" data-revelar="heroe">Plantillas <span class="acento">LaTeX</span></h1>
+      <p class="entradilla" data-revelar="heroe">El código fuente de los cuatro productos: el artículo, la presentación Beamer, el póster del artículo y los 20 pósteres en español. Cada plantilla trae sus figuras y logos. Abre cualquier archivo <code>.tex</code> para verlo con resaltado de sintaxis o descargarlo.</p>
+    </div>
+  </section>
+
+  <section class="pb-10" aria-labelledby="titulo-plantillas">
+    <div class="contenedor">
+      <h2 id="titulo-plantillas" class="sr-only">Las cuatro plantillas</h2>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-escalonar>
+        <button type="button" class="tarjeta tarjeta-clic paso text-left" data-ir="01_Template_articulo" data-abrir="01_Template_articulo/main.tex">
+          <span class="paso-num">01</span><h3>Artículo</h3>
+          <p><code>main.tex</code>, 10 secciones, <code>referencias.bib</code>, figuras, tablas y logos.</p>
+        </button>
+        <button type="button" class="tarjeta tarjeta-clic paso text-left" data-ir="02_Template_beamer" data-abrir="02_Template_beamer/main.tex">
+          <span class="paso-num">02</span><h3>Beamer</h3>
+          <p><code>main.tex</code> de la presentación, con figuras, códigos QR y logos.</p>
+        </button>
+        <button type="button" class="tarjeta tarjeta-clic paso text-left" data-ir="03_Template_poster_del_articulo" data-abrir="03_Template_poster_del_articulo/poster_articulo.tex">
+          <span class="paso-num">03</span><h3>Póster del artículo</h3>
+          <p><code>poster_articulo.tex</code>, con figuras, códigos QR y logos.</p>
+        </button>
+        <button type="button" class="tarjeta tarjeta-clic paso text-left" data-ir="04_Templates_posteres_en_espanol" data-abrir="04_Templates_posteres_en_espanol/poster_01.tex">
+          <span class="paso-num">04</span><h3>20 pósteres en español</h3>
+          <p><code>poster_01.tex</code> a <code>poster_20.tex</code> y el estilo común <code>estilo_poster.tex</code>.</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" style="padding-top:32px" aria-labelledby="titulo-explorador" id="explorador-seccion">
+    <div class="contenedor">
+      <p class="antetitulo">Explorador</p>
+      <h2 id="titulo-explorador" class="titulo-seccion">2_DESARROLLO</h2>
+      <p class="entradilla">Navega por las carpetas con la ruta de arriba. Los archivos se muestran tal como están en la entrega.</p>
+      <div class="mt-8" id="explorador"></div>
+    </div>
+  </section>
+</main>
+
+<div id="pie"></div>
+</body>
+</html>

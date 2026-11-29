@@ -1,0 +1,57 @@
+% =============================================================================
+% Póster 09 de 20 — fischer2024
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{09}
+\renewcommand{\TituloES}{El escudo fiscal aumenta la tasa de interés}
+\renewcommand{\TituloEN}{The tax shield increases the interest rate}
+\renewcommand{\Autores}{M. Fischer y B. A. Jensen}
+\renewcommand{\Revista}{\textit{Journal of Banking \& Finance} · 2024}
+\renewcommand{\Muestra}{No aplica: modelo teórico}
+\renewcommand{\Periodo}{No aplica}
+\renewcommand{\FuenteDatos}{Parámetros de calibración del modelo}
+\renewcommand{\Metodo}{Modelo estilizado de equilibrio general}
+
+\renewcommand{\Contexto}{Desde Modigliani y Miller, la deducibilidad de los intereses es central para explicar la estructura de capital. Sin embargo, casi no se ha estudiado qué pasa con la tasa de interés, la inversión y el consumo de toda la economía cuando todas las empresas aprovechan ese escudo a la vez.}
+
+\renewcommand{\Problema}{En equilibrio parcial, el escudo reduce la tasa después de impuestos uno a uno y deja fija la tasa antes de impuestos; ese supuesto ignora que cambian la oferta y la demanda de deuda.}
+
+\renewcommand{\Objetivo}{Estudiar las implicancias de equilibrio general del escudo fiscal corporativo en una economía en crecimiento que grava los ingresos de los hogares y las utilidades de las empresas.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Modelo con una empresa representativa, hogares racionales con distinta dotación inicial y un gobierno que cobra impuestos y redistribuye lo recaudado.
+  \item Los hogares invierten en acciones riesgosas, deuda corporativa libre de riesgo y bonos entre hogares.
+  \item La tasa de interés es endógena; se compara la economía con escudo (TS) y sin él (nTS), y una reforma neutral en recaudación.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item Con escudo fiscal, el apalancamiento óptimo es mayor y crece la oferta de deuda corporativa.
+  \item En equilibrio general sube la tasa de interés antes de impuestos.
+  \item Esa subida compensa en parte, pero no elimina, la reducción de la tasa después de impuestos que da el escudo.
+  \item Por su efecto sobre la tasa de interés, el escudo afecta el crecimiento económico y el bienestar.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{Tasa \textuparrow}
+\renewcommand{\CifraTexto}{la tasa de interés antes de impuestos sube cuando se introduce el escudo fiscal}
+
+\renewcommand{\Conclusiones}{El beneficio del escudo fiscal para las empresas es menor de lo que sugiere el análisis de equilibrio parcial, porque una parte se pierde con una tasa de interés más alta. Los autores proponen estudiar sus efectos distributivos: las industrias más apalancadas, como algunas emergentes, se beneficiarían más del escudo.}
+
+\renewcommand{\ReferenciaAPA}{Fischer, M. y Jensen, B. A. (2024). The tax shield increases the interest rate. \textit{Journal of Banking \& Finance, 161}, Artículo 107096. \url{https://doi.org/10.1016/j.jbankfin.2024.107096}}
+\renewcommand{\DOI}{10.1016/j.jbankfin.2024.107096}
+
+\renewcommand{\FiguraArchivo}{figura_articulo_09.png}
+\renewcommand{\FiguraAncho}{0.50}
+\renewcommand{\FiguraTexto}{Tasa libre de riesgo con escudo fiscal (TS) y sin él (nTS) según la tasa del impuesto corporativo (izquierda), y cambio de las tasas antes y después de impuestos, en puntos básicos (derecha).}
+\renewcommand{\FiguraFuente}{Fischer y Jensen (2024, Figura 1).}
+
+\begin{document}
+\HacerPoster
+\end{document}

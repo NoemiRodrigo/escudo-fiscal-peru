@@ -1,0 +1,57 @@
+% =============================================================================
+% Póster 08 de 20 — rojo2024
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{08}
+\renewcommand{\TituloES}{El papel de los cambios en la tasa efectiva de impuesto sobre el costo del patrimonio}
+\renewcommand{\TituloEN}{The role of shifts in the effective tax rate on the cost of equity}
+\renewcommand{\Autores}{J. Rojo-Suárez y A. B. Alonso-Conde}
+\renewcommand{\Revista}{\textit{Research in Economics} · 2024}
+\renewcommand{\Muestra}{443 empresas del mercado español; 27 carteras}
+\renewcommand{\Periodo}{1990--2020, mensual}
+\renewcommand{\FuenteDatos}{Datastream}
+\renewcommand{\Metodo}{CAPM escalado por la tasa efectiva; GMM}
+
+\renewcommand{\Contexto}{Los cambios inesperados en la regulación tributaria pueden provocar fuertes movimientos en los precios de las acciones. La literatura sobre impuestos y rendimientos se ha concentrado en la deducibilidad de los intereses, y sus conclusiones sobre el efecto de los impuestos en el costo de capital son mixtas.}
+
+\renewcommand{\Problema}{El CAPM clásico explica mal los rendimientos esperados y no incorpora el riesgo de que cambie la carga tributaria de las empresas.}
+
+\renewcommand{\Objetivo}{Proponer un modelo de valoración de activos condicionado a la tasa efectiva del impuesto corporativo y estimar el efecto de sus cambios en los rendimientos esperados de las acciones.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Datos mensuales de 443 empresas españolas, de diciembre de 1990 a diciembre de 2020.
+  \item La tasa efectiva promedio condiciona el CAPM (CAPM escalado).
+  \item Evaluación en 27 carteras: tamaño y valor contable/mercado, dividendo y PER, y tamaño y tasa efectiva.
+  \item GMM; comparación con el CAPM clásico y aumentado y con Fama-French.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item La tasa efectiva explica con fuerza los rendimientos: el CAPM escalado eleva el R\textsuperscript{2} de sección cruzada hasta en 47\,\% y baja el error absoluto medio en 0,11\,\% mensual.
+  \item Más variabilidad tributaria implica rendimientos esperados más altos, mayor costo del patrimonio y menor valor de la empresa.
+  \item El CAPM escalado se acerca al desempeño del modelo de tres factores de Fama-French.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{47\,\%}
+\renewcommand{\CifraTexto}{mejora del R\textsuperscript{2} de sección cruzada del CAPM escalado frente al clásico}
+
+\renewcommand{\Conclusiones}{Los cambios en la tributación corporativa son un riesgo que el mercado valora: la incertidumbre sobre la carga tributaria futura eleva el costo del patrimonio y reduce el valor de las empresas. La política tributaria, por tanto, influye en las decisiones de inversión, el crecimiento y la competitividad empresarial.}
+
+\renewcommand{\ReferenciaAPA}{Rojo-Suárez, J. y Alonso-Conde, A. B. (2024). The role of shifts in the effective tax rate on the cost of equity. \textit{Research in Economics, 78}(1), 61--72. \url{https://doi.org/10.1016/j.rie.2024.01.005}}
+\renewcommand{\DOI}{10.1016/j.rie.2024.01.005}
+
+\renewcommand{\FiguraArchivo}{figura_articulo_08.png}
+\renewcommand{\FiguraAncho}{0.50}
+\renewcommand{\FiguraTexto}{(a) Rendimientos mensuales de los factores de mercado RMRF, SMB y HML, y (b) tasa efectiva del impuesto corporativo en España, 1990--2020.}
+\renewcommand{\FiguraFuente}{Rojo-Suárez y Alonso-Conde (2024, Figura 1).}
+
+\begin{document}
+\HacerPoster
+\end{document}

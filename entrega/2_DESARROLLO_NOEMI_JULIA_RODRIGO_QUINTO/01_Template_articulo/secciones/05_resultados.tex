@@ -1,0 +1,110 @@
+% =============================================================================
+% Resultados
+% (las tablas y figuras se insertan desde la carpeta salidas, generada por 04_analisis.py)
+% =============================================================================
+\clearpage
+\section{Resultados}
+
+\subsection{Descripción de las variables}
+
+La Tabla~\ref{tab:tabla1_descriptivos} resume las variables del estudio. El número de observaciones cambia entre filas porque cada variable tiene sus propias condiciones de cálculo: la tasa efectiva solo existe cuando la utilidad antes de impuestos es positiva, el costo de la deuda solo cuando la deuda es material, y la beta exige al menos 24 meses de precios.
+
+\input{salidas/tabla1_descriptivos}
+
+La tasa efectiva mediana fue de 29,25\,\%, muy próxima a la tasa legal vigente desde 2017 (29,5\,\%). Este resultado respalda el uso de la tasa legal para calcular el escudo fiscal: en la empresa típica de la muestra, lo que se paga de impuesto por cada sol de utilidad es prácticamente lo que fija la ley. La desviación estándar de 15,12 puntos indica, sin embargo, que la tasa de un trimestre concreto puede alejarse bastante de ese valor, por efecto de partidas no recurrentes o de diferencias entre la utilidad contable y la tributaria.
+
+El escudo fiscal es pequeño en relación con el tamaño de las empresas: su mediana es de 0,11\,\% del activo total por trimestre, con un máximo de 2,00\,\%. El costo de la deuda tiene una mediana de 5,77\,\% anual, y el peso de la deuda en la estructura de capital, de 33,66\,\%. La media de esta última (29,21\,\%) es menor que la mediana, lo que revela un grupo de empresas que casi no se endeudan y que arrastra el promedio hacia abajo. La beta ajustada tiene una mediana de 0,80, es decir, las acciones de la muestra son en promedio menos sensibles que el índice de la BVL.
+
+El costo del patrimonio tiene una mediana de 8,12\,\%. De ese total, el riesgo país aporta en promedio 1,68 puntos y la tasa libre de riesgo 2,60, de modo que alrededor de la mitad del costo del patrimonio corresponde a componentes que ninguna empresa controla. El WACC con escudo tiene una mediana de 6,91\,\% y el WACC sin escudo, de 7,55\,\%. La reducción atribuible al escudo fiscal tiene una mediana de 0,49 puntos porcentuales y una media de 0,56; el máximo de 7,33 corresponde a trimestres con un costo de la deuda alto y un peso de la deuda elevado, y es poco representativo.
+
+\subsection{Evolución del escudo fiscal y del WACC entre 2013 y 2025}
+
+La Tabla~\ref{tab:tabla2_por_anio} presenta las medianas anuales y la Figura~\ref{fig:wacc} muestra la evolución trimestral del WACC con y sin escudo. El área sombreada entre las dos líneas es, en cada trimestre, el ahorro que el escudo fiscal produce en el costo de capital de la empresa mediana.
+
+\input{salidas/tabla2_por_anio}
+
+La tasa efectiva mediana siguió de cerca los cambios de la tasa legal. Estuvo por encima de 30\,\% en 2013 y 2014, bajó a 28,06\,\% en 2015, cuando la tasa legal pasó a 28\,\%, y se ubicó entre 26\,\% y 30,5\,\% desde 2017. En 2017, 2023 y 2025 la tasa efectiva mediana quedó más de dos puntos por debajo de la legal, lo que sugiere que en esos años las empresas usaron con más intensidad otras deducciones o registraron diferencias temporales a su favor.
+
+El escudo fiscal sobre activos aumentó de 0,08\,\% en 2013 a 0,14\,\% en 2023 y se mantuvo en 0,13\,\% en 2024 y 2025. El mayor peso de los intereses en los últimos años coincide con el ciclo de alzas de tasas que siguió a la pandemia, que encareció la deuda nueva y la refinanciada.
+
+\begin{figure}[htbp]
+\centering
+\caption{WACC con y sin escudo fiscal, mediana trimestral de las 20 emisoras, 2013--2025}
+\label{fig:wacc}
+\includegraphics[width=0.78\textwidth]{salidas/figura1_wacc_con_sin_escudo.png}
+\notafigura{El área sombreada es la reducción del WACC atribuible al escudo fiscal. Elaboración propia con datos de la \textcite{bvl2026}, \textcite{yahoo2026} y el \textcite{bcrp2026}, procesados con \texttt{04\_analisis.py}.}
+\end{figure}
+
+El WACC mediano se movió entre 5,60\,\% (2021) y 8,08\,\% (2024). Como se ve en la Figura~\ref{fig:wacc}, las dos series suben y bajan juntas: sus movimientos responden sobre todo al costo del patrimonio, que a su vez depende de la tasa libre de riesgo internacional y del riesgo país. El WACC cayó en 2020 y 2021, cuando las tasas de interés internacionales llegaron a mínimos, y repuntó con fuerza en 2022 y 2023. La reducción atribuible al escudo, en cambio, fue estable: entre 0,36 y 0,56 puntos porcentuales en todos los años. El valor más bajo se registró en 2022, el año en que las tasas internacionales subieron más rápido; una explicación posible es que el costo contable de la deuda, que se calcula con los intereses efectivamente pagados, reacciona con rezago a las alzas porque buena parte de la deuda vigente se había contratado a tasa fija.
+
+El recorte de la tasa legal a 28\,\% en 2015 y 2016 no produjo una caída visible del ahorro: la reducción del WACC fue de 0,45 y 0,53 puntos en esos años, frente a 0,47 en 2014. La ecuación (\ref{eq:reduccion}) explica por qué: un cambio de dos puntos en la tasa altera el ahorro en menos de una décima de punto porcentual, una magnitud que queda dominada por las variaciones del peso y del costo de la deuda.
+
+\subsection{Diferencias entre emisoras}
+
+El promedio esconde diferencias grandes entre empresas. La Tabla~\ref{tab:tabla3_por_empresa} presenta las medianas de cada emisora en todo el periodo, ordenadas de mayor a menor reducción del WACC, y la Figura~\ref{fig:empresas} muestra esa reducción de forma gráfica.
+
+\input{salidas/tabla3_por_empresa}
+
+Tres emisoras concentran los mayores beneficios: Pesquera Exalmar (1,08 puntos porcentuales), Alicorp (1,03) y Cementos Pacasmayo (0,96). Las tres tienen una deuda que representa entre 41\,\% y 50\,\% de su valor contable y un costo de la deuda superior a 6,5\,\%; en ellas, el escudo fiscal reduce el costo de capital en alrededor de un punto. Un grupo intermedio de diez emisoras, que incluye a Volcan, Gloria, Engie, UNACEM y Luz del Sur, obtiene reducciones de entre 0,42 y 0,69 puntos, con pesos de la deuda de entre 23\,\% y 44\,\%.
+
+\begin{figure}[htbp]
+\centering
+\caption{Reducción mediana del WACC atribuible al escudo fiscal, por emisora, 2013--2025}
+\label{fig:empresas}
+\includegraphics[width=0.70\textwidth]{salidas/figura2_reduccion_por_empresa.png}
+\notafigura{Reducción = WACC sin escudo $-$ WACC con escudo, en puntos porcentuales. Elaboración propia con datos de la \textcite{bvl2026}, \textcite{yahoo2026} y el \textcite{bcrp2026}.}
+\end{figure}
+
+En el otro extremo, Siderperú, Buenaventura y Ferreycorp obtienen reducciones de entre 0,15 y 0,20 puntos, y Cerro Verde, Andino Investment Holding, Atacocha y Backus no obtienen ninguna. En estas cuatro últimas, la deuda financiera fue inferior al 5\,\% del activo en la mayoría de trimestres, por lo que en el cálculo se tratan como empresas sin deuda: su WACC coincide con su costo del patrimonio. Que una empresa no aproveche el escudo no implica una mala decisión; puede reflejar una alta generación de caja propia, como predice la teoría del orden jerárquico, o la decisión de financiarse a nivel de un grupo económico y no de la empresa individual.
+
+La Tabla~\ref{tab:tabla3_por_empresa} muestra también que el costo del patrimonio varía mucho entre sectores. Las mineras tienen los valores más altos (Volcan 10,63\,\%, Minsur 10,01\,\% y Buenaventura 9,97\,\%) porque sus acciones son más sensibles al mercado, mientras que Exalmar y Backus tienen los más bajos. Esta diferencia pesa más en el WACC que el propio escudo fiscal: Atacocha tiene el WACC más alto de la muestra (10,41\,\%) y Engie uno de los más bajos (5,03\,\%), y la brecha entre ambos es varias veces mayor que cualquier reducción atribuible a los impuestos.
+
+\subsection{Riesgo país y costo del patrimonio}
+
+La Figura~\ref{fig:riesgo} compara el riesgo país peruano, obtenido de la API del BCRP, con la mediana del costo del patrimonio de la muestra. El EMBIG Perú osciló entre 1,2 y 2,6 puntos porcentuales, con picos a inicios de 2016, durante la caída de los precios de las materias primas, y en 2020, con la pandemia. En promedio, el riesgo país añadió 1,68 puntos porcentuales al costo del patrimonio de cada empresa.
+
+\begin{figure}[htbp]
+\centering
+\caption{Riesgo país (EMBIG Perú) y mediana del costo del patrimonio, 2013--2025}
+\label{fig:riesgo}
+\includegraphics[width=0.78\textwidth]{salidas/figura3_riesgo_pais_ke.png}
+\notafigura{Promedios trimestrales. Riesgo país: serie PN01129XM del \textcite{bcrp2026}, en puntos porcentuales. Costo del patrimonio: CAPM con riesgo país, estimado con datos de \textcite{yahoo2026} y del \textcite{bcrp2026}.}
+\end{figure}
+
+El costo del patrimonio no siempre se movió con el riesgo país. El aumento de 2022 y 2023, cuando llegó a casi 10\,\%, se explica principalmente por la subida del rendimiento del bono del Tesoro estadounidense y no por el EMBIG, que se mantuvo cerca de 2\,\%. En cambio, el repunte del riesgo país en 2020 coincidió con una caída del costo del patrimonio, porque la tasa libre de riesgo bajó al mismo tiempo. Para una empresa peruana, por lo tanto, las condiciones financieras internacionales pesan tanto o más que el riesgo local en el costo de su capital propio.
+
+\subsection{Escudo fiscal y endeudamiento}
+
+La Tabla~\ref{tab:tabla4_regresion} presenta las estimaciones de la ecuación (\ref{eq:panel}) y la Figura~\ref{fig:dispersion} muestra la relación entre el escudo fiscal sobre activos y el peso de la deuda en las 1\,015 observaciones utilizadas.
+
+\input{salidas/tabla4_regresion}
+
+En los tres modelos, el escudo fiscal sobre activos tiene un coeficiente positivo y significativo al 1\,\%. En el modelo agrupado el coeficiente es 69,654; al incorporar los efectos fijos de empresa baja a 47,944 y con los efectos fijos de año queda en 49,300. Como el escudo fiscal sobre activos tiene una media de 0,14\,\% por trimestre, conviene leer el coeficiente en incrementos pequeños: según el modelo (2), un aumento de 0,1 puntos en el escudo sobre activos se asocia con un peso de la deuda 4,8 puntos porcentuales mayor en la misma empresa.
+
+\begin{figure}[htbp]
+\centering
+\caption{Escudo fiscal sobre activos y peso de la deuda, 2013--2025}
+\label{fig:dispersion}
+\includegraphics[width=0.66\textwidth]{salidas/figura4_escudo_vs_deuda.png}
+\notafigura{Cada punto es una emisora-trimestre ($n = 1\,015$). El escudo fiscal sobre activos se recorta en el percentil 99 solo para la visualización. La recta corresponde a mínimos cuadrados ordinarios. Elaboración propia con datos de la \textcite{bvl2026}.}
+\end{figure}
+
+Que el coeficiente siga siendo grande y significativo con efectos fijos de empresa indica que la relación no se explica solo por diferencias permanentes entre emisoras: también cuando una misma empresa aumenta su escudo fiscal, su peso de la deuda tiende a ser mayor. El salto del $R^2$ de 0,276 a 0,677 al incluir los efectos fijos de empresa confirma, al mismo tiempo, que buena parte del endeudamiento de cada emisora es un rasgo estable, propio de su sector y de su modelo de negocio. La Figura~\ref{fig:dispersion} ilustra ambas cosas: la nube de puntos tiene una pendiente positiva clara, pero hay un grupo numeroso de observaciones con escudo y deuda cercanos a cero, que corresponde a las emisoras que casi no se endeudan.
+
+La rentabilidad sobre activos tiene un coeficiente negativo y significativo al 5\,\% en el modelo agrupado ($-0{,}281$): las empresas más rentables se endeudan menos, como predice el orden jerárquico. Sin embargo, el efecto pierde significancia al comparar a cada empresa consigo misma, lo que indica que se trata de una diferencia entre empresas y no de un ajuste de cada una cuando cambia su rentabilidad. El riesgo país solo es significativo al 10\,\% en el modelo agrupado, y la tasa legal del impuesto no es significativa en ningún modelo: los cambios de 2015 y 2017 no se tradujeron en movimientos detectables del endeudamiento.
+
+\subsection{Elección del modelo: prueba de Hausman}
+
+La Tabla~\ref{tab:tabla5_hausman} compara los coeficientes del modelo con efectos fijos de empresa con los de efectos aleatorios. La prueba de Hausman clásica rechaza los efectos aleatorios ($\chi^2(4) = 16{,}57$; $p = 0{,}002$): las características permanentes de cada emisora, como su sector o su política financiera, están correlacionadas con los regresores, y solo los efectos fijos ofrecen estimaciones consistentes. Esto respalda el uso de efectos fijos en los modelos (2) y (3).
+
+\input{salidas/tabla5_hausman}
+
+La versión robusta de Mundlak no rechaza los efectos aleatorios al 10\,\% ($\chi^2(2) = 3{,}31$; $p = 0{,}191$). La diferencia entre ambas pruebas se explica porque la versión robusta usa errores agrupados por empresa, que son más grandes y reducen la potencia del contraste con solo 20 grupos. Lo importante para las conclusiones es que los coeficientes de los dos modelos son casi idénticos: el del escudo fiscal es 47,944 con efectos fijos y 48,636 con efectos aleatorios. La asociación entre escudo y endeudamiento no depende, por lo tanto, de la elección del modelo; se mantienen los efectos fijos porque son consistentes en cualquier caso.
+
+\subsection{Diagnóstico del modelo y robustez}
+
+La Tabla~\ref{tab:tabla6_diagnostico} resume las pruebas de diagnóstico del modelo (2). No hay multicolinealidad: el VIF más alto es 1,27, muy por debajo de 5. Sí hay heterocedasticidad entre emisoras ($\chi^2(20) = 3\,411{,}7$; $p < 0{,}001$) y autocorrelación de primer orden ($F(1, 19) = 21{,}8$; $p < 0{,}001$), algo esperable en datos trimestrales de empresas de tamaños y sectores distintos. Ninguna altera los coeficientes de la Tabla~\ref{tab:tabla4_regresion}, y ambas quedan cubiertas por los errores agrupados por empresa con los que se calcularon sus valores $p$. La prueba de Pesaran no detecta dependencia entre emisoras ($CD = -0{,}08$; $p = 0{,}933$), lo que confirma que basta con agrupar por empresa.
+
+\input{salidas/tabla6_diagnostico}
+
+La prueba de función de control rechaza la exogeneidad del escudo ($t = -3{,}22$; $p = 0{,}004$) y confirma lo anticipado en la metodología: una parte de la relación entre escudo y deuda es mecánica, porque el escudo se calcula con los intereses. Aun así, la asociación se mantiene con el escudo de uno y de cuatro trimestres antes: el coeficiente baja de 47,944 a 35,576 y a 23,675, pero sigue siendo positivo y significativo al 1\,\%. Que una parte se pierda al rezagar el escudo es coherente con el componente mecánico; que el resto se mantenga indica que las emisoras con mayor escudo en el pasado sostienen también más deuda en el presente. A diferencia de \textcite{pinillos2026}, cuyo escudo rezagado pierde significancia con datos anuales, aquí la relación persiste, posiblemente por la frecuencia trimestral. Por ello el resultado se interpreta como una asociación robusta y no como un efecto causal.

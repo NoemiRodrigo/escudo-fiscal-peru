@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 18 de 20 — thayyib2025
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{18}
+\renewcommand{\TituloES}{Estrategias de elusión tributaria bajo la lupa: consideraciones de política sobre las multinacionales estadounidenses que operan en mercados emergentes}
+\renewcommand{\TituloEN}{Tax avoidance strategies under radar: Policy considerations on U.S. multinational corporations operating in emerging markets}
+\renewcommand{\Autores}{P. V. Thayyib}
+\renewcommand{\Revista}{\textit{Cogent Business \& Management} · 2025}
+\renewcommand{\Muestra}{181 multinacionales del S\&P 500 (978 obs.)}
+\renewcommand{\Periodo}{2014--2019, anual}
+\renewcommand{\FuenteDatos}{Estados financieros consolidados auditados (SEC)}
+\renewcommand{\Metodo}{Efectos fijos con errores de Driscoll-Kraay}
+
+\renewcommand{\Contexto}{La elusión tributaria de las multinacionales estadounidenses preocupa a los gobiernos, sobre todo en economías emergentes, donde el traslado de utilidades y la llamada inversión extranjera fantasma erosionan las bases tributarias locales.}
+
+\renewcommand{\Problema}{Hace falta identificar qué características de las multinacionales les permiten eludir impuestos y cómo eso puede agravar la erosión tributaria en mercados emergentes.}
+
+\renewcommand{\Objetivo}{Identificar los determinantes propios de la empresa que facilitan la elusión tributaria de las multinacionales estadounidenses y vincularlos con su posible efecto en mercados emergentes.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Multinacionales grandes del S\&P 500 con al menos una filial o matriz fuera de EE.\,UU.; se excluyen tasas efectivas mayores de 90\,\%.
+  \item Panel no balanceado de 181 empresas y 978 observaciones.
+  \item Dos medidas de elusión: tasa efectiva contable (GETR) y diferencias libro-tributarias (BTD).
+  \item Efectos fijos con errores estándar de Driscoll-Kraay.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item Las empresas intensivas en I+D reducen su tasa efectiva; las de más inventario enfrentan tasas más altas.
+  \item Las empresas apalancadas amplían sus diferencias libro-tributarias aprovechando la subcapitalización.
+  \item Las más grandes y rentables reducen su tasa efectiva y elevan sus BTD; el coeficiente del ROA es \textminus0,757 (\textit{p} < 0,01).
+  \item La intensidad de capital no reduce sustancialmente la tasa efectiva.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{\textminus0,757}
+\renewcommand{\CifraTexto}{efecto del ROA sobre la tasa efectiva: más rentabilidad, menos impuesto pagado}
+
+\renewcommand{\Conclusiones}{Las filiales de multinacionales estadounidenses en mercados emergentes pueden trasladar utilidades y erosionar las bases tributarias locales. El autor recomienda fortalecer las normas de precios de transferencia, las auditorías tributarias y la cooperación internacional para que estas empresas paguen una parte justa de impuestos.}
+
+\renewcommand{\ReferenciaAPA}{Thayyib, P. V. (2025). Tax avoidance strategies under radar: Policy considerations on U.S. multinational corporations operating in emerging markets. \textit{Cogent Business \& Management, 12}(1), Artículo 2507236. \url{https://doi.org/10.1080/23311975.2025.2507236}}
+\renewcommand{\DOI}{10.1080/23311975.2025.2507236}
+
+\begin{document}
+\HacerPoster
+\end{document}

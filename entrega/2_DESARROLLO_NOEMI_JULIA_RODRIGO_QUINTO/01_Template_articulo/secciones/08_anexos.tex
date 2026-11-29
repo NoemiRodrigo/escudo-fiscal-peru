@@ -1,0 +1,136 @@
+% =============================================================================
+% Anexos
+% =============================================================================
+\section{Anexo A. Datos y código}
+
+\subsection{Repositorio}
+
+\noindent
+\begin{minipage}[c]{0.74\textwidth}
+La base de datos, los scripts, el diccionario de variables, el archivo de requisitos y el registro de ejecución se encuentran en el repositorio público del proyecto \parencite{rodrigo2026}:\\[4pt]
+\url{\repo}\\[4pt]
+El historial de commits registra el avance del trabajo en fechas distintas. Para reproducir los resultados basta descargar el repositorio, instalar las librerías de \texttt{requirements.txt} y ejecutar los cuatro scripts en orden.
+\end{minipage}\hfill
+\begin{minipage}[c]{0.22\textwidth}\centering
+\href{https://github.com/NoemiRodrigo/Finanzas1-u2-escudo-fiscal}{\includegraphics[height=3.0cm]{figuras/qr_repositorio.pdf}}\\[2pt]
+{\scriptsize\sffamily Repositorio del proyecto}
+\end{minipage}
+
+\subsection{Orden de ejecución y parámetros congelados}
+
+Los scripts se ejecutan en este orden: \texttt{01\_extraccion\_api.py} (BCRP y Yahoo Finance, alrededor de un minuto), \texttt{02\_scraping\_web.py} (portal de la BVL, alrededor de 47 minutos por las pausas entre solicitudes), \texttt{03\_limpieza\_datos.py} y \texttt{04\_analisis.py} (segundos cada uno). El script auxiliar \texttt{00\_diagnostico\_fuentes.py} solo verifica la disponibilidad de las fuentes. La Tabla~\ref{tab:parametros} reúne los parámetros que se mantienen fijos en todas las ejecuciones.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Parámetros declarados como constantes en los scripts}
+\label{tab:parametros}
+\begin{tabular}{llr}
+\toprule
+Parámetro & Significado & Valor \\
+\midrule
+\texttt{FECHA\_INICIO} & Inicio de la extracción por API & 2010-01 \\
+\texttt{FECHA\_CORTE} & Fecha de corte de la extracción por API & 2025-12 \\
+\texttt{ANIO\_INICIO} / \texttt{ANIO\_CORTE} & Años de estados financieros & 2013 / 2025 \\
+\texttt{PAUSA\_SEGUNDOS} & Pausa entre solicitudes del raspado & 1,5 s \\
+\texttt{VENTANA\_BETA} & Meses para estimar la beta & 36 \\
+\texttt{MIN\_MESES\_BETA} & Mínimo de meses para estimar la beta & 24 \\
+\texttt{PRIMA\_MERCADO} & Prima de riesgo de mercado (\%) & 4,33 \\
+\texttt{UMBRAL\_DEUDA\_MATERIAL} & Deuda mínima sobre activo para calcular $k_d$ (\%) & 5,0 \\
+\texttt{KD\_MAXIMO\_PLAUSIBLE} & Límite para marcar $k_d$ atípico (\%) & 40,0 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\footnotesize\raggedright\textit{Nota.} Fecha de extracción: 20 de noviembre de 2026. Periodo del análisis: 2013-T1 a 2025-T4. Elaboración propia.
+\end{table}
+
+\subsection{Endpoints consultados}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Endpoints y procedimientos de consulta}
+\label{tab:endpoints}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X}
+\toprule
+Fuente & Endpoint o procedimiento \\
+\midrule
+BCRPData (GET) & \url{https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01129XM-PN01142MM/json/2010-1/2025-12/esp} \\
+\addlinespace
+Yahoo Finance & \texttt{yf.Ticker(<ticker>).history(start="2010-01-01", end="2026-01-01", interval="1mo", auto\_adjust=False)} \\
+\addlinespace
+BVL, emisores (POST) & \url{https://dataondemand.bvl.com.pe/v1/issuers/search} \\
+\addlinespace
+BVL, estados financieros (POST) & \url{https://dataondemand.bvl.com.pe/v1/financial-statements/}, paginado, con el código de cada emisor y el año \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}\footnotesize\raggedright\textit{Nota.} Ninguna de las fuentes requiere clave de acceso; el archivo \texttt{.env.example} del repositorio lo documenta. Elaboración propia.
+\end{table}
+
+\subsection{Hashes de verificación (SHA-256)}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Hashes SHA-256 de los archivos de datos}
+\label{tab:hashes}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X}
+\toprule
+Archivo y hash \\
+\midrule
+\texttt{datos\_crudos/datos\_crudos\_api\_bcrp\_2024200521A.json}\\
+{\footnotesize\texttt{29bd67eb93f8404d685ad7469a1f2185be129d8ef36f405177c75676684cca83}} \\
+\addlinespace
+\texttt{datos\_crudos/datos\_crudos\_api\_bcrp\_2024200521A.csv}\\
+{\footnotesize\texttt{38a83efae658265093d8804c77d7e11f08e0c699b648be9ee2373c03a62d6a4b}} \\
+\addlinespace
+\texttt{datos\_crudos/datos\_crudos\_api\_yahoo\_2024200521A.csv}\\
+{\footnotesize\texttt{22f19712846d061316a7e23ef09b075d59c1a75da963cc850de4de81884beb74}} \\
+\addlinespace
+\texttt{datos\_crudos/datos\_crudos\_scraping\_bvl\_2024200521A.csv}\\
+{\footnotesize\texttt{1d2109b626743a4f6e0de7b312160cfb63e1a0b79c9ea2d1615b1addb772c72e}} \\
+\addlinespace
+\texttt{datos\_crudos/emisores\_bvl\_2024200521A.csv}\\
+{\footnotesize\texttt{ad46b4b199f2fe413b08923123e31309de0be9e0dc11e73edd6feabc0aced650}} \\
+\addlinespace
+\textbf{\texttt{datos\_procesados/datos\_procesados\_2024200521A.csv}}\\
+{\footnotesize\texttt{\textbf{5613d24f71888554352a1d9e801dc219181fd362aea8abf7d7a11fa1197859de}}} \\
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}\footnotesize\raggedright\textit{Nota.} En Windows, el hash se comprueba con \texttt{certutil -hashfile <archivo> SHA256}. Los hashes de las respuestas originales de la BVL (\texttt{bvl\_json/*.json.gz}) figuran en \texttt{log\_ejecucion.txt}. Elaboración propia.
+\end{table}
+
+\subsection{Correspondencia entre resultados y archivos generados}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Tablas y figuras del artículo y archivo que las genera}
+\label{tab:correspondencia}
+\begin{tabular}{ll}
+\toprule
+En el artículo & Archivo en \texttt{salidas/} (generado por \texttt{04\_analisis.py}) \\
+\midrule
+Tabla~\ref{tab:tabla1_descriptivos} & \texttt{tabla1\_descriptivos.tex} y \texttt{.csv} \\
+Tabla~\ref{tab:tabla2_por_anio} & \texttt{tabla2\_por\_anio.tex} y \texttt{.csv} \\
+Tabla~\ref{tab:tabla3_por_empresa} & \texttt{tabla3\_por\_empresa.tex} y \texttt{.csv} \\
+Tabla~\ref{tab:tabla4_regresion} & \texttt{tabla4\_regresion.tex} y \texttt{.csv} \\
+Tabla~\ref{tab:tabla5_hausman} & \texttt{tabla5\_hausman.tex} y \texttt{.csv} \\
+Tabla~\ref{tab:tabla6_diagnostico} & \texttt{tabla6\_diagnostico.tex} y \texttt{.csv} \\
+Figura~\ref{fig:wacc} & \texttt{figura1\_wacc\_con\_sin\_escudo.png} \\
+Figura~\ref{fig:empresas} & \texttt{figura2\_reduccion\_por\_empresa.png} \\
+Figura~\ref{fig:riesgo} & \texttt{figura3\_riesgo\_pais\_ke.png} \\
+Figura~\ref{fig:dispersion} & \texttt{figura4\_escudo\_vs\_deuda.png} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\footnotesize\raggedright\textit{Nota.} Las demás tablas y la Figura~\ref{fig:flujo} son de elaboración propia y describen el método, no resultados. Elaboración propia.
+\end{table}
+
+\subsection{Diccionario de variables}
+
+La base procesada tiene 29 columnas: cinco de identificación (emisora, año, trimestre, periodo y moneda), seis tomadas de los estados financieros, cinco de mercado, once calculadas y dos marcas de calidad. La definición de las variables principales se presenta en la Tabla~\ref{tab:variables}; la descripción completa, con unidades, fuente y fórmula de cada columna, está en el archivo \texttt{diccionario\_variables.md} del repositorio. Los valores faltantes no se imputan: la tasa efectiva queda vacía cuando la utilidad antes de impuestos no es positiva, el costo de la deuda cuando la deuda no es material, y la beta y el costo del patrimonio cuando hay menos de 24 meses de precios.
+
+\clearpage
+\section{Anexo B. Declaración de uso de inteligencia artificial}
+
+En la elaboración de este trabajo se utilizó un asistente de inteligencia artificial generativa (Claude, de Anthropic) para apoyar la escritura y depuración del código de extracción, limpieza y análisis, y para preparar un primer borrador del texto del artículo. La estudiante definió el tema, las variables y las fuentes; ejecutó todos los scripts en su propio equipo; verificó los datos contra el portal de la BVL y los hashes de los archivos; revisó y reescribió el texto, y es responsable de su contenido. Todos los datos provienen de la ejecución de los scripts publicados en el repositorio, y todas las cifras del artículo se generan con ellos. Las referencias corresponden a artículos que la estudiante revisó y tradujo como parte del trabajo del curso.
+

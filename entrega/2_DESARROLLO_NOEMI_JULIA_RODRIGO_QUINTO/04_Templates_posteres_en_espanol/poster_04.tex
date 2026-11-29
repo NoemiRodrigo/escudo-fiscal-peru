@@ -1,0 +1,52 @@
+% =============================================================================
+% Póster 04 de 20 — sakir2026
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{04}
+\renewcommand{\TituloES}{¿Los escudos generan valor? La estructura de capital como mediadora en el mercado bursátil de Indonesia}
+\renewcommand{\TituloEN}{Do shields drive value? Capital structure as a mediator in Indonesia's stock market}
+\renewcommand{\Autores}{A. Sakir, M. S. A. Majid, Z. R. Zainul y M. Agustina}
+\renewcommand{\Revista}{\textit{Cogent Business \& Management} · 2026}
+\renewcommand{\Muestra}{136 manufactureras de la IDX (2040 obs.)}
+\renewcommand{\Periodo}{2010--2024, anual}
+\renewcommand{\FuenteDatos}{Reportes financieros (sitio de la IDX y de cada empresa)}
+\renewcommand{\Metodo}{Regresión de panel en dos etapas con análisis de mediación}
+
+\renewcommand{\Contexto}{La deuda da un beneficio tributario porque los intereses se deducen del impuesto, pero en exceso eleva el riesgo de quiebra. En mercados emergentes como Indonesia, con menor protección al inversionista y mercados de crédito poco profundos, no es evidente cómo las características de una empresa se convierten en valor de mercado.}
+
+\renewcommand{\Problema}{Se conoce poco sobre si los escudos fiscales y otros atributos de la empresa influyen en su valor directamente o a través de la estructura de capital.}
+
+\renewcommand{\Objetivo}{Analizar cómo las características de la empresa moldean el apalancamiento y el valor de las manufactureras indonesias, con la estructura de capital como mecanismo mediador.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item 136 manufactureras cotizadas, elegidas por muestreo intencional: 2040 observaciones empresa-año.
+  \item Etapa 1: determinantes del apalancamiento (escudos de deuda y no deuda, tangibilidad, rentabilidad, cuentas por cobrar, riesgo, tamaño, crecimiento, singularidad e inventarios).
+  \item Etapa 2: efecto del apalancamiento y de esos atributos sobre el valor de la empresa, con pruebas de mediación.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item El escudo fiscal de la deuda, la tangibilidad, la rentabilidad, las cuentas por cobrar y el riesgo se asocian positivamente con el apalancamiento.
+  \item El apalancamiento se asocia fuertemente con un mayor valor de la empresa.
+  \item La deuda transmite por completo el efecto del crecimiento y en parte el de los escudos no relacionados con deuda, la tangibilidad, la rentabilidad, el riesgo y las cuentas por cobrar.
+  \item El tamaño, la singularidad y los inventarios los valora el mercado directamente.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{2040}
+\renewcommand{\CifraTexto}{observaciones empresa-año de 136 manufactureras cotizadas en Indonesia}
+
+\renewcommand{\Conclusiones}{En Indonesia la estructura de capital funciona como un filtro selectivo: solo algunos atributos de la empresa se convierten en valor a través de las decisiones de financiamiento, y la mediación del escudo fiscal de la deuda es limitada. Los autores destacan la calidad de las garantías, los incentivos tributarios focalizados y una evaluación crediticia disciplinada como bases para crear valor sostenible.}
+
+\renewcommand{\ReferenciaAPA}{Sakir, A., Majid, M. S. A., Zainul, Z. R. y Agustina, M. (2026). Do shields drive value? Capital structure as a mediator in Indonesia's stock market. \textit{Cogent Business \& Management, 13}(1), Artículo 2624875. \url{https://doi.org/10.1080/23311975.2026.2624875}}
+\renewcommand{\DOI}{10.1080/23311975.2026.2624875}
+
+\begin{document}
+\HacerPoster
+\end{document}

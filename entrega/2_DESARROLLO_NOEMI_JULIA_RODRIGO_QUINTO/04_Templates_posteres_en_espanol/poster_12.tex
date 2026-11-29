@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 12 de 20 — alrefiay2025
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{12}
+\renewcommand{\TituloES}{Riesgo tributario y costo de la deuda: el papel de la elusión tributaria. Evidencia del mercado bursátil iraquí}
+\renewcommand{\TituloEN}{Tax risk and cost of debt: The role of tax avoidance---Evidence from the Iraqi Stock Market}
+\renewcommand{\Autores}{H. A. N. Al-Refiay, J. I. Barrak, A. I. E. Al-Tameemi y M. Pazhohi}
+\renewcommand{\Revista}{\textit{Risks} · 2025}
+\renewcommand{\Muestra}{33 empresas de la Bolsa de Irak (198 obs.)}
+\renewcommand{\Periodo}{2016--2021, anual}
+\renewcommand{\FuenteDatos}{Información financiera de empresas cotizadas en Irak}
+\renewcommand{\Metodo}{Regresión lineal multivariada y MCG}
+
+\renewcommand{\Contexto}{Los impuestos son un gasto importante, por eso las empresas buscan reducirlos con estrategias de elusión. La evidencia sobre cómo esto afecta el costo de endeudarse es contradictoria: algunos estudios encuentran que lo eleva y otros que lo reduce, porque el ahorro tributario deja más caja para pagar la deuda.}
+
+\renewcommand{\Problema}{Se sabe poco sobre la relación entre elusión tributaria, divulgación del riesgo tributario y costo de la deuda en mercados emergentes como Irak.}
+
+\renewcommand{\Objetivo}{Explorar el impacto de la elusión tributaria y de la divulgación del riesgo tributario sobre el costo de la deuda de las empresas cotizadas en Irak.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Muestreo por eliminación: empresas cotizadas desde antes de 2016 y con datos completos, sin bancos, aseguradoras, \textit{holdings} ni intermediarios.
+  \item 33 empresas y 198 observaciones entre 2016 y 2021.
+  \item Regresión lineal multivariada y mínimos cuadrados generalizados (MCG); el riesgo tributario se prueba también como moderador.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item La elusión tributaria aumenta significativamente el costo de la deuda.
+  \item La divulgación del riesgo tributario influye directa y significativamente en el costo de la deuda.
+  \item La divulgación modera negativamente la relación entre elusión por devengo y costo de la deuda: más transparencia reduce la incertidumbre y abarata el crédito.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{Kd \textuparrow}
+\renewcommand{\CifraTexto}{el crédito sale más caro para las empresas que eluden impuestos}
+
+\renewcommand{\Conclusiones}{La elusión tributaria hace ver más riesgosa a la empresa ante sus acreedores, pero divulgar con claridad los riesgos tributarios atenúa ese efecto. Los autores recomiendan simplificar el código tributario y transparentar su administración, y que las empresas incluyan la evaluación del riesgo tributario en su planificación financiera.}
+
+\renewcommand{\ReferenciaAPA}{Al-Refiay, H. A. N., Barrak, J. I., Al-Tameemi, A. I. E. y Pazhohi, M. (2025). Tax risk and cost of debt: The role of tax avoidance---Evidence from the Iraqi Stock Market. \textit{Risks, 13}(2), Artículo 29. \url{https://doi.org/10.3390/risks13020029}}
+\renewcommand{\DOI}{10.3390/risks13020029}
+\renewcommand{\TamCuerpo}{13.2}
+\renewcommand{\InterCuerpo}{17.2}
+
+\begin{document}
+\HacerPoster
+\end{document}

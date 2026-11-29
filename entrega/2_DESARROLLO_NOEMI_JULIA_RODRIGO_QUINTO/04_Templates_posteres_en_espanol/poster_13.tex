@@ -1,0 +1,57 @@
+% =============================================================================
+% Póster 13 de 20 — meneses2026
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{13}
+\renewcommand{\TituloES}{Integración ESG y la disyuntiva de la estabilidad financiera en mercados emergentes}
+\renewcommand{\TituloEN}{ESG integration and the financial stability trade-off in emerging markets}
+\renewcommand{\Autores}{L. Á. Meneses Cerón, J. M. Gómez López, Y. C. Caicedo Domínguez y J. P. Diaz Olaya}
+\renewcommand{\Revista}{\textit{International Journal of Financial Studies} · 2026}
+\renewcommand{\Muestra}{86 empresas del índice Bovespa, Brasil}
+\renewcommand{\Periodo}{2010--2021, anual}
+\renewcommand{\FuenteDatos}{Bloomberg}
+\renewcommand{\Metodo}{MCO, VAR de panel y FMOLS}
+
+\renewcommand{\Contexto}{Las empresas integran cada vez más prácticas ambientales, sociales y de gobierno corporativo (ESG) en su estrategia. En mercados emergentes como Brasil, el costo de capital y el riesgo de insolvencia suelen ser más altos que en economías desarrolladas, por lo que el efecto financiero de estas prácticas importa especialmente.}
+
+\renewcommand{\Problema}{No está claro si adoptar prácticas ESG reduce o eleva el costo de capital y el riesgo de insolvencia, ni si ese efecto cambia entre el corto y el largo plazo.}
+
+\renewcommand{\Objetivo}{Investigar el impacto de las prácticas ESG sobre la estabilidad financiera de empresas brasileñas cotizadas, medida con el WACC y el puntaje Z de Altman.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Panel no balanceado de unas 86 empresas del índice Bovespa.
+  \item WACC como costo de capital y puntaje Z de Altman como indicador del riesgo de insolvencia.
+  \item MCO, VAR de panel (impulso-respuesta) y FMOLS para el largo plazo.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item A corto plazo, adoptar ESG eleva el WACC y el riesgo de insolvencia por los costos iniciales.
+  \item Ante un choque de 1\,\% en ESG, el WACC sube al año siguiente y desde el segundo año ya no aumenta.
+  \item En el largo plazo, ESG reduce el riesgo financiero y mejora la eficiencia y la resiliencia.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{1 año}
+\renewcommand{\CifraTexto}{dura el alza del WACC tras un choque en ESG; luego ya no sube}
+
+\renewcommand{\Conclusiones}{Hay una curva de aprendizaje financiera: las prácticas ESG cuestan al inicio y rinden después. Los autores recomiendan incentivos tributarios, créditos preferenciales y bonos verdes para reducir los costos iniciales, y que los inversionistas usen las calificaciones ESG como señal de estabilidad de largo plazo.}
+
+\renewcommand{\ReferenciaAPA}{Meneses Cerón, L. Á., Gómez López, J. M., Caicedo Domínguez, Y. C. y Diaz Olaya, J. P. (2026). ESG integration and the financial stability trade-off in emerging markets. \textit{International Journal of Financial Studies, 14}(2), Artículo 26. \url{https://doi.org/10.3390/ijfs14020026}}
+\renewcommand{\DOI}{10.3390/ijfs14020026}
+
+\renewcommand{\FiguraArchivo}{figura_articulo_13.png}
+\renewcommand{\FiguraAncho}{0.50}
+\renewcommand{\FiguraTexto}{Respuesta acumulada del WACC ante un choque de 1\,\% en el puntaje ESG (VAR de panel).}
+\renewcommand{\FiguraFuente}{Meneses Cerón et al. (2026, Figura 2).}
+\renewcommand{\FiguraColumna}{1}
+
+\begin{document}
+\HacerPoster
+\end{document}

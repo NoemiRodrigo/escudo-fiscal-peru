@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 17 de 20 — tesema2024
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{17}
+\renewcommand{\TituloES}{El efecto de la estructura de capital en el desempeño: evidencia empírica de empresas manufactureras de Etiopía}
+\renewcommand{\TituloEN}{The effect of capital structure on performance: Empirical evidence from manufacturing companies in Ethiopia}
+\renewcommand{\Autores}{T. N. Tesema}
+\renewcommand{\Revista}{\textit{Cogent Economics \& Finance} · 2024}
+\renewcommand{\Muestra}{85 manufactureras de Adís Abeba (425 obs.)}
+\renewcommand{\Periodo}{2017--2021, anual}
+\renewcommand{\FuenteDatos}{Estados financieros presentados al Ministerio de Ingresos}
+\renewcommand{\Metodo}{Efectos aleatorios robustos; GMM de sistema en dos etapas}
+
+\renewcommand{\Contexto}{Toda empresa que inicia o amplía un negocio necesita financiamiento y debe decidir cuánta deuda y cuánto patrimonio usar. Desde Modigliani y Miller, varias teorías discuten si existe una estructura de capital óptima, y la evidencia empírica sobre su efecto en el desempeño es contradictoria.}
+
+\renewcommand{\Problema}{No se conoce bien cómo la estructura de capital afecta el desempeño operativo y financiero de las manufactureras de Etiopía.}
+
+\renewcommand{\Objetivo}{Investigar el efecto del ratio de deuda total y del ratio de deuda de largo plazo sobre la rentabilidad operativa neta y el ROA de manufactureras etíopes.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item 85 empresas de diez subsectores manufactureros de Adís Abeba, elegidas por muestreo intencional: 425 observaciones.
+  \item Estadística descriptiva y correlación de Pearson.
+  \item Efectos aleatorios corregidos por autocorrelación y heterocedasticidad, y GMM de sistema en dos etapas contra la endogeneidad.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item La deuda total y la deuda de largo plazo tienen efecto negativo y significativo sobre la rentabilidad operativa neta y el ROA.
+  \item La rotación de activos fijos y el tamaño (ventas) tienen efecto positivo y significativo.
+  \item Los resultados respaldan la teoría de la jerarquía financiera.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{Menos deuda}
+\renewcommand{\CifraTexto}{mejor desempeño: la deuda total y la de largo plazo reducen la rentabilidad}
+
+\renewcommand{\Conclusiones}{Las manufactureras etíopes rinden mejor cuanto menor es su endeudamiento. El autor recomienda a los gerentes financieros aplicar políticas prudentes de estructura de capital, reducir la deuda y mejorar el uso de los activos para sostener la rentabilidad.}
+
+\renewcommand{\ReferenciaAPA}{Tesema, T. N. (2024). The effect of capital structure on performance: Empirical evidence from manufacturing companies in Ethiopia. \textit{Cogent Economics \& Finance, 12}(1), Artículo 2300926. \url{https://doi.org/10.1080/23322039.2023.2300926}}
+\renewcommand{\DOI}{10.1080/23322039.2023.2300926}
+\renewcommand{\TamCuerpo}{13.4}
+\renewcommand{\InterCuerpo}{17.6}
+
+\begin{document}
+\HacerPoster
+\end{document}

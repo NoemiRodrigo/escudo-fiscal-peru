@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 20 de 20 — sastrodiharjo2024
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{20}
+\renewcommand{\TituloES}{Explorando las complejidades de la planificación tributaria: una nueva mirada desde el contexto indonesio}
+\renewcommand{\TituloEN}{Exploring the intricacies of tax planning: A novel insight from the Indonesian context}
+\renewcommand{\Autores}{I. Sastrodiharjo y A. H. Mukti}
+\renewcommand{\Revista}{\textit{Cogent Business \& Management} · 2024}
+\renewcommand{\Muestra}{90 manufactureras de la IDX (344 obs.)}
+\renewcommand{\Periodo}{2017--2020, anual}
+\renewcommand{\FuenteDatos}{Bolsa de Valores de Indonesia (IDX)}
+\renewcommand{\Metodo}{Regresión lineal múltiple}
+
+\renewcommand{\Contexto}{El gobierno de Indonesia depende de los impuestos para financiar su desarrollo, mientras las empresas enfrentan normas complejas y tasas corporativas altas. Las distintas estructuras de propiedad y la gestión de utilidades pueden influir en cuánto planifican sus impuestos.}
+
+\renewcommand{\Problema}{La investigación sobre planificación y elusión tributaria en Indonesia todavía es incipiente, y no está claro cómo se relacionan la propiedad y la gestión de utilidades con la elusión.}
+
+\renewcommand{\Objetivo}{Analizar el efecto de la propiedad interna, institucional y de grandes accionistas, y de la gestión de utilidades, sobre la elusión tributaria de manufactureras indonesias.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item 90 manufactureras de la IDX, 360 empresa-años; tras retirar 16 atípicos quedan 344.
+  \item Elusión medida con la tasa efectiva de impuesto (ETR); gestión de utilidades con acumulaciones discrecionales (modelo de Jones modificado).
+  \item Regresión lineal múltiple con datos winsorizados.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item La propiedad interna (de los directivos) tiene efecto negativo y significativo sobre la elusión (\textit{p} = 0,027).
+  \item La propiedad institucional (\textit{p} = 0,902) y la de grandes accionistas (\textit{p} = 0,400) no son significativas.
+  \item La gestión de utilidades tampoco es significativa (\textit{p} = 0,547).
+\end{puntos}}
+
+\renewcommand{\CifraValor}{\textit{p} = 0,027}
+\renewcommand{\CifraTexto}{la propiedad de los directivos es la única variable que influye en la elusión}
+
+\renewcommand{\Conclusiones}{Cuando los directivos también son accionistas, la empresa elude menos impuestos, lo que sugiere que alinear los intereses de dueños y gerentes actúa como freno. Los autores reconocen límites del modelo de Jones y de los datos de propiedad, y proponen análisis de panel, otras medidas de elusión (CETR, ABTD) y variables de control en estudios futuros.}
+
+\renewcommand{\ReferenciaAPA}{Sastrodiharjo, I. y Mukti, A. H. (2024). Exploring the intricacies of tax planning: A novel insight from the Indonesian context. \textit{Cogent Business \& Management, 11}(1), Artículo 2348709. \url{https://doi.org/10.1080/23311975.2024.2348709}}
+\renewcommand{\DOI}{10.1080/23311975.2024.2348709}
+\renewcommand{\TamCuerpo}{13.4}
+\renewcommand{\InterCuerpo}{17.6}
+
+\begin{document}
+\HacerPoster
+\end{document}

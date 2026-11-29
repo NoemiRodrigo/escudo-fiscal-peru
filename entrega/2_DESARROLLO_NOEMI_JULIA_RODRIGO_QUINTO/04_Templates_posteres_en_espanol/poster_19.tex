@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 19 de 20 — choi2024
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{19}
+\renewcommand{\TituloES}{Ajuste dinámico de la estructura de capital: análisis integrado de factores propios de la empresa y macroeconómicos en empresas coreanas}
+\renewcommand{\TituloEN}{Dynamic capital structure adjustment: An integrated analysis of firm-specific and macroeconomic factors in Korean firms}
+\renewcommand{\Autores}{S. B. Choi, K. Sauka y M. Lee}
+\renewcommand{\Revista}{\textit{International Journal of Financial Studies} · 2024}
+\renewcommand{\Muestra}{271 empresas no financieras de la Bolsa de Corea}
+\renewcommand{\Periodo}{1995--2021, anual}
+\renewcommand{\FuenteDatos}{FnGuide}
+\renewcommand{\Metodo}{Panel dinámico por GMM; velocidad de ajuste}
+
+\renewcommand{\Contexto}{Corea del Sur pasó de economía emergente a desarrollada y atravesó la crisis asiática (1997--1999), la crisis financiera global (2007--2009) y la pandemia (2020--2021). Esas crisis permiten observar cómo las empresas adaptan su financiamiento cuando cambia el entorno.}
+
+\renewcommand{\Problema}{La literatura no ha estudiado lo suficiente cómo los factores internos y macroeconómicos influyen en la estructura de capital de las empresas coreanas en periodos estables y de crisis.}
+
+\renewcommand{\Objetivo}{Investigar los determinantes de la estructura de capital de empresas no financieras coreanas y su velocidad de ajuste hacia la deuda objetivo en periodos normales y de crisis.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item 271 empresas no financieras cotizadas; apalancamiento contable (BL) y de mercado (ML).
+  \item Modelo de panel dinámico estimado por GMM, con factores de la empresa y variables macroeconómicas rezagadas.
+  \item Muestra completa, periodos normales y periodos de crisis; pruebas de raíz unitaria de Im-Pesaran-Shin y otras.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item En periodos estables pesan más los factores internos, como la rentabilidad y el tamaño.
+  \item En crisis, las condiciones macroeconómicas y del mercado tienen mayor influencia.
+  \item El apalancamiento contable y el de mercado se ajustan más rápido hacia su objetivo en tiempos normales que en crisis.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{3 crisis}
+\renewcommand{\CifraTexto}{1997--1999, 2007--2009 y 2020--2021, usadas para comparar el ajuste de la deuda}
+
+\renewcommand{\Conclusiones}{Las empresas coreanas adaptan su estructura de capital al ciclo económico y son más ágiles cuando el entorno es predecible. Los autores destacan la necesidad de estrategias financieras flexibles que consideren tanto la dinámica interna de la empresa como las condiciones externas.}
+
+\renewcommand{\ReferenciaAPA}{Choi, S. B., Sauka, K. y Lee, M. (2024). Dynamic capital structure adjustment: An integrated analysis of firm-specific and macroeconomic factors in Korean firms. \textit{International Journal of Financial Studies, 12}(1), Artículo 26. \url{https://doi.org/10.3390/ijfs12010026}}
+\renewcommand{\DOI}{10.3390/ijfs12010026}
+\renewcommand{\TamCuerpo}{13.2}
+\renewcommand{\InterCuerpo}{17.2}
+
+\begin{document}
+\HacerPoster
+\end{document}

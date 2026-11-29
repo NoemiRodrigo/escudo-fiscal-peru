@@ -1,0 +1,53 @@
+% =============================================================================
+% Póster 16 de 20 — arhinful2025
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{16}
+\renewcommand{\TituloES}{Determinación de una estructura de capital óptima y su impacto en el desempeño financiero: evidencia de las empresas de la Bolsa de Nueva York}
+\renewcommand{\TituloEN}{Determining an optimal capital structure and its impact on financial performance. Insight from the firms listed on the New York Stock Exchange}
+\renewcommand{\Autores}{R. Arhinful, H. I. M. Amin, L. Mensah, B. A. Gyamfi y H. A. Obeng}
+\renewcommand{\Revista}{\textit{Cogent Economics \& Finance} · 2025}
+\renewcommand{\Muestra}{750 empresas no financieras de la NYSE, 17 sectores}
+\renewcommand{\Periodo}{2003--2022, anual (15\,000 obs.)}
+\renewcommand{\FuenteDatos}{Thomson Reuters Eikon DataStream}
+\renewcommand{\Metodo}{Efectos aleatorios y fijos; GMM en dos etapas}
+
+\renewcommand{\Contexto}{Una estructura de capital eficiente equilibra riesgo y rendimiento y mejora la estabilidad financiera. La teoría del \textit{trade-off} explica por qué las empresas combinan deuda y patrimonio, pero no dice qué proporción exacta lleva a mejores resultados.}
+
+\renewcommand{\Problema}{Los efectos de combinaciones concretas de deuda y patrimonio, como 70/30, 61,8/38,2 y 50/50, sobre el desempeño financiero se han estudiado poco.}
+
+\renewcommand{\Objetivo}{Investigar cómo tres escenarios de estructura de capital óptima influyen en el desempeño financiero (ROA y ROE) de empresas no financieras de la NYSE.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Muestreo intencional de 750 empresas de 17 sectores: 15\,000 observaciones empresa-año.
+  \item Escenarios de deuda y patrimonio: 70\,\%--30\,\%, 61,8\,\%--38,2\,\% y 50\,\%--50\,\%.
+  \item Efectos aleatorios y fijos, y GMM en dos etapas para controlar la endogeneidad (pruebas AR, Sargan y Hansen).
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item Financiarse con 30\,\%, 38,2\,\% o 50\,\% de patrimonio mejora significativamente el ROA, pero reduce el ROE.
+  \item La deuda en 70\,\%, 61,8\,\% y 50\,\% influye positivamente en el ROA y en el ROE.
+  \item La proporción de activos de largo plazo en esos niveles tiene efecto negativo y significativo sobre ambas medidas.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{70/30}
+\renewcommand{\CifraTexto}{deuda/patrimonio que, como 61,8/38,2 y 50/50, mejora el ROA y el ROE}
+
+\renewcommand{\Conclusiones}{Los resultados afinan la teoría del \textit{trade-off} al identificar proporciones prácticas de deuda y patrimonio que mejoran el desempeño. Los autores recomiendan usar deuda en proyectos cuyo rendimiento supere el costo del préstamo y alinear los plazos de la deuda con los flujos de caja.}
+
+\renewcommand{\ReferenciaAPA}{Arhinful, R., Amin, H. I. M., Mensah, L., Gyamfi, B. A. y Obeng, H. A. (2025). Determining an optimal capital structure and its impact on financial performance. Insight from the firms listed on the New York Stock Exchange. \textit{Cogent Economics \& Finance, 13}(1), Artículo 2571401. \url{https://doi.org/10.1080/23322039.2025.2571401}}
+\renewcommand{\DOI}{10.1080/23322039.2025.2571401}
+\renewcommand{\TamCuerpo}{13.0}
+\renewcommand{\InterCuerpo}{16.8}
+
+\begin{document}
+\HacerPoster
+\end{document}

@@ -1,0 +1,57 @@
+% =============================================================================
+% Póster 05 de 20 — karaca2025
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{05}
+\renewcommand{\TituloES}{Dinámica en forma de U invertida entre la estructura de capital y el valor de la empresa: evidencia de un mercado emergente}
+\renewcommand{\TituloEN}{Inverted U-shaped dynamics of capital structure and firm value: Evidence from an emerging market}
+\renewcommand{\Autores}{C. Karaca, W. Mensi y E. Gemici}
+\renewcommand{\Revista}{\textit{Borsa Istanbul Review} · 2025}
+\renewcommand{\Muestra}{94 manufactureras de Borsa Istanbul (1786 obs.)}
+\renewcommand{\Periodo}{2005--2023, anual}
+\renewcommand{\FuenteDatos}{Plataforma de Divulgación Pública (KAP) y Finnet}
+\renewcommand{\Metodo}{MMQR; \textit{jackknife} de medio panel; causalidad LA-VAR y JKS}
+
+\renewcommand{\Contexto}{El efecto de la deuda sobre el valor es un debate central de las finanzas. En Turquía, las manufactureras se financian con inflación alta, una lira que se deprecia y tasas de política que en 2024 llegaron a 50\,\%.}
+
+\renewcommand{\Problema}{Muchos estudios suponen una relación lineal entre deuda y valor, aunque podría haber un nivel desde el cual más deuda destruye valor.}
+
+\renewcommand{\Objetivo}{Investigar la relación no lineal entre estructura de capital y valor de las manufactureras de Borsa Istanbul.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item 94 manufactureras con datos completos: 1786 observaciones.
+  \item Valor: valor de mercado y Q de Tobin; deuda: pasivos de corto, largo plazo y totales sobre patrimonio.
+  \item Regresión cuantílica por método de momentos (MMQR).
+  \item Robustez: \textit{jackknife} de medio panel y causalidad LA-VAR y JKS.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item Relación en forma de U invertida: más deuda aumenta el valor en los cuantiles bajos, pero pasado un umbral lo reduce.
+  \item La causalidad va en una sola dirección: de la estructura de capital al valor de la empresa.
+  \item En la robustez, las crisis y la pandemia se asocian a un mayor valor de estas empresas.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{Umbral}
+\renewcommand{\CifraTexto}{de deuda: antes de él el valor sube y después cae (U invertida)}
+
+\renewcommand{\Conclusiones}{Endeudarse ayuda a crear valor solo hasta cierto punto; pasado el umbral, la deuda adicional lo erosiona. Los autores recomiendan a los gerentes limitar el endeudamiento para optimizar el valor y cuidar la estabilidad financiera, y a las autoridades considerar ese umbral en sus políticas.}
+
+\renewcommand{\ReferenciaAPA}{Karaca, C., Mensi, W. y Gemici, E. (2025). Inverted U-shaped dynamics of capital structure and firm value: Evidence from an emerging market. \textit{Borsa Istanbul Review, 25}, 939--952. \url{https://doi.org/10.1016/j.bir.2025.05.010}}
+\renewcommand{\DOI}{10.1016/j.bir.2025.05.010}
+
+\renewcommand{\FiguraArchivo}{figura_articulo_05.png}
+\renewcommand{\FiguraAncho}{0.50}
+\renewcommand{\FiguraTexto}{Tasa de interés de los préstamos comerciales y pasivos de corto plazo, largo plazo y totales sobre activos en Turquía, 2005-T1 a 2023-T4.}
+\renewcommand{\FiguraFuente}{Karaca et al. (2025, Figura 1).}
+
+\begin{document}
+\HacerPoster
+\end{document}

@@ -1,0 +1,158 @@
+% =============================================================================
+% El escudo fiscal y su efecto sobre el costo de capital de las empresas peruanas
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I (055D) · Unidad II · UNCP · 2026
+% Compilar en Overleaf con pdfLaTeX (no necesita biber ni BibTeX)
+% El diagrama de flujo y el QR están en figuras/ como PDF (sus fuentes .tex
+% también están ahí) para que la compilación sea rápida.
+% =============================================================================
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Borrador o versión final ----------
+% \borradortrue  muestra las marcas [REVISAR]
+% \borradorfalse las oculta (usar para el PDF final)
+\newif\ifborrador
+\borradorfalse
+
+% ---------- Idioma y fuentes ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,spanish,es-tabla,es-nodecimaldot,es-noshorthands]{babel}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage[scaled=0.90]{helvet}
+\usepackage{csquotes}
+
+% ---------- Página (APA 7: márgenes de 2,54 cm) ----------
+\usepackage[a4paper,margin=2.54cm,headheight=15pt]{geometry}
+\usepackage{setspace}
+\setstretch{1.10}
+\setlength{\parindent}{1.27cm}
+\setlength{\parskip}{0pt}
+
+% ---------- Colores institucionales (UNCP) ----------
+\usepackage[table]{xcolor}
+\definecolor{verdeuncp}{HTML}{1F5C2E}
+\definecolor{doradouncp}{HTML}{D4A017}
+\definecolor{rojofe}{HTML}{C62828}
+\definecolor{grisclaro}{HTML}{F3F5F1}
+\definecolor{grisoscuro}{HTML}{4A4A48}
+% Para títulos en negro, cambiar la línea siguiente por: \colorlet{titulos}{black}
+\colorlet{titulos}{verdeuncp}
+
+% ---------- Tablas, figuras y ecuaciones ----------
+\usepackage{graphicx}
+\usepackage{array,booktabs,tabularx,makecell,longtable}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage[font=small,labelfont=bf,textfont=it,labelsep=newline,
+            singlelinecheck=off,justification=raggedright,skip=4pt]{caption}
+\captionsetup[table]{position=top}
+\captionsetup[figure]{position=top}
+\usepackage[framemethod=default]{mdframed}
+\usepackage{eso-pic}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=4pt}
+
+% ---------- Títulos de sección (niveles APA 7, sin numeración) ----------
+\usepackage{titlesec}
+\setcounter{secnumdepth}{0}
+\titleformat{\section}[block]{\centering\bfseries\large\color{titulos}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{18pt}{8pt}
+\titleformat{\subsection}[block]{\bfseries\normalsize\color{titulos}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{12pt}{4pt}
+\titleformat{\subsubsection}[block]{\bfseries\itshape\normalsize\color{titulos}}{}{0pt}{}
+\titlespacing*{\subsubsection}{0pt}{10pt}{2pt}
+
+% ---------- Encabezado y pie ----------
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{grisoscuro}ESCUDO FISCAL Y COSTO DE CAPITAL EN EL PERÚ}
+\fancyhead[R]{\footnotesize\sffamily\color{grisoscuro}\thepage}
+\fancyfoot[L]{\scriptsize\sffamily\color{grisoscuro}Finanzas I (055D) $\cdot$ Unidad II $\cdot$ Escuela Profesional de Economía $\cdot$ UNCP}
+\fancyfoot[R]{\scriptsize\sffamily\color{grisoscuro}Rodrigo Quinto (2026)}
+\renewcommand{\headrule}{\color{verdeuncp}\hrule height 0.8pt\vspace{-0.8pt}}
+\renewcommand{\footrule}{\color{doradouncp}\hrule height 0.6pt\vspace{-0.6pt}}
+\renewcommand{\footrulewidth}{0.6pt}
+
+% ---------- Referencias en APA 7 ----------
+% Citas autor-año (APA 7). La lista está en secciones/09_referencias.tex
+\usepackage[round,semicolon,authoryear]{natbib}
+\setlength{\bibhang}{1.27cm}
+\setlength{\bibsep}{3pt}
+\renewcommand{\bibsection}{\section{Referencias}}
+\newcommand{\textcite}{\citet}
+\newcommand{\parencite}{\citep}
+
+% ---------- Enlaces ----------
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=verdeuncp,citecolor=verdeuncp,
+            urlcolor=blue!55!black,pdfauthor={Noemi Julia Rodrigo Quinto},
+            pdftitle={El escudo fiscal y su efecto sobre el costo de capital de las empresas peruanas}]{hyperref}
+\urlstyle{same}
+
+% ---------- Comandos propios ----------
+\newcommand{\repo}{https://github.com/NoemiRodrigo/Finanzas1-u2-escudo-fiscal}
+\newcommand{\pp}{p.\,p.}
+% Marca de revisión (solo visible en modo borrador)
+\newcommand{\revisar}[1]{\ifborrador{\color{rojofe}\sffamily\footnotesize\textbf{[REVISAR]} #1}\fi}
+% Recuadro de resumen
+\newenvironment{recuadro}[1]{%
+  \begin{mdframed}[backgroundcolor=grisclaro,linecolor=verdeuncp,linewidth=3pt,
+    topline=false,bottomline=false,rightline=false,innerleftmargin=10pt,
+    innerrightmargin=10pt,innertopmargin=6pt,innerbottommargin=6pt,
+    skipabove=4pt,skipbelow=4pt]%
+  \setlength{\parindent}{0pt}{\sffamily\bfseries\color{verdeuncp}#1}\par\smallskip}{\end{mdframed}}
+% Nota de figura en formato APA
+\newcommand{\notafigura}[1]{\par\vspace{2pt}{\footnotesize\raggedright\textit{Nota.} #1\par}}
+
+% ---------- Figuras y tablas en el lugar exacto del texto ----------
+% Todas las figuras y tablas (también las que genera 04_analisis.py) se colocan donde aparecen
+% en el texto [H], para que ningún párrafo quede cortado por una figura.
+\makeatletter
+\let\FiguraOriginal\figure \let\finFiguraOriginal\endfigure
+\renewenvironment{figure}[1][]{\FiguraOriginal[H]}{\finFiguraOriginal}
+\let\TablaOriginal\table \let\finTablaOriginal\endtable
+\renewenvironment{table}[1][]{\TablaOriginal[H]}{\finTablaOriginal}
+\makeatother
+
+\begin{document}
+
+% =============================================================================
+% PORTADA (página de título estudiantil, APA 7)
+% =============================================================================
+\input{secciones/00_portada}
+
+% =============================================================================
+% CUERPO DEL ARTÍCULO
+% =============================================================================
+\input{secciones/01_titulo_resumen}
+\input{secciones/02_introduccion}
+\input{secciones/03_antecedentes}
+\input{secciones/04_metodos}
+\input{secciones/05_resultados}
+\input{secciones/06_discusion}
+\input{secciones/07_conclusiones}
+
+% =============================================================================
+% REFERENCIAS
+% =============================================================================
+\clearpage
+\begingroup
+\setstretch{1.0}
+\input{secciones/09_referencias}
+\endgroup
+
+% =============================================================================
+% ANEXOS
+% =============================================================================
+\clearpage
+\begingroup
+\setstretch{1.0}
+% En los anexos las tablas vuelven a ubicarse solas, para no dejar espacios en blanco
+\let\table\TablaOriginal \let\endtable\finTablaOriginal
+\input{secciones/08_anexos}
+\endgroup
+
+\end{document}

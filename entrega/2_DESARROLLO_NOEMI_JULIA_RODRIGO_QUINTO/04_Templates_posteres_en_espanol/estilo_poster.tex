@@ -1,0 +1,256 @@
+% =============================================================================
+% estilo_poster.tex — Diseño común de los 20 pósteres (azul y rojo)
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Se carga con \input{estilo_poster} desde cada poster_NN.tex
+% =============================================================================
+\usepackage[a3paper,margin=0mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{textcomp}
+% Sin babel: el póster no genera textos automáticos y no corta palabras,
+% así se ve igual en cualquier instalación de LaTeX (también en Overleaf).
+\usepackage[scaled=0.96]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[most]{tcolorbox}
+\usepackage{multicol}
+\usepackage{enumitem}
+\usepackage{qrcode}
+\usepackage{ragged2e}
+\usepackage{anyfontsize}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\urlstyle{same}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\topskip}{0pt}
+\raggedbottom
+\hyphenpenalty=10000 \exhyphenpenalty=10000 % sin cortes de palabra
+
+% ---------- Paleta ----------
+\definecolor{azul}{HTML}{0B2545}       % azul marino (bandas)
+\definecolor{azulmedio}{HTML}{1D4E89}  % títulos de sección
+\definecolor{azulclaro}{HTML}{E6EDF6}  % fondos suaves
+\definecolor{celeste}{HTML}{A9C4E4}    % texto secundario sobre azul
+\definecolor{rojo}{HTML}{C8102E}       % acento
+\definecolor{rojoclaro}{HTML}{FBE8EB}
+\definecolor{tinta}{HTML}{1B1F24}
+\definecolor{gris}{HTML}{5A6472}
+
+% ---------- Campos que llena cada póster ----------
+\newcommand{\NumPoster}{00}
+\newcommand{\TituloES}{}
+\newcommand{\TituloEN}{}
+\newcommand{\Autores}{}
+\newcommand{\Revista}{}
+\newcommand{\Muestra}{}
+\newcommand{\Periodo}{}
+\newcommand{\FuenteDatos}{}
+\newcommand{\Metodo}{}
+\newcommand{\Contexto}{}
+\newcommand{\Problema}{}
+\newcommand{\Objetivo}{}
+\newcommand{\Metodologia}{}
+\newcommand{\Resultados}{}
+\newcommand{\CifraValor}{}
+\newcommand{\CifraTexto}{}
+\newcommand{\Conclusiones}{}
+\newcommand{\ReferenciaAPA}{}
+\newcommand{\DOI}{}
+\newcommand{\FiguraArchivo}{}   % vacío = sin figura
+\newcommand{\VacioPoster}{}
+\newcommand{\FiguraColumna}{0}  % 1 = figura dentro de la columna derecha
+\newcommand{\FiguraAncho}{0.82}
+\newcommand{\FiguraTexto}{}
+\newcommand{\FiguraFuente}{}
+\newcommand{\TamCuerpo}{12.5}
+\newcommand{\InterCuerpo}{16.0}
+
+% ---------- Piezas ----------
+\newcommand{\Margen}{17mm}
+
+% Lista con viñeta cuadrada roja
+\newlist{puntos}{itemize}{1}
+\setlist[puntos]{label={\color{rojo}\rule[0.18em]{0.42em}{0.42em}},leftmargin=1.15em,labelsep=0.55em,
+  itemsep=0.22em,topsep=0.15em,parsep=0pt}
+
+% Título de sección: barra roja + texto azul en mayúsculas + filete
+\newcommand{\Seccion}[1]{%
+  \par\addvspace{0.7em}%
+  {\color{rojo}\rule[-0.12em]{2.2mm}{1.05em}}\hspace{2.6mm}%
+  {\fontsize{15.5}{18}\selectfont\bfseries\color{azulmedio}\MakeUppercase{#1}}%
+  \par\nopagebreak\vspace{0.12em}%
+  {\color{azulclaro}\rule{\linewidth}{0.7pt}}\par\nopagebreak\vspace{0.3em}}
+
+% Encabezado institucional (blanco, con los dos logos)
+\newcommand{\Encabezado}{%
+  \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=white,
+    left=\Margen,right=\Margen,top=5mm,bottom=5mm,height=33mm,valign=center]
+    \begin{minipage}[c]{0.15\linewidth}
+      \includegraphics[height=23mm]{logo_uncp_rec.png}
+    \end{minipage}%
+    \begin{minipage}[c]{0.70\linewidth}\centering
+      {\fontsize{19}{23}\selectfont\bfseries\color{azul}UNIVERSIDAD NACIONAL DEL CENTRO DEL PERÚ\par}
+      \vspace{1.2mm}
+      {\fontsize{14}{17}\selectfont\color{azulmedio}Facultad de Economía · Escuela Profesional de Economía\par}
+      \vspace{1.6mm}
+      {\fontsize{11.5}{14}\selectfont\bfseries\color{rojo}FINANZAS I \,·\, UNIDAD II \,·\, REVISIÓN DE LITERATURA \,·\, 2026-II\par}
+    \end{minipage}%
+    \begin{minipage}[c]{0.15\linewidth}\raggedleft
+      \includegraphics[height=23mm]{logo_facultad_rec.png}
+    \end{minipage}
+  \end{tcolorbox}%
+  \nointerlineskip
+  {\color{rojo}\rule{\paperwidth}{2.4mm}}\par\nointerlineskip}
+
+% Banda del título (azul marino)
+\newcommand{\BandaTitulo}{%
+  \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=azul,
+    left=\Margen,right=\Margen,top=7mm,bottom=7mm,
+    overlay={\node[anchor=north east,inner sep=0pt,text=white,opacity=0.06,font=\fontsize{150}{150}\selectfont\bfseries]
+      at ([xshift=-10mm,yshift=-2mm]frame.north east) {\NumPoster};}]
+    \RaggedRight
+    {\setlength{\fboxsep}{1.6mm}\colorbox{rojo}{\fontsize{11.5}{13}\selectfont\bfseries\color{white}PÓSTER \NumPoster\ DE 20}}%
+    \hspace{4mm}{\fontsize{12}{14}\selectfont\color{celeste}\Revista}\par
+    \vspace{4mm}
+    {\fontsize{31}{35.5}\selectfont\bfseries\color{white}\TituloES\par}
+    \vspace{2.5mm}
+    {\fontsize{14.5}{17.5}\selectfont\itshape\color{celeste}\TituloEN\par}
+    \vspace{3.5mm}
+    {\fontsize{14}{17}\selectfont\color{white}\textbf{Autores del artículo:} \Autores\par}
+  \end{tcolorbox}\par\nointerlineskip}
+
+% Franja de datos clave
+\newcommand{\Dato}[2]{%
+  \begin{minipage}[t]{\linewidth}
+    {\fontsize{10.5}{12}\selectfont\bfseries\color{rojo}\MakeUppercase{#1}\par}
+    \vspace{1.2mm}
+    {\fontsize{12.8}{15.5}\selectfont\bfseries\color{azul}\RaggedRight #2\par}
+  \end{minipage}}
+\newcommand{\FranjaDatos}{%
+  \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=azulclaro,
+    left=\Margen,right=\Margen,top=4mm,bottom=4mm]
+    \begin{minipage}[t]{0.22\linewidth}\Dato{Muestra}{\Muestra}\end{minipage}\hfill
+    {\color{celeste}\vrule width 0.8pt}\hfill
+    \begin{minipage}[t]{0.15\linewidth}\Dato{Periodo}{\Periodo}\end{minipage}\hfill
+    {\color{celeste}\vrule width 0.8pt}\hfill
+    \begin{minipage}[t]{0.24\linewidth}\Dato{Fuente de datos}{\FuenteDatos}\end{minipage}\hfill
+    {\color{celeste}\vrule width 0.8pt}\hfill
+    \begin{minipage}[t]{0.27\linewidth}\Dato{Método}{\Metodo}\end{minipage}
+  \end{tcolorbox}\par\nointerlineskip}
+
+% Cifra clave (recuadro rojo dentro de Resultados)
+\newcommand{\CifraClave}{%
+  \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=rojo,left=5mm,right=5mm,top=2.8mm,bottom=2.8mm,
+    before skip=0.4em,after skip=0.5em]
+    \begin{minipage}[c]{0.43\linewidth}\RaggedRight
+      {\fontsize{24}{26}\selectfont\bfseries\color{white}\CifraValor}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.53\linewidth}\RaggedRight
+      {\fontsize{12}{14.4}\selectfont\color{white}\CifraTexto}
+    \end{minipage}
+  \end{tcolorbox}}
+
+% Cuerpo en dos columnas fijas: izquierda (contexto, problema y objetivo) y derecha
+% (metodología y resultados). La cifra clave se coloca en la columna más corta.
+\newcommand{\ColIzq}{\Seccion{Contexto}\Contexto\Seccion{Problema}\Problema\Seccion{Objetivo}\Objetivo\par}
+\newcommand{\ColDer}{\Seccion{Metodología}\Metodologia\Seccion{Resultados}\Resultados}
+\newif\ifCifraIzq
+\newlength{\AnchoCol}
+\newcommand{\Cuerpo}{%
+  \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=white,
+    left=\Margen,right=\Margen,top=2mm,bottom=1mm]
+    \fontsize{\TamCuerpo}{\InterCuerpo}\selectfont\color{tinta}%
+    \setlength{\AnchoCol}{0.475\linewidth}%
+    \setbox2=\hbox{\begin{minipage}[t]{\AnchoCol}\RaggedRight\ColIzq\end{minipage}}%
+    \setbox4=\hbox{\begin{minipage}[t]{\AnchoCol}\RaggedRight\ColDer\if1\FiguraColumna\FiguraEnColumna\fi\end{minipage}}%
+    \ifdim\dimexpr\ht2+\dp2\relax<\dimexpr\ht4+\dp4\relax\CifraIzqtrue\else\CifraIzqfalse\fi
+    \begin{minipage}[t]{\AnchoCol}\RaggedRight
+      \ColIzq
+      \ifCifraIzq\vspace{0.9em}\CifraClave\fi
+    \end{minipage}\hfill
+    {\color{azulclaro}\vrule width 0.7pt}\hfill
+    \begin{minipage}[t]{\AnchoCol}\RaggedRight
+      \Seccion{Metodología}\Metodologia
+      \Seccion{Resultados}\ifCifraIzq\else\CifraClave\fi\Resultados
+      \if1\FiguraColumna\FiguraEnColumna\fi
+    \end{minipage}
+  \end{tcolorbox}\par\nointerlineskip}
+
+% Conclusiones (recuadro con filete rojo); #1 = ancho
+\newcommand{\RecuadroConclusiones}[1]{%
+  \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=azulclaro,width=#1,
+    borderline west={2.6mm}{0pt}{rojo},left=8mm,right=7mm,top=3.5mm,bottom=4mm]
+    {\fontsize{15.5}{18}\selectfont\bfseries\color{azulmedio}CONCLUSIONES\par}
+    \vspace{1.5mm}
+    {\fontsize{\TamCuerpo}{\InterCuerpo}\selectfont\color{tinta}\RaggedRight\Conclusiones\par}
+  \end{tcolorbox}}
+
+% Figura dentro de la columna derecha (para figuras casi cuadradas)
+\newcommand{\FiguraEnColumna}{%
+  \par\vspace{0.9em}\centering
+  \fcolorbox{azulclaro}{white}{\includegraphics[width=\FiguraAncho\linewidth]{figuras/\FiguraArchivo}}\par
+  \vspace{2mm}\RaggedRight
+  {\fontsize{11.5}{14}\selectfont\color{tinta}\textbf{\color{azulmedio}Figura del artículo original.} \FiguraTexto\
+  {\color{gris}\textit{Fuente:} \FiguraFuente}\par}}
+
+% Sin figura: conclusiones a todo el ancho.
+% Con figura: la figura del artículo (con su leyenda y fuente) a la izquierda
+% y las conclusiones a la derecha.
+\newcommand{\Cierre}{%
+  \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=white,left=\Margen,right=\Margen,top=1mm,bottom=3mm]
+    \ifx\FiguraArchivo\VacioPoster
+      \RecuadroConclusiones{\linewidth}
+    \else\if1\FiguraColumna
+      \RecuadroConclusiones{\linewidth}
+    \else
+      \begin{minipage}[c]{\FiguraAncho\linewidth}\RaggedRight
+        \fcolorbox{azulclaro}{white}{\includegraphics[width=\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax]{figuras/\FiguraArchivo}}\par
+        \vspace{2mm}
+        {\fontsize{11.5}{14}\selectfont\color{tinta}\textbf{\color{azulmedio}Figura del artículo original.} \FiguraTexto\
+        {\color{gris}\textit{Fuente:} \FiguraFuente}\par}
+      \end{minipage}\hfill
+      \begin{minipage}[c]{\dimexpr0.965\linewidth-\FiguraAncho\linewidth\relax}
+        \RecuadroConclusiones{\linewidth}
+      \end{minipage}
+    \fi\fi
+  \end{tcolorbox}\par\nointerlineskip}
+
+% Pie: estudiante, referencia APA y QR al artículo
+\newcommand{\Pie}{%
+  \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=azul,
+    left=\Margen,right=\Margen,top=4mm,bottom=4mm]
+    \begin{minipage}[c]{0.25\linewidth}\RaggedRight
+      {\fontsize{10.5}{12}\selectfont\bfseries\color{rojo!55!white}PÓSTER ELABORADO POR\par}
+      \vspace{1.5mm}
+      {\fontsize{12.5}{15}\selectfont\color{celeste}Estudiante\par}
+      {\fontsize{15}{18}\selectfont\bfseries\color{white}Noemi Julia\\Rodrigo Quinto\par}
+      \vspace{1mm}
+      {\fontsize{12.5}{15}\selectfont\color{celeste}Código 2024200521A\par}
+    \end{minipage}\hfill
+    {\color{azulmedio}\vrule width 0.8pt}\hfill
+    \begin{minipage}[c]{0.52\linewidth}\RaggedRight
+      {\fontsize{10.5}{12}\selectfont\bfseries\color{rojo!55!white}REFERENCIA (APA 7.ª EDICIÓN)\par}
+      \vspace{1.5mm}
+      {\fontsize{11.8}{14.6}\selectfont\color{white}\ReferenciaAPA\par}
+    \end{minipage}\hfill
+    \begin{minipage}[c]{0.15\linewidth}\centering
+      \colorbox{white}{\qrcode[height=22mm]{https://doi.org/\DOI}}\par
+      \vspace{1.5mm}
+      {\fontsize{9.8}{11.5}\selectfont\color{celeste}Escanea para leer\\el artículo original\par}
+    \end{minipage}
+  \end{tcolorbox}}
+
+\newcommand{\HacerPoster}{%
+  \Encabezado
+  \BandaTitulo
+  \FranjaDatos
+  \Cuerpo
+  \vfill
+  \Cierre
+  \vfill
+  \Pie}

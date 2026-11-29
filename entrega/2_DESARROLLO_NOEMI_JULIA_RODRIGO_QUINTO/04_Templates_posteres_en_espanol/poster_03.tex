@@ -1,0 +1,54 @@
+% =============================================================================
+% Póster 03 de 20 — danielson2023
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{03}
+\renewcommand{\TituloES}{Escudos fiscales, costo promedio ponderado de capital y tasa de descuento apropiada para un proyecto con vida útil finita}
+\renewcommand{\TituloEN}{Tax shields, the weighted average cost of capital, and the appropriate discount rate for a project with a finite useful life}
+\renewcommand{\Autores}{M. G. Danielson}
+\renewcommand{\Revista}{\textit{Journal of Risk and Financial Management} · 2023}
+\renewcommand{\Muestra}{No aplica: ejemplos numéricos}
+\renewcommand{\Periodo}{Vidas útiles de 1 a 50 años y perpetuidad}
+\renewcommand{\FuenteDatos}{Parámetros simulados por el autor}
+\renewcommand{\Metodo}{Comparación numérica del WACC de perpetuidad y de vida finita}
+
+\renewcommand{\Contexto}{Las fórmulas de libro de texto para valorar el escudo fiscal y calcular el WACC suponen, desde Modigliani y Miller, que los flujos de caja son perpetuos. En la práctica ningún proyecto dura para siempre, y aun así las empresas descuentan proyectos de 5, 10 o 25 años con un único WACC.}
+
+\renewcommand{\Problema}{Si se usa el WACC de perpetuidad para evaluar un proyecto con vida finita, la tasa de descuento puede quedar sesgada y llevar a aceptar o rechazar proyectos por error.}
+
+\renewcommand{\Objetivo}{Comparar el WACC calculado con la fórmula de perpetuidad con el WACC apropiado para un proyecto de vida útil finita.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Ejemplos numéricos que varían la vida útil, el rendimiento exigido sin deuda, la estructura de capital, el costo de la deuda y la tasa marginal de impuesto.
+  \item Dos formas de pagar la deuda: bonos con cupón y préstamos amortizables.
+  \item Primas de riesgo del patrimonio grandes (más de 8\,\%) y pequeñas (4\,\%).
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item La perpetuidad sobrestima el valor del escudo de un proyecto finito, lo que empuja el WACC de perpetuidad hacia abajo.
+  \item Pero gran parte del valor de un escudo perpetuo viene de los intereses de los primeros 5, 10 o 25 años, de modo que ese WACC también puede quedar por encima.
+  \item Con bonos con cupón, el WACC finito converge rápido al de perpetuidad cuando la vida pasa de 1 a 5 años.
+  \item Con deuda amortizable, el WACC de perpetuidad suele ser menor; la brecha crece con tasas de impuesto altas, mucha deuda y primas grandes.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{+1 p.\,p.}
+\renewcommand{\CifraTexto}{aumento del WACC de perpetuidad que el autor sugiere probar al sensibilizar el VAN}
+
+\renewcommand{\Conclusiones}{El WACC de vida finita es muy sensible a la vida útil supuesta, por lo que no puede reemplazar al de perpetuidad en la mayoría de aplicaciones. Para empresas que emiten bonos con cupón el sesgo es pequeño; si se financian con deuda amortizable, el WACC de perpetuidad puede ser demasiado bajo, y conviene recalcular el VAN con una tasa al menos un punto porcentual mayor para no sobreinvertir.}
+
+\renewcommand{\ReferenciaAPA}{Danielson, M. G. (2023). Tax shields, the weighted average cost of capital, and the appropriate discount rate for a project with a finite useful life. \textit{Journal of Risk and Financial Management, 16}(9), Artículo 398. \url{https://doi.org/10.3390/jrfm16090398}}
+\renewcommand{\DOI}{10.3390/jrfm16090398}
+\renewcommand{\TamCuerpo}{13.0}
+\renewcommand{\InterCuerpo}{16.8}
+
+\begin{document}
+\HacerPoster
+\end{document}

@@ -1,0 +1,52 @@
+% =============================================================================
+% Póster 06 de 20 — ali2022
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Necesita en la misma carpeta: estilo_poster.tex,
+% logo_uncp_rec.png, logo_facultad_rec.png y la carpeta figuras/
+% =============================================================================
+\documentclass{article}
+\input{estilo_poster}
+
+\renewcommand{\NumPoster}{06}
+\renewcommand{\TituloES}{Tributación corporativa y determinantes específicos de la estructura de capital: evidencia de empresas multinacionales del Reino Unido y Estados Unidos}
+\renewcommand{\TituloEN}{Corporate taxation and firm-specific determinants of capital structure: Evidence from the UK and US multinational firms}
+\renewcommand{\Autores}{S. Ali, A. Rangone y M. Farooq}
+\renewcommand{\Revista}{\textit{Journal of Risk and Financial Management} · 2022}
+\renewcommand{\Muestra}{48 multinacionales del sector energía (432 obs.)}
+\renewcommand{\Periodo}{2011--2019, anual}
+\renewcommand{\FuenteDatos}{Base de datos Orbis (Bureau van Dijk)}
+\renewcommand{\Metodo}{MCO, efectos fijos y aleatorios; prueba de Hausman}
+
+\renewcommand{\Contexto}{La teoría del \textit{trade-off} predice que las empresas con mayor carga tributaria se endeudan más para aprovechar la deducción de intereses. Las multinacionales operan en varios sistemas tributarios y tienen más opciones de financiamiento que las empresas domésticas, así que su comportamiento puede ser distinto.}
+
+\renewcommand{\Problema}{La mayoría de estudios analiza empresas domésticas de varios sectores en economías emergentes; hay poca evidencia sobre multinacionales de una sola industria.}
+
+\renewcommand{\Objetivo}{Examinar si la tasa efectiva de impuesto y los factores propios de la empresa (tamaño, crecimiento, tangibilidad, riesgo, rentabilidad, escudos no relacionados con deuda y liquidez) influyen en la estructura de capital de multinacionales de energía.}
+
+\renewcommand{\Metodologia}{%
+\begin{puntos}
+  \item Panel balanceado de 48 multinacionales con sede en el Reino Unido y EE.\,UU., cotizadas en Londres y Nueva York.
+  \item Tres medidas de apalancamiento: deuda de corto plazo, de largo plazo y total.
+  \item Modelos MCO, de efectos fijos y de efectos aleatorios; prueba de Hausman para elegir entre los dos últimos.
+\end{puntos}}
+
+\renewcommand{\Resultados}{%
+\begin{puntos}
+  \item Tangibilidad, riesgo, rentabilidad y escudos no relacionados con deuda elevan significativamente la deuda de largo plazo y total.
+  \item La deuda de corto plazo baja con la tangibilidad, esos escudos y la liquidez, y sube con el riesgo.
+  \item Con efectos fijos, la tasa efectiva y el tamaño tienen signo negativo pero no son significativos; con MCO la tasa efectiva sí reduce la deuda de corto plazo y total.
+  \item La liquidez reduce la deuda de largo plazo y total.
+\end{puntos}}
+
+\renewcommand{\CifraValor}{48}
+\renewcommand{\CifraTexto}{multinacionales de energía con sede en el Reino Unido y en Estados Unidos}
+
+\renewcommand{\Conclusiones}{Los resultados dan un respaldo mixto a las teorías de estructura de capital: la tasa efectiva de impuesto no explica de forma robusta el endeudamiento de estas multinacionales. Los autores sugieren que las empresas de energía usen estos determinantes para acercarse a una estructura óptima, y que la política tributaria considere qué hace variar la tasa efectiva de las multinacionales.}
+
+\renewcommand{\ReferenciaAPA}{Ali, S., Rangone, A. y Farooq, M. (2022). Corporate taxation and firm-specific determinants of capital structure: Evidence from the UK and US multinational firms. \textit{Journal of Risk and Financial Management, 15}(2), Artículo 55. \url{https://doi.org/10.3390/jrfm15020055}}
+\renewcommand{\DOI}{10.3390/jrfm15020055}
+
+\begin{document}
+\HacerPoster
+\end{document}

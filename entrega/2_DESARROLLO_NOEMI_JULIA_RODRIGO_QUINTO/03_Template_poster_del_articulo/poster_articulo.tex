@@ -1,0 +1,214 @@
+% =============================================================================
+% Póster del artículo · El escudo fiscal y su efecto sobre el costo de capital de las empresas peruanas
+% Estudiante: Noemi Julia Rodrigo Quinto (2024200521A)
+% Finanzas I · Unidad II · UNCP · Facultad de Economía
+% Compilar con pdfLaTeX. Los QR y las figuras ya están compilados (carpetas figuras y logos).
+% =============================================================================
+\documentclass[11pt]{article}
+\usepackage[a3paper,margin=0mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}                 % texto con serifa, estilo revista
+\usepackage[scaled=0.92]{helvet}      % títulos sin serifa
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{anyfontsize}
+\usepackage{enumitem}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+
+% ---------- Colores del artículo: verde y dorado ----------
+\definecolor{verde}{HTML}{1F5C2E}
+\definecolor{verdemedio}{HTML}{2E7D4F}
+\definecolor{verdeclaro}{HTML}{EAF2EC}
+\definecolor{dorado}{HTML}{B08D2E}
+\definecolor{doradoclaro}{HTML}{F7F1E1}
+\definecolor{tinta}{HTML}{1E2420}
+\definecolor{gris}{HTML}{5E6660}
+
+% ---------- Medidas ----------
+\newlength{\Margen}\setlength{\Margen}{15mm}
+\newlength{\Ancho}\setlength{\Ancho}{\dimexpr\paperwidth-2\Margen\relax}
+\newlength{\Col}\setlength{\Col}{\dimexpr(\Ancho-16mm)/3\relax}
+
+% ---------- Piezas ----------
+\newcommand{\Cuerpo}{\fontsize{11.4}{14.4}\selectfont\color{tinta}}
+\newcommand{\Seccion}[1]{%
+  \par\addvspace{4mm}%
+  {\sffamily\bfseries\fontsize{15}{18}\selectfont\color{verde}\MakeUppercase{#1}}\par\nopagebreak
+  \vspace{1.2mm}{\color{dorado}\rule{\linewidth}{1.1pt}}\par\nopagebreak\vspace{2.2mm}}
+\newcommand{\Dato}[2]{%
+  \begin{minipage}[t]{0.235\Ancho}\centering
+    {\sffamily\bfseries\fontsize{27}{29}\selectfont\color{verde}#1}\\[1mm]
+    {\sffamily\fontsize{11.5}{13.5}\selectfont\color{tinta}#2}
+  \end{minipage}}
+\newcommand{\Recuadro}[1]{%
+  \colorbox{verdeclaro}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\vspace{2mm}\RaggedRight #1\vspace{2mm}}}}
+\newcommand{\Nota}[1]{\par\vspace{1.2mm}{\fontsize{9.5}{11.5}\selectfont\color{gris}#1}\par}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1.2mm,topsep=1mm,parsep=0pt,
+  label={\color{dorado}\rule[0.2ex]{0.85ex}{0.85ex}}}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=1.2mm,topsep=1mm,parsep=0pt,
+  label={\sffamily\bfseries\color{verde}\arabic*.}}
+
+\begin{document}
+\noindent
+% =============================================================================
+% Cabecera tipo revista
+% =============================================================================
+\hspace*{\Margen}\begin{minipage}[t]{\Ancho}
+  \vspace{8mm}
+  \begin{minipage}[c]{0.12\Ancho}\includegraphics[height=22mm]{logos/logo_uncp.jpg}\end{minipage}%
+  \begin{minipage}[c]{0.76\Ancho}\centering
+    {\sffamily\bfseries\fontsize{17}{20}\selectfont\color{verde}UNIVERSIDAD NACIONAL DEL CENTRO DEL PERÚ}\\[1.2mm]
+    {\sffamily\fontsize{13}{16}\selectfont\color{tinta}Facultad de Economía \,·\, Escuela Profesional de Economía}\\[1.2mm]
+    {\sffamily\bfseries\fontsize{11}{13}\selectfont\color{dorado}FINANZAS I \,·\, UNIDAD II \,·\, ARTÍCULO DE APLICACIÓN \,·\, TEMA S10}
+  \end{minipage}%
+  \begin{minipage}[c]{0.12\Ancho}\raggedleft\includegraphics[height=22mm]{logos/logo_facultad.jpg}\end{minipage}
+
+  \vspace{5mm}
+  {\color{verde}\rule{\Ancho}{2.2pt}}\\[-3.2mm]
+  {\color{dorado}\rule{\Ancho}{0.8pt}}
+
+  \vspace{5mm}
+  \centering
+  {\bfseries\fontsize{34}{39}\selectfont\color{verde}El escudo fiscal y su efecto sobre\\[1mm] el costo de capital de las empresas peruanas\par}
+  \vspace{4mm}
+  {\itshape\fontsize{17}{21}\selectfont\color{gris}The tax shield and its effect on the cost of capital of Peruvian firms\par}
+  \vspace{5mm}
+  {\sffamily\fontsize{14}{18}\selectfont\color{tinta}\textbf{Estudiante:} Noemi Julia Rodrigo Quinto (2024200521A), autora del artículo y del póster
+   \,·\, \textbf{Docente:} Dr. Ciro Iván Machacuay Meza\par}
+  \vspace{4.5mm}
+  % Cifras principales
+  \colorbox{doradoclaro}{\parbox{\dimexpr\Ancho-2\fboxsep\relax}{\vspace{3mm}\centering
+    \Dato{6,91\,\%}{WACC mediano con escudo}\hfill
+    \Dato{7,55\,\%}{WACC mediano sin escudo}\hfill
+    \Dato{0,49 p.\,p.}{reducción del WACC por el escudo}\hfill
+    \Dato{1\,039}{observaciones: 20 emisoras $\times$ 52 trimestres}
+    \vspace{3mm}}}
+\end{minipage}
+
+\vspace{3mm}
+% =============================================================================
+% Cuerpo en tres columnas
+% =============================================================================
+\hspace*{\Margen}%
+% ---------- Columna 1 ----------
+\begin{minipage}[t]{\Col}\Cuerpo\RaggedRight
+  \Seccion{Contexto}
+  Los intereses de la deuda se restan de la utilidad antes de calcular el impuesto a la renta. Ese ahorro, el \textbf{escudo fiscal}, abarata la deuda y baja el costo promedio ponderado de capital (WACC). En el Perú la tasa del impuesto cambió dos veces en el periodo: de 30\,\% a 28\,\% en 2015 y a 29,5\,\% desde 2017.
+
+  \Seccion{Problema}
+  La evidencia peruana sobre el tamaño real de ese beneficio es escasa y usa pocas empresas: no se sabe cuánto cambia el WACC con y sin escudo ni si las empresas con más escudo son las más endeudadas.
+
+  \Seccion{Objetivo}
+  Medir el ahorro fiscal que genera la deuda y su impacto en el WACC de las emisoras no financieras de la Bolsa de Valores de Lima (BVL), 2013--2025:
+  \begin{enumerate}
+    \item Calcular el escudo fiscal trimestral y compararlo con la tasa efectiva.
+    \item Estimar el WACC con y sin escudo y medir la diferencia.
+    \item Evaluar si más escudo se asocia con más deuda.
+  \end{enumerate}
+
+  \Seccion{Metodología}
+  \textbf{Escudo} $= \tau \times$ gasto financiero
+  \[ \text{WACC} = \tfrac{D}{V}k_d\,\colorbox{doradoclaro}{$(1-\tau)$} + \tfrac{E}{V}k_e \]
+  \vspace{-3mm}
+  \[ k_e = r_f + \beta \cdot 4{,}33\,\% + RP \]
+  El WACC sin escudo omite el factor $(1-\tau)$; la diferencia entre ambos es la reducción. La beta usa 36 meses de precios con ajuste de Blume.
+  \[ \Big(\tfrac{D}{V}\Big)_{it} = \alpha_i + \lambda_t + \beta_1 \tfrac{\text{EF}}{A}_{it} + \beta_2\,\text{ROA}_{it} + \dots + \varepsilon_{it} \]
+  Panel con efectos fijos de empresa y de año, errores agrupados por empresa, prueba de Hausman y pruebas de diagnóstico.
+
+\end{minipage}%
+\hspace{8mm}%
+% ---------- Columna 2 ----------
+\begin{minipage}[t]{\Col}\Cuerpo\RaggedRight
+  \Seccion{Resultados}
+  {\sffamily\bfseries\fontsize{12.5}{15}\selectfont\color{verdemedio}1. El escudo baja el WACC en medio punto}\par\vspace{2mm}
+  \includegraphics[width=0.95\linewidth]{figuras/figura1_wacc_con_sin_escudo.png}
+  \Nota{WACC con y sin escudo, mediana trimestral de las 20 emisoras. La franja es el ahorro por el escudo.}
+  \vspace{2mm}
+  El WACC mediano pasa de \textbf{7,55\,\%} a \textbf{6,91\,\%}. La reducción se mantuvo entre \textbf{0,36 y 0,56 p.\,p.} cada año, sin cambios visibles con las tasas de 2015 y 2017. La tasa efectiva mediana (29,25\,\%) es casi la legal.
+
+  \vspace{4mm}
+  {\sffamily\bfseries\fontsize{12.5}{15}\selectfont\color{verdemedio}2. El beneficio depende de cuánto se endeuda cada empresa}\par\vspace{2mm}
+  \includegraphics[width=0.82\linewidth]{figuras/figura2_reduccion_por_empresa.png}
+  \Nota{Reducción mediana del WACC por emisora, 2013--2025, en puntos porcentuales.}
+  \vspace{2mm}
+  Cerca de \textbf{1 p.\,p.} en Exalmar, Alicorp y Pacasmayo, con casi la mitad de su capital en deuda; \textbf{cero} en Backus, Cerro Verde, Atacocha y Andino Investment, que casi no se endeudan.
+
+  \Seccion{Fuente de datos}
+  {\fontsize{11.5}{14.5}\selectfont
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.33\Col}>{\raggedright\arraybackslash}p{0.62\Col}@{}}
+    \toprule
+    \sffamily\bfseries Fuente y vía & \sffamily\bfseries Datos \\
+    \midrule
+    BCRPData (API) & Riesgo país EMBIG e Índice General BVL \\
+    Yahoo Finance (API) & Precios de las acciones y bono del Tesoro a 10 años \\
+    Portal de la BVL (raspado web) & Estados financieros trimestrales de las 20 emisoras \\
+    \bottomrule
+  \end{tabular}}
+  \Nota{Extracción con Python el 20/11/2026; corte 2025-T4. La SMV no respondía: el docente autorizó usar la BVL, que publica los mismos estados.}
+\end{minipage}%
+\hspace{8mm}%
+% ---------- Columna 3 ----------
+\begin{minipage}[t]{\Col}\Cuerpo\RaggedRight
+  \Seccion{Resultados (continuación)}
+  {\sffamily\bfseries\fontsize{12.5}{15}\selectfont\color{verdemedio}3. Más escudo fiscal, más deuda}\par\vspace{2mm}
+  {\fontsize{10.5}{13}\selectfont\setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    D/V (\%) & (1) MCO & (2) EF emp. & (3) EF + año \\
+    \midrule
+    Escudo / activos & 69,654*** & \textbf{47,944***} & 49,300*** \\
+    ROA & $-$0,281** & $-$0,170 & $-$0,158 \\
+    R\textsuperscript{2} & 0,276 & 0,677 & 0,694 \\
+    \bottomrule
+  \end{tabular}}
+  \Nota{1\,015 observaciones; errores agrupados por empresa; *** $p<0{,}01$, ** $p<0{,}05$. Hausman: $\chi^2(4)=16{,}57$, $p=0{,}002$ $\Rightarrow$ efectos fijos.}
+  \vspace{2mm}
+  Un aumento de 0,1 p.\,p. en el escudo sobre activos se asocia con \textbf{4,8 p.\,p. más} de deuda en la misma empresa.
+
+  \vspace{4mm}
+  {\sffamily\bfseries\fontsize{12.5}{15}\selectfont\color{verdemedio}4. Diagnóstico y robustez}\par\vspace{1mm}
+  \begin{itemize}
+    \item Sin multicolinealidad (VIF máximo 1,27) ni dependencia entre emisoras (Pesaran, $p = 0{,}93$).
+    \item Hay heterocedasticidad y autocorrelación: las corrigen los errores agrupados por empresa.
+    \item El escudo no es exógeno ($p = 0{,}004$), pero la relación se mantiene con el escudo de 1 y 4 trimestres antes: es una \textbf{asociación robusta, no causal}.
+  \end{itemize}
+
+  \Seccion{Conclusiones}
+  \begin{enumerate}
+    \item El escudo fiscal es estable pero pequeño: 0,11\,\% del activo por trimestre.
+    \item Reduce el WACC de la emisora mediana en \textbf{0,49 p.\,p.}, de 7,55\,\% a 6,91\,\%.
+    \item El beneficio va de 1 p.\,p. en las empresas endeudadas a cero en las que casi no usan deuda.
+    \item El escudo es una razón válida para endeudarse, pero no suficiente: el WACC depende más del costo del patrimonio y de las tasas internacionales.
+  \end{enumerate}
+
+  \vspace{4mm}
+  \Recuadro{%
+    \begin{minipage}[t]{0.48\linewidth}\centering
+      \includegraphics[width=0.62\linewidth]{figuras/qr_repositorio.pdf}\\[1.5mm]
+      {\sffamily\bfseries\fontsize{11}{13}\selectfont\color{verde}Datos y código}\\
+      {\fontsize{9}{11}\selectfont github.com/NoemiRodrigo/\\Finanzas1-u2-escudo-fiscal}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.48\linewidth}\centering
+      \includegraphics[width=0.62\linewidth]{figuras/qr_dashboard.pdf}\\[1.5mm]
+      {\sffamily\bfseries\fontsize{11}{13}\selectfont\color{verde}Dashboard interactivo}\\
+      {\fontsize{9}{11}\selectfont noemirodrigo.github.io/\\dashboard-escudo-fiscal}
+    \end{minipage}}
+\end{minipage}
+
+\vfill
+% =============================================================================
+% Pie
+% =============================================================================
+{\setlength{\fboxsep}{0pt}\colorbox{verde}{\parbox[c][14mm][c]{\paperwidth}{%
+  \hspace*{\Margen}\parbox{\Ancho}{\centering\sffamily\fontsize{10.5}{13}\selectfont\color{white}%
+  Rodrigo Quinto, N. J. (2026). \textit{El escudo fiscal y su efecto sobre el costo de capital de las empresas peruanas} [Artículo de aplicación, Finanzas I]. Universidad Nacional del Centro del Perú.}}}}
+\end{document}

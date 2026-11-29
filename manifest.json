@@ -1,0 +1,1153 @@
+{
+ "generado": "2026-11-29 07:07",
+ "archivos": 161,
+ "bytes": 81809665,
+ "arbol": {
+  "nombre": "entrega",
+  "ruta": "entrega",
+  "carpeta": true,
+  "hijos": [
+   {
+    "nombre": "1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO",
+    "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO",
+    "carpeta": true,
+    "hijos": [
+     {
+      "nombre": "01_Articulo",
+      "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/01_Articulo",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "Articulo_RODRIGO_QUINTO_NOEMI.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/01_Articulo/Articulo_RODRIGO_QUINTO_NOEMI.pdf",
+        "bytes": 1639160,
+        "tipo": "pdf"
+       }
+      ]
+     },
+     {
+      "nombre": "02_Beamer",
+      "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/02_Beamer",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "Beamer_RODRIGO_QUINTO_NOEMI.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/02_Beamer/Beamer_RODRIGO_QUINTO_NOEMI.pdf",
+        "bytes": 919249,
+        "tipo": "pdf"
+       }
+      ]
+     },
+     {
+      "nombre": "03_Poster_del_articulo",
+      "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/03_Poster_del_articulo",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "Poster_articulo_RODRIGO_QUINTO_NOEMI.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/03_Poster_del_articulo/Poster_articulo_RODRIGO_QUINTO_NOEMI.pdf",
+        "bytes": 525107,
+        "tipo": "pdf"
+       }
+      ]
+     },
+     {
+      "nombre": "04_Posteres_en_espanol",
+      "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "Poster_01_Pinillos-Villamizar_2026.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_01_Pinillos-Villamizar_2026.pdf",
+        "bytes": 619336,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_02_Huaman-Roque_2025.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_02_Huaman-Roque_2025.pdf",
+        "bytes": 677116,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_03_Danielson_2023.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_03_Danielson_2023.pdf",
+        "bytes": 617938,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_04_Sakir_2026.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_04_Sakir_2026.pdf",
+        "bytes": 617376,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_05_Karaca_2025.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_05_Karaca_2025.pdf",
+        "bytes": 764473,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_06_Ali_2022.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_06_Ali_2022.pdf",
+        "bytes": 618876,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_07_Aguilar_2024.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_07_Aguilar_2024.pdf",
+        "bytes": 616591,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_08_Rojo-Suarez_2024.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_08_Rojo-Suarez_2024.pdf",
+        "bytes": 858296,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_09_Fischer_2024.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_09_Fischer_2024.pdf",
+        "bytes": 678900,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_10_Bilgin_2023.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_10_Bilgin_2023.pdf",
+        "bytes": 617370,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_11_Nguyen_2022.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_11_Nguyen_2022.pdf",
+        "bytes": 618477,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_12_Al-Refiay_2025.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_12_Al-Refiay_2025.pdf",
+        "bytes": 618595,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_13_Meneses-Ceron_2026.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_13_Meneses-Ceron_2026.pdf",
+        "bytes": 1096417,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_14_Pacheco_2026.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_14_Pacheco_2026.pdf",
+        "bytes": 623555,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_15_Oliveira_2026.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_15_Oliveira_2026.pdf",
+        "bytes": 617566,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_16_Arhinful_2025.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_16_Arhinful_2025.pdf",
+        "bytes": 619464,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_17_Tesema_2024.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_17_Tesema_2024.pdf",
+        "bytes": 616469,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_18_Thayyib_2025.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_18_Thayyib_2025.pdf",
+        "bytes": 618191,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_19_Choi_2024.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_19_Choi_2024.pdf",
+        "bytes": 616913,
+        "tipo": "pdf"
+       },
+       {
+        "nombre": "Poster_20_Sastrodiharjo_2024.pdf",
+        "ruta": "entrega/1_PRODUCTOS_NOEMI_JULIA_RODRIGO_QUINTO/04_Posteres_en_espanol/Poster_20_Sastrodiharjo_2024.pdf",
+        "bytes": 621100,
+        "tipo": "pdf"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nombre": "2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO",
+    "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO",
+    "carpeta": true,
+    "hijos": [
+     {
+      "nombre": "01_Template_articulo",
+      "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "figuras",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/figuras",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "flujo_datos.pdf",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/figuras/flujo_datos.pdf",
+          "bytes": 31984,
+          "tipo": "pdf"
+         },
+         {
+          "nombre": "fuente_flujo_datos.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/figuras/fuente_flujo_datos.tex",
+          "bytes": 2258,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "fuente_qr_repositorio.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/figuras/fuente_qr_repositorio.tex",
+          "bytes": 178,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "qr_repositorio.pdf",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/figuras/qr_repositorio.pdf",
+          "bytes": 2969,
+          "tipo": "pdf"
+         }
+        ]
+       },
+       {
+        "nombre": "logos",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/logos",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "logo_facultad.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/logos/logo_facultad.png",
+          "bytes": 405891,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "logo_uncp.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/logos/logo_uncp.png",
+          "bytes": 168610,
+          "tipo": "imagen"
+         }
+        ]
+       },
+       {
+        "nombre": "salidas",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "figura1_wacc_con_sin_escudo.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/figura1_wacc_con_sin_escudo.png",
+          "bytes": 147398,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura2_reduccion_por_empresa.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/figura2_reduccion_por_empresa.png",
+          "bytes": 164887,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura3_riesgo_pais_ke.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/figura3_riesgo_pais_ke.png",
+          "bytes": 108535,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura4_escudo_vs_deuda.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/figura4_escudo_vs_deuda.png",
+          "bytes": 245447,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "tabla1_descriptivos.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/tabla1_descriptivos.tex",
+          "bytes": 1630,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "tabla2_por_anio.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/tabla2_por_anio.tex",
+          "bytes": 1495,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "tabla3_por_empresa.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/tabla3_por_empresa.tex",
+          "bytes": 1970,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "tabla4_regresion.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/tabla4_regresion.tex",
+          "bytes": 1262,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "tabla5_hausman.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/tabla5_hausman.tex",
+          "bytes": 1236,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "tabla6_diagnostico.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/salidas/tabla6_diagnostico.tex",
+          "bytes": 1722,
+          "tipo": "latex"
+         }
+        ]
+       },
+       {
+        "nombre": "secciones",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "00_portada.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/00_portada.tex",
+          "bytes": 2293,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "01_titulo_resumen.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/01_titulo_resumen.tex",
+          "bytes": 4624,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "02_introduccion.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/02_introduccion.tex",
+          "bytes": 6104,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "03_antecedentes.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/03_antecedentes.tex",
+          "bytes": 19546,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "04_metodos.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/04_metodos.tex",
+          "bytes": 20187,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "05_resultados.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/05_resultados.tex",
+          "bytes": 15151,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "06_discusion.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/06_discusion.tex",
+          "bytes": 8622,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "07_conclusiones.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/07_conclusiones.tex",
+          "bytes": 3566,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "08_anexos.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/08_anexos.tex",
+          "bytes": 8308,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "09_referencias.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/secciones/09_referencias.tex",
+          "bytes": 9398,
+          "tipo": "latex"
+         }
+        ]
+       },
+       {
+        "nombre": "main.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/main.tex",
+        "bytes": 6701,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "referencias.bib",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/01_Template_articulo/referencias.bib",
+        "bytes": 12769,
+        "tipo": "latex"
+       }
+      ]
+     },
+     {
+      "nombre": "02_Template_beamer",
+      "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "figuras",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "figura1_wacc_con_sin_escudo.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras/figura1_wacc_con_sin_escudo.png",
+          "bytes": 147398,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura2_reduccion_por_empresa.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras/figura2_reduccion_por_empresa.png",
+          "bytes": 164887,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura3_riesgo_pais_ke.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras/figura3_riesgo_pais_ke.png",
+          "bytes": 108535,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura4_escudo_vs_deuda.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras/figura4_escudo_vs_deuda.png",
+          "bytes": 245447,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "flujo_datos.pdf",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras/flujo_datos.pdf",
+          "bytes": 31984,
+          "tipo": "pdf"
+         },
+         {
+          "nombre": "fuente_qr_dashboard.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras/fuente_qr_dashboard.tex",
+          "bytes": 175,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "fuente_qr_repositorio.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras/fuente_qr_repositorio.tex",
+          "bytes": 178,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "qr_dashboard.pdf",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras/qr_dashboard.pdf",
+          "bytes": 2885,
+          "tipo": "pdf"
+         },
+         {
+          "nombre": "qr_repositorio.pdf",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/figuras/qr_repositorio.pdf",
+          "bytes": 2969,
+          "tipo": "pdf"
+         }
+        ]
+       },
+       {
+        "nombre": "logos",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/logos",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "logo_facultad.jpg",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/logos/logo_facultad.jpg",
+          "bytes": 46044,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "logo_uncp.jpg",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/logos/logo_uncp.jpg",
+          "bytes": 40599,
+          "tipo": "imagen"
+         }
+        ]
+       },
+       {
+        "nombre": "main.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/02_Template_beamer/main.tex",
+        "bytes": 18890,
+        "tipo": "latex"
+       }
+      ]
+     },
+     {
+      "nombre": "03_Template_poster_del_articulo",
+      "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "figuras",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/figuras",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "figura1_wacc_con_sin_escudo.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/figuras/figura1_wacc_con_sin_escudo.png",
+          "bytes": 147398,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura2_reduccion_por_empresa.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/figuras/figura2_reduccion_por_empresa.png",
+          "bytes": 164887,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "fuente_qr_dashboard.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/figuras/fuente_qr_dashboard.tex",
+          "bytes": 175,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "fuente_qr_repositorio.tex",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/figuras/fuente_qr_repositorio.tex",
+          "bytes": 178,
+          "tipo": "latex"
+         },
+         {
+          "nombre": "qr_dashboard.pdf",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/figuras/qr_dashboard.pdf",
+          "bytes": 2885,
+          "tipo": "pdf"
+         },
+         {
+          "nombre": "qr_repositorio.pdf",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/figuras/qr_repositorio.pdf",
+          "bytes": 2969,
+          "tipo": "pdf"
+         }
+        ]
+       },
+       {
+        "nombre": "logos",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/logos",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "logo_facultad.jpg",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/logos/logo_facultad.jpg",
+          "bytes": 46044,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "logo_uncp.jpg",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/logos/logo_uncp.jpg",
+          "bytes": 40599,
+          "tipo": "imagen"
+         }
+        ]
+       },
+       {
+        "nombre": "poster_articulo.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/03_Template_poster_del_articulo/poster_articulo.tex",
+        "bytes": 11721,
+        "tipo": "latex"
+       }
+      ]
+     },
+     {
+      "nombre": "04_Templates_posteres_en_espanol",
+      "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "figuras",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/figuras",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "figura_articulo_02.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/figuras/figura_articulo_02.png",
+          "bytes": 57235,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura_articulo_05.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/figuras/figura_articulo_05.png",
+          "bytes": 139856,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura_articulo_08.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/figuras/figura_articulo_08.png",
+          "bytes": 241327,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura_articulo_09.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/figuras/figura_articulo_09.png",
+          "bytes": 62118,
+          "tipo": "imagen"
+         },
+         {
+          "nombre": "figura_articulo_13.png",
+          "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/figuras/figura_articulo_13.png",
+          "bytes": 478770,
+          "tipo": "imagen"
+         }
+        ]
+       },
+       {
+        "nombre": "estilo_poster.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/estilo_poster.tex",
+        "bytes": 11290,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_01.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_01.tex",
+        "bytes": 4001,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_02.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_02.tex",
+        "bytes": 4081,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_03.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_03.tex",
+        "bytes": 3931,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_04.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_04.tex",
+        "bytes": 3962,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_05.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_05.tex",
+        "bytes": 3648,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_06.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_06.tex",
+        "bytes": 3945,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_07.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_07.tex",
+        "bytes": 3611,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_08.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_08.tex",
+        "bytes": 3854,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_09.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_09.tex",
+        "bytes": 3894,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_10.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_10.tex",
+        "bytes": 3732,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_11.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_11.tex",
+        "bytes": 3563,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_12.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_12.tex",
+        "bytes": 3662,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_13.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_13.tex",
+        "bytes": 3728,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_14.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_14.tex",
+        "bytes": 3797,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_15.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_15.tex",
+        "bytes": 3704,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_16.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_16.tex",
+        "bytes": 3693,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_17.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_17.tex",
+        "bytes": 3476,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_18.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_18.tex",
+        "bytes": 3762,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_19.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_19.tex",
+        "bytes": 3612,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "poster_20.tex",
+        "ruta": "entrega/2_DESARROLLO_NOEMI_JULIA_RODRIGO_QUINTO/04_Templates_posteres_en_espanol/poster_20.tex",
+        "bytes": 3600,
+        "tipo": "latex"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nombre": "3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO",
+    "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO",
+    "carpeta": true,
+    "hijos": [
+     {
+      "nombre": "codigo",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/codigo",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "00_diagnostico_fuentes.py",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/codigo/00_diagnostico_fuentes.py",
+        "bytes": 8550,
+        "tipo": "python"
+       },
+       {
+        "nombre": "01_extraccion_api.py",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/codigo/01_extraccion_api.py",
+        "bytes": 17125,
+        "tipo": "python"
+       },
+       {
+        "nombre": "02_scraping_web.py",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/codigo/02_scraping_web.py",
+        "bytes": 19432,
+        "tipo": "python"
+       },
+       {
+        "nombre": "03_limpieza_datos.py",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/codigo/03_limpieza_datos.py",
+        "bytes": 22630,
+        "tipo": "python"
+       },
+       {
+        "nombre": "04_analisis.py",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/codigo/04_analisis.py",
+        "bytes": 32471,
+        "tipo": "python"
+       }
+      ]
+     },
+     {
+      "nombre": "datos_crudos",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": "bvl_json",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json",
+        "carpeta": true,
+        "hijos": [
+         {
+          "nombre": "AIHC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/AIHC1_2024200521A.json.gz",
+          "bytes": 519231,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "ALICORC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/ALICORC1_2024200521A.json.gz",
+          "bytes": 529828,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "ATACOBC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/ATACOBC1_2024200521A.json.gz",
+          "bytes": 500331,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "AUSTRAC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/AUSTRAC1_2024200521A.json.gz",
+          "bytes": 487405,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "BACKUSI1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/BACKUSI1_2024200521A.json.gz",
+          "bytes": 584599,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "BVN_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/BVN_2024200521A.json.gz",
+          "bytes": 526127,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "CORAREI1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/CORAREI1_2024200521A.json.gz",
+          "bytes": 511049,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "CPACASC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/CPACASC1_2024200521A.json.gz",
+          "bytes": 555224,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "CVERDEC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/CVERDEC1_2024200521A.json.gz",
+          "bytes": 539248,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "emisores_search_2024200521A.json",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/emisores_search_2024200521A.json",
+          "bytes": 3583641,
+          "tipo": "json"
+         },
+         {
+          "nombre": "ENGIEC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/ENGIEC1_2024200521A.json.gz",
+          "bytes": 503145,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "EXALMC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/EXALMC1_2024200521A.json.gz",
+          "bytes": 491629,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "FERREYC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/FERREYC1_2024200521A.json.gz",
+          "bytes": 507316,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "GLORIAI1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/GLORIAI1_2024200521A.json.gz",
+          "bytes": 501333,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "INRETC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/INRETC1_2024200521A.json.gz",
+          "bytes": 484126,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "LUSURC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/LUSURC1_2024200521A.json.gz",
+          "bytes": 505879,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "MINSURI1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/MINSURI1_2024200521A.json.gz",
+          "bytes": 516811,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "NEXAPEC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/NEXAPEC1_2024200521A.json.gz",
+          "bytes": 528515,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "SIDERC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/SIDERC1_2024200521A.json.gz",
+          "bytes": 491796,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "UNACEMC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/UNACEMC1_2024200521A.json.gz",
+          "bytes": 524036,
+          "tipo": "comprimido"
+         },
+         {
+          "nombre": "VOLCABC1_2024200521A.json.gz",
+          "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/bvl_json/VOLCABC1_2024200521A.json.gz",
+          "bytes": 507137,
+          "tipo": "comprimido"
+         }
+        ]
+       },
+       {
+        "nombre": ".gitkeep",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/.gitkeep",
+        "bytes": 0,
+        "tipo": "texto"
+       },
+       {
+        "nombre": "datos_crudos_api_bcrp_2024200521A.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/datos_crudos_api_bcrp_2024200521A.csv",
+        "bytes": 7324,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "datos_crudos_api_bcrp_2024200521A.json",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/datos_crudos_api_bcrp_2024200521A.json",
+        "bytes": 11889,
+        "tipo": "json"
+       },
+       {
+        "nombre": "datos_crudos_api_yahoo_2024200521A.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/datos_crudos_api_yahoo_2024200521A.csv",
+        "bytes": 495204,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "datos_crudos_scraping_bvl_2024200521A.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/datos_crudos_scraping_bvl_2024200521A.csv",
+        "bytes": 45988166,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "emisores_bvl_2024200521A.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_crudos/emisores_bvl_2024200521A.csv",
+        "bytes": 1603,
+        "tipo": "csv"
+       }
+      ]
+     },
+     {
+      "nombre": "datos_procesados",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_procesados",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": ".gitkeep",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_procesados/.gitkeep",
+        "bytes": 0,
+        "tipo": "texto"
+       },
+       {
+        "nombre": "datos_procesados_2024200521A.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_procesados/datos_procesados_2024200521A.csv",
+        "bytes": 214535,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "datos_procesados_2024200521A.xlsx",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/datos_procesados/datos_procesados_2024200521A.xlsx",
+        "bytes": 238750,
+        "tipo": "excel"
+       }
+      ]
+     },
+     {
+      "nombre": "salidas",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas",
+      "carpeta": true,
+      "hijos": [
+       {
+        "nombre": ".gitkeep",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/.gitkeep",
+        "bytes": 0,
+        "tipo": "texto"
+       },
+       {
+        "nombre": "diagnostico_fuentes.txt",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/diagnostico_fuentes.txt",
+        "bytes": 23402,
+        "tipo": "texto"
+       },
+       {
+        "nombre": "figura1_wacc_con_sin_escudo.png",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura1_wacc_con_sin_escudo.png",
+        "bytes": 135403,
+        "tipo": "imagen"
+       },
+       {
+        "nombre": "figura2_reduccion_por_empresa.png",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura2_reduccion_por_empresa.png",
+        "bytes": 141958,
+        "tipo": "imagen"
+       },
+       {
+        "nombre": "figura3_riesgo_pais_ke.png",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura3_riesgo_pais_ke.png",
+        "bytes": 100672,
+        "tipo": "imagen"
+       },
+       {
+        "nombre": "figura4_escudo_vs_deuda.png",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/figura4_escudo_vs_deuda.png",
+        "bytes": 235970,
+        "tipo": "imagen"
+       },
+       {
+        "nombre": "resumen_resultados.txt",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/resumen_resultados.txt",
+        "bytes": 770,
+        "tipo": "texto"
+       },
+       {
+        "nombre": "tabla1_descriptivos.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla1_descriptivos.csv",
+        "bytes": 888,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "tabla1_descriptivos.tex",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla1_descriptivos.tex",
+        "bytes": 1655,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "tabla2_por_anio.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla2_por_anio.csv",
+        "bytes": 934,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "tabla2_por_anio.tex",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla2_por_anio.tex",
+        "bytes": 1522,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "tabla3_por_empresa.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla3_por_empresa.csv",
+        "bytes": 1431,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "tabla3_por_empresa.tex",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla3_por_empresa.tex",
+        "bytes": 2004,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "tabla4_regresion.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla4_regresion.csv",
+        "bytes": 700,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "tabla4_regresion.tex",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla4_regresion.tex",
+        "bytes": 1289,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "tabla5_hausman.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla5_hausman.csv",
+        "bytes": 372,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "tabla5_hausman.tex",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla5_hausman.tex",
+        "bytes": 1256,
+        "tipo": "latex"
+       },
+       {
+        "nombre": "tabla6_diagnostico.csv",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla6_diagnostico.csv",
+        "bytes": 521,
+        "tipo": "csv"
+       },
+       {
+        "nombre": "tabla6_diagnostico.tex",
+        "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/salidas/tabla6_diagnostico.tex",
+        "bytes": 1743,
+        "tipo": "latex"
+       }
+      ]
+     },
+     {
+      "nombre": ".env.example",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/.env.example",
+      "bytes": 608,
+      "tipo": "texto"
+     },
+     {
+      "nombre": ".gitattributes",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/.gitattributes",
+      "bytes": 146,
+      "tipo": "texto"
+     },
+     {
+      "nombre": ".gitignore",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/.gitignore",
+      "bytes": 244,
+      "tipo": "texto"
+     },
+     {
+      "nombre": "diccionario_variables.md",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/diccionario_variables.md",
+      "bytes": 4919,
+      "tipo": "markdown"
+     },
+     {
+      "nombre": "enlace_repositorio_github.html",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/enlace_repositorio_github.html",
+      "bytes": 1332,
+      "tipo": "html"
+     },
+     {
+      "nombre": "incidencias_fuente.md",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/incidencias_fuente.md",
+      "bytes": 2376,
+      "tipo": "markdown"
+     },
+     {
+      "nombre": "log_ejecucion.txt",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/log_ejecucion.txt",
+      "bytes": 43614,
+      "tipo": "texto"
+     },
+     {
+      "nombre": "README.md",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/README.md",
+      "bytes": 13281,
+      "tipo": "markdown"
+     },
+     {
+      "nombre": "requirements.txt",
+      "ruta": "entrega/3_BASE_DATOS_CODIGO_NOEMI_JULIA_RODRIGO_QUINTO/requirements.txt",
+      "bytes": 595,
+      "tipo": "texto"
+     }
+    ]
+   }
+  ]
+ }
+}
